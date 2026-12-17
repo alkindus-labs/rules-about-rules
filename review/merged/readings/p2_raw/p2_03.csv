@@ -1,0 +1,31 @@
+source_id,verdict,rule_code,subtype,materiality,reason
+688040a9078f,GENUINE_DEFECT,,D1,cosmetic,(c) lets jurisdictions keep the old income rules until February 5 2026 while the summary table says compliance may be set as late as April 20 2026; both allow HUD to extend; now spent
+f96a74304fb0,GENUINE_DEFECT,,D1,cosmetic,(f)(5)(i) asks for documentation that the encounter occurred within the timeframes prior to the start of services while (f)(1) allows encounters shortly after the start (medium)
+5ba61ba19f24,GENUINE_DEFECT,,D4,cosmetic,Minority includes other groups underrepresented in science and engineering and underrepresented means a minority group below parity; circular for the residual category; intent clear
+d363d708280d,OPEN_TERM,,,,Market area means a market area determined by the Secretary; the Secretary decides
+8251d530e389,GENUINE_DEFECT,,D1,cosmetic,The boundary runs south from 54 30 N to 54 36 N which lies north; a coordinate or direction slip (medium)
+fa343909eb6f,SATISFIABLE,,,,(d) and (e) both govern responses to petitions for interlocutory review; filing electronically with OES and also giving the ALJ a copy by hand mail or fax obeys both; duplicated paragraph
+60cf39c0e6e8,RESOLVED_BY_RULE,R5,,,(c)(1) deems a mailed request filed on the postmark date; the deeming rule decides when the request is received for (b)(5)(ii) (medium)
+aae1b6a204ef,SATISFIABLE,,,,An account can hold both the amortization items in (a)-(b) and the items listed in (c)
+175f27e141c2,RESOLVED_BY_RULE,R2,,,(a)(2)(ii) gives institutionalized and HCBS full-benefit dual eligibles zero cost-sharing (as does 42 U.S.C. 1395w-114(a)(1)(D)); the specific rule governs over (a)(2)(iii)
+a2c0c30d20fd,GENUINE_DEFECT,,D1,cosmetic,(c)(3) covers combined use more than four hours and less than four hours and so says nothing about exactly four; Table 1's at-most-four column shows the intent
+c83a5d5a2095,MISREAD,,,,The cure covers contributions that do not exceed the amount in (A) or (B); a contribution above $150 but at most $350 to a candidate one cannot vote for is outside the de minimis exception but within the cure; not redundant (medium)
+1ba354ec3050,RESOLVED_BY_RULE,R2,,,(a)(5) specifically allows export of refused food with CBP concurrence and supervision; it governs over the general hold in (f)(2) (medium)
+005751a13c42,RESOLVED_BY_RULE,R6,,,(d) sets when the smoking prohibitions take effect (90 days after notice or 270 days after January 8 2002); effective-date provision
+69f16645218c,RESOLVED_BY_RULE,R2,,,(b)(1)(D) specifically covers (a)(7) offenses obtaining $1000 or more in a year; (b)(2) is the general tier; the specific penalty governs
+7a3861182ec6,SATISFIABLE,,,,Foundry batteries appear under both the 3.8 percent and the 3.2 percent door-leak limits; meeting 3.2 percent meets both
+0008d566ce92,RESOLVED_BY_RULE,R6,,,(d) staggered the initial directors' terms ending 2000-2002; it operates only for those initial terms (medium)
+94b6a2f0acf5,SATISFIABLE,,,,Inspecting daily satisfies the 15-day frequency and produces the daily records the recordkeeping rule names (medium)
+acec99b16c99,GENUINE_DEFECT,,D1,cosmetic,For changes of $500000 or less both the (a)(3) fill-in period (up to 60 days) and the 30 days in (b)(2) govern when the Contracting Officer may act on a missing proposal (medium)
+7141c1024c6b,RESOLVED_BY_RULE,R2,,,The second sentence specifically allows attributing up to 15 percent of overhead from June 1 to the general election; it governs over the general primary attribution
+61c0b13a37a3,GENUINE_DEFECT,,D3,cosmetic,(c)(1) states a rule for plan years before 2020 but (e) makes the section apply only from 2020; the paragraph never operates
+dc9db8506af6,MISREAD,,,,(f)(2) says institutions that do not receive a grant under (1) if any; the statute anticipates that the class may be empty; not an impossible rule
+44a2d73b8ebf,GENUINE_DEFECT,,D3,cosmetic,(b) states a fee for agreements before 2017 but (d) makes the section apply only from 2017; the pre-2017 text never operates
+3f2026bf6993,GENUINE_DEFECT,,D1,cosmetic,(b)(3) applies validity-period changes only to later notifications while (g)(4) lets CBP rescind issued notifications for a change under (b) (medium)
+152abc0ba33d,RESOLVED_BY_RULE,R2,,,The later dates in (c)(3)(iii)-(iv) for named facilities govern over the general August 31 1976 date; a spent 1970s plan
+6c4960795fa9,GENUINE_DEFECT,,D1,cosmetic,Tables E-1 and E-2 overlap for 1243-1250 ft and give different formulas for net explosive weight (medium)
+dd4e9cefd1e8,RESOLVED_BY_RULE,R10,,,The 2016 rule (81 FR 28715) instructed revise the definition of units of product; the eCFR prints the old and new definitions; the law has one
+06382dda1d1e,GENUINE_DEFECT,,D3,cosmetic,(b)(2)(ii)(B) defines the remaining period for IDR changes for a restriction that (b)(2)(i) does not apply to IDR changes; the clause never operates (medium)
+b40adda610a4,SATISFIABLE,,,,The 2024 extension keeps conditions that one airport sponsor complete design by 2019 and start construction by 2020; a sponsor that did so meets them (medium)
+00b072fa71ab,GENUINE_DEFECT,,D2,cosmetic,(2)'s first sentence preempts the (1)(C) state program outright while its second sentence bars enforcement only after the Secretary decides and allows 6 months; the sentences pull apart (medium)
+7d6e30732317,RESOLVED_BY_RULE,R6,,,The 2025 rule (2025-09136) stayed (a) and revised (b) only from May 22 to November 30 2025; by its own dates (b) no longer applies and (a) governs; the eCFR still prints both

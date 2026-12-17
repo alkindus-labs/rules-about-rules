@@ -1,0 +1,31 @@
+source_id,verdict,rule_code,subtype,materiality,reason
+42f9285c7ac5,RESOLVED_BY_RULE,R5,,,14 U.S.C. 491 redesignated by Pub. L. 115-282; s123(b)(1) covers references in regulations
+3feffa404a63,GENUINE_DEFECT,,D4,cosmetic,Control is defined by the meaning in 48 CFR 19.101 which is reserved; the borrowed definition no longer exists there (the listed means of control remain)
+24b32552a673,GENUINE_DEFECT,,D1,material,Financial-responsibility standards for servicers are borrowed from 668.15(b) which is reserved
+ca602155cb92,GENUINE_DEFECT,,D1,cosmetic,Delegation cites 16 U.S.C. 2005b repealed in 2002 (successor program at 3839bb)
+5d915709935c,RESOLVED_BY_RULE,R6,,,Effective-date rule for the 1979 TTHM standard; operates only for the dates it names
+219d2a1e5460,RESOLVED_BY_RULE,R5,,,Old 46 U.S.C. 683 restated in title 46 by Pub. L. 98-89 whose references clause covers regulations
+63d21e6f5299,MISREAD,,,,2020 Federal Register document; E.O. 13891 was in force until 2021
+dbd2305eb163,GENUINE_DEFECT,,D1,cosmetic,Regulation cites 1221(1) redesignated 1221(a)(1) in 1999 with no references clause (see open question)
+f039f90f00c2,GENUINE_DEFECT,,D1,cosmetic,OLRC: so in original; wording slip
+c1b1b7e4a2ec,RESOLVED_BY_RULE,R5,,,49 U.S.C. 1655 restated in title 49 by Pub. L. 97-449 whose s6(b) covers references in regulations
+0ecf78ab1330,RESOLVED_BY_RULE,R5,,,14 U.S.C. 89 redesignated 522 by Pub. L. 115-282; s123(b)(1) covers references in other law
+630e705a4658,RESOLVED_BY_RULE,R5,,,2377 renumbered 3453 by Pub. L. 116-283; s1883(b)(1) covers references in other law
+c85cb157f8e6,RESOLVED_BY_RULE,R8,,,Names Pub. L. 93-531 s15(c); omitted from the Code as special; still law
+4bb1868dd793,RESOLVED_BY_RULE,R6,,,Refers to housing materials that have been made available under 1572 when it was in force; describes past acts (medium)
+6be800802740,UNKNOWN,,,,No local text of the 2016 Federal Register paragraph (current 232.5 has the provision at (b)(2)(i)(B))
+f22df04d870b,GENUINE_DEFECT,,D1,cosmetic,Regulation cites 1221(1) redesignated 1221(a)(1) in 1999 with no references clause (see open question)
+4dba45f148e9,GENUINE_DEFECT,,D3,cosmetic,Trust fund amounts are available to carry out 44510 which was repealed in 2024; nothing left to fund
+effe14b32dc9,RESOLVED_BY_RULE,R8,,,Names the Puyallup Tribe of Indians Settlement Act of 1989; its findings section is omitted from the Code but the Act stands
+31160ad8107f,GENUINE_DEFECT,,D1,cosmetic,Regulation cites 1221(2) redesignated 1221(a)(2) in 1999 with no references clause (see open question)
+46751f059cd0,GENUINE_DEFECT,,D4,cosmetic,Section 5103 does not define major acquisition program; the definition is in 14 U.S.C. 1171(7)
+97b18659a7ec,UNKNOWN,,,,No local text of the 2010 Federal Register paragraph
+f0d06de89297,GENUINE_DEFECT,,D1,cosmetic,Exemption from red-dye rules in 80.520(b)(2) which was removed in 2020; the exemption now points to nothing
+efa29e2b040d,GENUINE_DEFECT,,D1,cosmetic,Authority cites ESEA sections (7938 8801) that left the Code in the 2002 and 2015 reorganizations
+018b93be0e77,MISREAD,,,,2022 Federal Register document; E.O. 14009 was in force until 2025
+4e0fef41c55c,RESOLVED_BY_RULE,R5,,,Merchant Marine Act 1936 s805(a) named; restated in title 46 by Pub. L. 109-304 whose references clause covers regulations (medium)
+38e07badbe6b,GENUINE_DEFECT,,D1,cosmetic,Inserted subsection (e) says section (c)(1) for subsection (c)(1); slip with clear intent
+f06abb478c50,TEXT_MISMATCH,,,,Citing section 42 CFR 136a.15 is not in the eCFR of 2026-12-11
+6c1d363693dc,MISREAD,,,,Range 22.201 through 22.227 still covers live sections; a reserved endpoint does not break it
+18c848c9c52e,RESOLVED_BY_RULE,R9,,,Names part C of title IV of the Higher Education Act correctly; only the Code parenthetical moved (20 U.S.C. 1087-51)
+f35604bc9ff0,RESOLVED_BY_RULE,R9,,,Names Pub. L. 104-52; the Act's note moved with the 2002 restatement of 40 U.S.C. 486 (editorial placement of a note)

@@ -1,0 +1,17 @@
+source_id,verdict,rule_code,subtype,materiality,reason
+269110827b8b,GENUINE_DEFECT,,D1,cosmetic,The sentence gives two deadlines for the same notice (1 business day after preliminary selection; 1 business day after the 3-business-day period) with no connector; a drafting slip (medium)
+c8240a24ddc4,MISREAD,,,,(H) limits the paragraph to expired appropriations so the condition in (D)(iii) is redundant; (D)(i)-(ii) credit to whatever fund is available at collection and still operate
+611ab002dfe8,RESOLVED_BY_RULE,R2,,,The amended 1989 note sets its own dates for 1990 services; those specific dates govern over the general after-1990 rule in 4106(d)(1); spent (medium)
+2cc2fc80b461,GENUINE_DEFECT,,D1,cosmetic,(c)(4) refers to turtles brought on board under (c)(3) but (c)(3) covers only active turtles; the cross-reference should reach any turtle brought on board
+b106397673b1,GENUINE_DEFECT,,D2,cosmetic,The first sentence requires an interview of each applicant and the third lets the director decide case by case whether one is necessary (medium)
+e355d9941910,GENUINE_DEFECT,,D1,cosmetic,(f)(2)(v)(B) and (l)(2) each define readily marketable for this section by different parts of SEC Rule 15c3-1(c)(11) (medium)
+0be86be9b73c,GENUINE_DEFECT,,D4,cosmetic,Eligible recipient means an eligible recipient; the chapter definition in 42 U.S.C. 3122 supplies the evident meaning (medium)
+d3c11cac7570,MISREAD,,,,(b)(1) asks for reasonable measures toward implementation by one of two paths; it does not require the upgrade to be finished by December 1 2020 (medium)
+dff9c192e0a8,RESOLVED_BY_RULE,R2,,,(f)(3) specifically says the contractor grants that exception without request; it governs over the general demonstration rule in the lead-in (medium)
+d44b34473014,GENUINE_DEFECT,,D2,cosmetic,A project selling steam that displaces No. 6 fuel oil meets both (B) (125 percent) and (C) (the (A) price as adjusted) and neither yields; spent 1980 loan program
+8789a0693b75,GENUINE_DEFECT,,D1,cosmetic,Paragraphs (b) and (g) give different mail stops for the same Coast Guard office
+1001e0f4c8d3,RESOLVED_BY_RULE,R6,,,484.305 defines terms for the original nine-state model (performance years through 2021) and 484.345 for the expanded model; each operates only in its model years (medium)
+ec3e45abf579,GENUINE_DEFECT,,D2,material,(d)(1) allows an award request on the ground that integrity is restored but (d)(2) requires denial unless the felony is not serious or the individual no longer controls the concern; that ground can never succeed (medium)
+e60ca2db52ba,GENUINE_DEFECT,,D1,cosmetic,The text sets C1 = 0 where the formula needs C0 = 0; read literally the first test result is dropped
+472d737b4878,SATISFIABLE,,,,(v) allows a gasket sealing compound or listed connector and (vi) a gasket or sealing compound; a gasket or compound obeys both (medium)
+06341aa3ff6e,GENUINE_DEFECT,,D1,cosmetic,Non-EEO basis is to be posted last after disability but 702(j) now lists genetic information and pregnancy after disability

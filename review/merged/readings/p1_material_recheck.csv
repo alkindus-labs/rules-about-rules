@@ -1,0 +1,10 @@
+source_id,verdict,rule_code,subtype,materiality,reason
+79467cfba381,GENUINE_DEFECT,,D1,material,(h)(1) triggers receivership in proceedings under (f)(4) or (g)(6)(C) but (f) ends at (3) and (g)(6) at (B); the statutory receivership route has no valid trigger
+f3ba2329820c,GENUINE_DEFECT,,D1,material,Same provision: (h)(1) cites (f)(4) which does not exist; the statutory receivership route has no valid trigger
+cb02ae928545,GENUINE_DEFECT,,D1,material,Same provision: 15 U.S.C. 650(h)(1) cites proceedings that do not exist; the statutory receivership route has no valid trigger
+783ab026aabd,GENUINE_DEFECT,,D1,cosmetic,6309(b)(1) excepts 6307a(b) but 6307a is undivided and only directs the ABC to issue guidelines; no manager or promoter can violate it so no one's liability changes
+d0e6a0ba8181,GENUINE_DEFECT,,D1,cosmetic,6309(b)(2) cites 6307a(b) which does not exist; 6307a only directs the ABC to issue guidelines so no one's liability changes
+cd6a6ff5460e,GENUINE_DEFECT,,D1,cosmetic,Same provision as 6309(b)(1); the missing 6307a(b) changes no one's liability
+9c2b09e113cf,GENUINE_DEFECT,,D1,cosmetic,Same provision as 6309(b)(2); the missing 6307a(b) changes no one's liability
+c33df24d6c69,GENUINE_DEFECT,,D1,cosmetic,Same provision as 6309(b)(1); the missing 6307a(b) changes no one's liability
+f77c35193540,GENUINE_DEFECT,,D1,undetermined,The exemption names revoked crib parts 1508 and 1509 (cribs now in parts 1219-1220); whether cribs face the sharp-edge test turns on the incorporated ASTM crib standards which are not in local texts

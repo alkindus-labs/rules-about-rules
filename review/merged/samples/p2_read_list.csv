@@ -1,0 +1,183 @@
+source_id,list,stratum_size
+e9755f363d5f,disagreement,
+0c96062ead26,disagreement,
+19b5660c48b4,A only: SATISFIABLE,226.0
+505a3cac21d8,A only: RESOLVED_BY_RULE,306.0
+8e146e992aeb,A only: SATISFIABLE,226.0
+8fb62aff4ee6,A only: SATISFIABLE,226.0
+f1eea8f430fa,A only: GENUINE_DEFECT,700.0
+8a61ed294a78,A only: RESOLVED_BY_RULE,306.0
+17c0254692ce,disagreement,
+839bea586ddf,A only: GENUINE_DEFECT,700.0
+6bdafaec5566,A only: RESOLVED_BY_RULE,306.0
+947c4899e543,A only: GENUINE_DEFECT,700.0
+9c480cd0cb82,A only: RESOLVED_BY_RULE,306.0
+81b1964fcae9,B only,
+93e370d68ee3,A only: GENUINE_DEFECT,700.0
+0fb67d3f640d,disagreement,
+8bf784b37077,disagreement,
+395a02c1c444,A only: SATISFIABLE,226.0
+ca53f4744117,A only: RESOLVED_BY_RULE,306.0
+96b44e20ff81,A only: RESOLVED_BY_RULE,306.0
+1d3c1a704929,disagreement,
+c8da0031d409,A only: MISREAD,52.0
+639e86699119,disagreement,
+7bcdd6f6d077,disagreement,
+1e9ea441913b,B only,
+5c07db7c91da,disagreement,
+8c1711b2fc04,disagreement,
+062d3219d47d,A only: GENUINE_DEFECT,700.0
+46d665c13f0e,A only: SATISFIABLE,226.0
+506320821983,A only: OPEN_TERM,12.0
+c92d46fc8e01,A only: SATISFIABLE,226.0
+4ae5a7f6046f,disagreement,
+1ec18de64a5a,A only: SATISFIABLE,226.0
+171e7fd1ed85,A only: GENUINE_DEFECT,700.0
+065de1324afa,A only: GENUINE_DEFECT,700.0
+8e1f973a689b,A only: GENUINE_DEFECT,700.0
+9f9110c7ffc6,A only: OPEN_TERM,12.0
+d3e3b6a72197,disagreement,
+509012608351,B only,
+99270d5a8059,B only,
+cdde805872fe,disagreement,
+03007eb33163,A only: MISREAD,52.0
+a359a0a9020e,A only: GENUINE_DEFECT,700.0
+a50f2717e070,A only: MISREAD,52.0
+0053c6247979,A only: RESOLVED_BY_RULE,306.0
+c8c0f21367eb,disagreement,
+905a6029e283,disagreement,
+129936cc0e03,A only: MISREAD,52.0
+cc4942fc6999,B only,
+7ddf5625f036,A only: RESOLVED_BY_RULE,306.0
+80f5a27de2d5,disagreement,
+c3e88991eb38,disagreement,
+1f281b9ac039,A only: SATISFIABLE,226.0
+394541043944,disagreement,
+2bb9198414aa,disagreement,
+2ac7b545ac79,disagreement,
+8e9041903b0b,A only: OPEN_TERM,12.0
+a4041f6674f1,disagreement,
+1752c6a82c6a,A only: OPEN_TERM,12.0
+ee8da84ddc41,disagreement,
+688040a9078f,A only: RESOLVED_BY_RULE,306.0
+f96a74304fb0,disagreement,
+5ba61ba19f24,A only: GENUINE_DEFECT,700.0
+d363d708280d,A only: OPEN_TERM,12.0
+8251d530e389,A only: GENUINE_DEFECT,700.0
+fa343909eb6f,A only: SATISFIABLE,226.0
+60cf39c0e6e8,disagreement,
+aae1b6a204ef,A only: NO_OVERLAP,3.0
+175f27e141c2,disagreement,
+a2c0c30d20fd,disagreement,
+c83a5d5a2095,disagreement,
+1ba354ec3050,A only: NO_OVERLAP,3.0
+005751a13c42,A only: RESOLVED_BY_RULE,306.0
+69f16645218c,disagreement,
+7a3861182ec6,disagreement,
+0008d566ce92,A only: MISREAD,52.0
+94b6a2f0acf5,A only: SATISFIABLE,226.0
+acec99b16c99,disagreement,
+7141c1024c6b,disagreement,
+61c0b13a37a3,disagreement,
+dc9db8506af6,A only: MISREAD,52.0
+44a2d73b8ebf,A only: RESOLVED_BY_RULE,306.0
+3f2026bf6993,A only: SATISFIABLE,226.0
+152abc0ba33d,A only: RESOLVED_BY_RULE,306.0
+6c4960795fa9,A only: NO_OVERLAP,3.0
+dd4e9cefd1e8,disagreement,
+06382dda1d1e,A only: MISREAD,52.0
+b40adda610a4,B only,
+00b072fa71ab,A only: RESOLVED_BY_RULE,306.0
+7d6e30732317,A only: SATISFIABLE,226.0
+02ff09e63fbb,A only: GENUINE_DEFECT,700.0
+e6aa3915895d,A only: GENUINE_DEFECT,700.0
+97f8d8fa9932,disagreement,
+f0fa450c970a,A only: OPEN_TERM,12.0
+3745617ce3bc,A only: GENUINE_DEFECT,700.0
+da7b5fedab88,disagreement,
+45388bdfd2ce,disagreement,
+ee578a846a6a,A only: SATISFIABLE,226.0
+9d2c75e80c24,disagreement,
+73f0e57b06c1,A only: OPEN_TERM,12.0
+e736100b1467,A only: RESOLVED_BY_RULE,306.0
+4bf8594481a6,A only: MISREAD,52.0
+1a4f2818563d,B only,
+4ea1ec218286,disagreement,
+a3629394af39,disagreement,
+b4e764abe6e8,A only: MISREAD,52.0
+adc25d57bdf4,A only: MISREAD,52.0
+1148ec73bff1,A only: GENUINE_DEFECT,700.0
+71443ba6fe0c,B only,
+e395bddaa597,A only: SATISFIABLE,226.0
+396015029e15,A only: RESOLVED_BY_RULE,306.0
+24eb773a1c08,disagreement,
+178ca8282cef,A only: RESOLVED_BY_RULE,306.0
+3051ba5fe9a2,A only: GENUINE_DEFECT,700.0
+7d2c36416eae,A only: MISREAD,52.0
+700b78d6b8ea,disagreement,
+d5ae367364a1,B only,
+4011ac0d8d55,disagreement,
+0113e2059f41,disagreement,
+643c704e172d,disagreement,
+1f94de8af98c,A only: OPEN_TERM,12.0
+a1cbe25f9c3c,disagreement,
+281d6e04420a,disagreement,
+a51c0db23b80,A only: GENUINE_DEFECT,700.0
+a4133465164b,A only: MISREAD,52.0
+c26d54a60f28,disagreement,
+4f20166a5432,A only: RESOLVED_BY_RULE,306.0
+33343402fd4e,A only: GENUINE_DEFECT,700.0
+24eff28a7002,A only: MISREAD,52.0
+7257a353b25a,A only: RESOLVED_BY_RULE,306.0
+d9036132fffa,A only: SATISFIABLE,226.0
+d58bb3eda930,disagreement,
+b3823c1f682f,disagreement,
+f4430633502e,A only: RESOLVED_BY_RULE,306.0
+114bdad22d2b,B only,
+feabb6180f9e,B only,
+ba8aa2815249,disagreement,
+b42d6517bc7f,A only: SATISFIABLE,226.0
+8ca038637ec5,disagreement,
+69918f941380,disagreement,
+4a36fda73d36,disagreement,
+cf83fed18cec,A only: RESOLVED_BY_RULE,306.0
+f31247ee02b1,A only: MISREAD,52.0
+24f38503adda,disagreement,
+2ec4fd052c56,A only: MISREAD,52.0
+a27494362a50,A only: OPEN_TERM,12.0
+5c6d99aeca0d,A only: GENUINE_DEFECT,700.0
+fbb6ee313bbe,B only,
+0b5a2df54827,A only: MISREAD,52.0
+4caa7eee7f1b,B only,
+269110827b8b,disagreement,
+c8240a24ddc4,A only: MISREAD,52.0
+611ab002dfe8,A only: MISREAD,52.0
+2cc2fc80b461,A only: MISREAD,52.0
+b106397673b1,A only: OPEN_TERM,12.0
+e355d9941910,B only,
+0be86be9b73c,disagreement,
+d3c11cac7570,A only: MISREAD,52.0
+dff9c192e0a8,A only: SATISFIABLE,226.0
+d44b34473014,A only: OPEN_TERM,12.0
+8789a0693b75,A only: SATISFIABLE,226.0
+1001e0f4c8d3,disagreement,
+ec3e45abf579,A only: OPEN_TERM,12.0
+e60ca2db52ba,A only: GENUINE_DEFECT,700.0
+472d737b4878,A only: SATISFIABLE,226.0
+06341aa3ff6e,A only: SATISFIABLE,226.0
+d4781505c6fc,material re-check,
+698dab127d43,materiality dispute,
+ffa34716ca03,materiality dispute,
+3abbf3db680c,material re-check,
+1d25bc6f3e2a,material re-check,
+cfec21072c34,material re-check,
+24e1425194bd,material re-check,
+159b9de309ce,material re-check,
+ef9e132b3f31,materiality dispute,
+83fb30b7c24d,materiality dispute,
+d3319ef7683a,material re-check,
+4a2d118000ac,material re-check,
+d778d82c0f7f,material re-check,
+7e71a3f522d7,material re-check,
+399073a292db,materiality dispute,
+f05c4f0cd087,materiality dispute,

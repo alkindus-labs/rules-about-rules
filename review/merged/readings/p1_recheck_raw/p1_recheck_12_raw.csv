@@ -1,0 +1,31 @@
+source_id,verdict,rule_code,subtype,materiality,reason
+11fae37caadf,GENUINE_DEFECT,,D1,cosmetic,Authority cites 20 U.S.C. 6511(a) which left the Code in the 2015 ESEA reorganization
+157867acd4d0,GENUINE_DEFECT,,D1,cosmetic,Operating record items cite 268.7 or 268.8; 268.8 is reserved; 268.7 still resolves
+414e09e406c4,RESOLVED_BY_RULE,R9,,,Names s613(a) of the NASA Authorization Act of 2008; the section was editorially moved to a note under 51 U.S.C. 70501
+28f64fa79b4d,GENUINE_DEFECT,,D1,cosmetic,125.6 ends at (h); cross-reference to (j) is a slip
+9e71c6016861,GENUINE_DEFECT,,D1,cosmetic,36B(b)(2)(A) has no clauses after the 2010 restructuring; cross-reference slip
+796cdfbd490b,RESOLVED_BY_RULE,R5,,,2358 renumbered 4001 by Pub. L. 116-283; s1883(b)(1) covers references in other law
+7f3622d2cc20,RESOLVED_BY_RULE,R6,,,Protection attaches to receipt of grants under the Community Mental Health Centers Act; operates on grants received while that Act was in force (medium)
+c01ce4c51749,RESOLVED_BY_RULE,R6,,,Covers countries that have been determined under EAA s6(j)(1) while it was in force; the other listed determinations still operate (medium)
+fab06814c1dd,GENUINE_DEFECT,,D1,cosmetic,Reporting item points to 40 CFR 1036.108 which was consolidated into 1036.104
+511a8bb818cc,GENUINE_DEFECT,,D1,cosmetic,KNA land exchange (43 U.S.C. 1784 note) refers to purchases in accordance with subparagraph (A)(ii) but (A)(iii) authorizes purchase; slip
+c89480fe79ab,GENUINE_DEFECT,,D1,cosmetic,Report provision cites 43 U.S.C. 615ww which is no longer in the Code
+d4621f41259a,MISREAD,,,,2004 Federal Register guidance; E.O. 13166 was in force until 2025
+ee7983e53fd4,MISREAD,,,,FY2008 NDAA s711(a)(3) as amended has a subparagraph (C); the cross-reference resolves
+28ba774e8aaa,GENUINE_DEFECT,,D1,material,More stringent continuity requirements for critical markets are said to be set forth in 40.9 which is reserved
+fe540c4d7a29,RESOLVED_BY_RULE,R5,,,40 U.S.C. 484(k) restated as 550 by Pub. L. 107-217 whose s5(c) covers regulations
+d430fe64c254,RESOLVED_BY_RULE,R5,,,Safety Act s108(c) named; restated in 49 U.S.C. ch. 301 by Pub. L. 103-272 whose s6(b) covers regulations
+181befdce3b9,RESOLVED_BY_RULE,R6,,,Section expressly reflects 46(f) as of the 1975 Act; 50(d)(2) keeps 46(f) for pre-1991 property
+718842693997,MISREAD,,,,2003 Federal Register guidance; E.O. 13166 was in force until 2025
+660d38800d16,GENUINE_DEFECT,,D1,cosmetic,Regulation S definitions re-lettered; 230.902(o)(2) and (o)(7) now sit under (k); stale cross-reference
+c2ab1886cfbe,GENUINE_DEFECT,,D1,material,Sodbuster and swampbuster requirements found in 7 CFR part 1970 will apply; part 1970 has no sections
+bcbbb2980e7e,GENUINE_DEFECT,,D1,cosmetic,Documentation pursuant to NEPA s102 plus 40 CFR part 1500 and 36 CFR part 220 which no longer have sections; the statutory anchor remains
+3cbab5708bef,GENUINE_DEFECT,,D1,cosmetic,List of applicable regulations includes 7 CFR part 3407 which has no sections
+5d22a54dcc81,GENUINE_DEFECT,,D1,cosmetic,5 U.S.C. 310(f) does not exist; 3105 intended; typo
+0843a892e84b,TEXT_MISMATCH,,,,Citing section 42 CFR 136a.10 is not in the eCFR of 2026-12-11
+76b3224ffff0,RESOLVED_BY_RULE,R5,,,Federal Boat Safety Act provisions (old 46 U.S.C. 1467) restated by Pub. L. 98-89 whose references clause covers regulations
+4cdc283fd7cd,RESOLVED_BY_RULE,R6,,,1971 public utility elections under old 46(e); governs that regime
+3b63a621c621,UNKNOWN,,,,No local text of CARES Act s13004(b); the claim suggests the cited paragraph may itself be a slip
+3af8a50aa767,RESOLVED_BY_RULE,R5,,,41 U.S.C. 421 restated as 1303 by Pub. L. 111-350 whose references clause covers references in other law
+ebdc07246536,RESOLVED_BY_RULE,R8,,,Pub. L. 93-531 s16 omitted from the Code as special; still law
+7c7f335e6f6a,MISREAD,,,,E.O. 13742 is the order that revoked E.O. 13047; it cites the order in revoking it (medium; no local text)

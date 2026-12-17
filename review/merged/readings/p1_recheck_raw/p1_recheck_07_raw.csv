@@ -1,0 +1,31 @@
+source_id,verdict,rule_code,subtype,materiality,reason
+f29c58546e42,GENUINE_DEFECT,,D1,cosmetic,4224 applies sections 1196 (repealed 1955) and 4223; OLRC flags it
+364ca17121a2,GENUINE_DEFECT,,D1,cosmetic,1 CFR part 5l is a typo for part 51
+2956712804e1,RESOLVED_BY_RULE,R5,,,41 U.S.C. 405 restated in title 41 (1122) by Pub. L. 111-350 whose references clause covers references in other law
+5e9e9e4afcc0,GENUINE_DEFECT,,D1,cosmetic,Crime Victims Fund still cites 18 U.S.C. 3671(c)(2); that special-forfeiture section was renumbered 3681 and 3671 is now a different section; no references clause
+2f9fc024ea5c,GENUINE_DEFECT,,D1,cosmetic,One-stop partner list includes Second Chance Act s212 programs; s212 (later 34 U.S.C. 60532) repealed by Pub. L. 115-391 in 2018; the statute's own list has the same stale entry
+e02978bc2a0c,GENUINE_DEFECT,,D4,cosmetic,Health systems agency is defined by designation under 300l-4 which was repealed in 1986; the definition no longer picks out anything
+5ce7a51f9fff,UNKNOWN,,,,No local text of Pub. L. 102-375 s212(g)
+16c521afedcc,RESOLVED_BY_RULE,R8,,,Pub. L. 93-531 s11 omitted from the Code as special and not general; still law
+2ad07e1490ba,RESOLVED_BY_RULE,R9,,,7 U.S.C. 4a editorially reclassified into 7 U.S.C. 2(a)(2)-(11) (OLRC codification note)
+9f6a54a19a12,RESOLVED_BY_RULE,R6,,,46(f) normalization rules continue for pre-1991 property under 50(d)(2)
+dc0f55fe5b4c,RESOLVED_BY_RULE,R9,,,7 U.S.C. 4a editorially reclassified into 7 U.S.C. 2(a) (OLRC codification note)
+a1c3ce815ace,RESOLVED_BY_RULE,R6,,,Records a 2012 clean-data determination made under 51.1004(c) as then in force; the relocation to 51.1015 in 2016 does not undo it (medium)
+5582cfe45542,GENUINE_DEFECT,,D1,material,The Authority's review must follow 2423.29(a) which is reserved; the procedure it borrows is gone
+9387182e80ff,RESOLVED_BY_RULE,R5,,,NHPA named; restated in title 54 by Pub. L. 113-287 whose references clause covers references in regulations
+ba46979da5f0,RESOLVED_BY_RULE,R5,,,Seamen's Act s12 (old 46 U.S.C. 601) restated in title 46 by Pub. L. 98-89 whose references clause covers regulations
+05d8e426d78c,GENUINE_DEFECT,,D1,cosmetic,Authority cites 10 U.S.C. 133 repealed effective 2018
+0f096d06905a,RESOLVED_BY_RULE,R5,,,Old 31 U.S.C. 483a (cited as 483(a)) restated as 31 U.S.C. 9701 by Pub. L. 97-258 whose s4(b) covers references in regulations
+930f02b12344,TEXT_MISMATCH,,,,Citing section 42 CFR 136a.56 is not in the eCFR of 2026-12-11
+0d21e20cf57f,RESOLVED_BY_RULE,R6,,,Applies only to technical terminations in taxable years beginning before 2018 when 708(b)(1)(B) was in force
+38b817b77db9,RESOLVED_BY_RULE,R5,,,14 U.S.C. 641 redesignated by Pub. L. 115-282; s123(b)(1) covers references in regulations
+8bf89b18c627,GENUINE_DEFECT,,D1,material,Exhibit J says 7 CFR part 1970 applies to manufactured-home sites; part 1970 has no sections and no successor wording here
+092c6a62879e,GENUINE_DEFECT,,D1,cosmetic,Regulation cites 1221(3) redesignated 1221(a)(3) in 1999 with no references clause (see open question)
+4a2016197378,RESOLVED_BY_RULE,R6,,,Section is confined to fiscal year 1994 funding
+714ad8fe87d9,RESOLVED_BY_RULE,R6,,,1975 public-utility elections under 46(f) for the Tax Reduction Act of 1975 credit
+4f75c64588bb,UNKNOWN,,,,No local text of the 2013 Federal Register paragraph
+3b17e3613efd,GENUINE_DEFECT,,D1,cosmetic,Single Audit Act is 31 U.S.C. chapter 75 not section 75; the Act is named
+8a8f96e11ecf,RESOLVED_BY_RULE,R5,,,14 U.S.C. 360 redesignated by Pub. L. 115-282; s123(b)(1) covers references in regulations
+5dd59c8ffc9e,UNKNOWN,,,,No local text of the 2022 Federal Register paragraph; whether it relies on revoked E.O. 13892 or mentions it historically is unknown
+6101e40efdf8,UNKNOWN,,,,2003 Federal Register document; whether 903.2(d)(1) existed then needs the 2003 CFR
+85ba8f709ada,RESOLVED_BY_RULE,R8,,,Act of March 3 1891 s15 (Annette Islands Reserve) omitted from the Code but still law (medium)

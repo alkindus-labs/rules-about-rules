@@ -1,0 +1,1517 @@
+source_id,citation,kind,lexifina_status,gemini_answer,gemini_reason_code,gemini_materiality,gemini_spent,claude_answer,claude_reason_code,claude_materiality,claude_spent,result,material,live
+0002788ab4c6,40 CFR 202.10(g),contradiction,withdrew or set aside,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+0008d566ce92,47 CFR 54.703(d),gap,withdrew or set aside,falls,NO_OVERLAP,,True,stands,,cosmetic,True,readers disagree,False,False
+0053c6247979,48 CFR 252.225-7017,contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+005751a13c42,20 U.S.C. 7973(d),contradiction,stands behind,stands,,material,True,falls,RESOLVED_BY_RULE,,True,readers disagree,False,False
+008b280d50df,10 CFR 434.517,contradiction,stands behind,stands,,material,True,stands,,material,True,real,True,False
+00b072fa71ab,49 U.S.C. 31142(c)(2),contradiction,withdrew or set aside,stands,,material,False,stands,,material,False,real,True,True
+00b623b97699,26 CFR 1.409(p)-1T(f)(2)(iv)(B)(3),impossibleRule,stands behind,stands,,material,True,stands,,cosmetic,True,real,False,False
+00c5cd356976,42 CFR 405.1801(i),contradiction,stands behind,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+00eb1c8daf87,45 CFR 2555.105(1),circular,cured,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+00f3f724d748,14 CFR 135.91(a),contradiction,cured,stands,,material,False,stands,,material,False,real,True,True
+0113e2059f41,37 CFR 42.2,conflictingDefinition,stands behind,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+012d57389430,"12 CFR part 226, Appendix K to Part 226, paragraph (b)(4)(ii)",conflictingDefinition,withdrew or set aside,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+015e35efbb9c,15 CFR 754.4(d)(1),contradiction,withdrew or set aside,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+01e0652fd2a3,42 CFR 435.831(a)(3),contradiction,cured,stands,,material,False,falls,RESOLVED_BY_RULE,,False,readers disagree,False,True
+02218c24a7f2,38 CFR 36.4327(a)(2)(iii)(A),contradiction,withdrew or set aside,stands,,material,False,falls,SATISFIABLE,,False,readers disagree,False,True
+023c4c6968b1,7 CFR 1430.407(j),contradiction,stands behind,stands,,material,False,stands,,cosmetic,False,real,False,True
+0278cba8623f,7 CFR 1421.302(c),invertedRule,stands behind,stands,,material,False,stands,,cosmetic,False,real,False,True
+02b151574eb1,2 CFR 1122.1(a),contradiction,stands behind,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+02c7c76dd6a1,33 CFR 154.105,circular,stands behind,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+02ff09e63fbb,5 U.S.C. 5542(h)(2)(A)(ii)(III),impossibleRule,stands behind,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+03007eb33163,28 CFR 124.14(e)(3),impossibleRule,withdrew or set aside,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+0354dde04be2,12 CFR 324.32(d),contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+035aab206ca6,22 U.S.C. 6431(c)(1),contradiction,cured,stands,,material,False,stands,,material,False,real,True,True
+03644490912d,42 U.S.C. 5189d(b),impossibleRule,stands behind,stands,,material,False,stands,,cosmetic,False,real,False,True
+03eef8bc4630,14 CFR 158.37(b)(1)(i)(A),contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+040c11adc253,18 CFR 1317.105(1),circular,cured,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+0440e2875a60,14 CFR 1251.503(g),conflictingDefinition,stands behind,stands,,material,False,stands,,cosmetic,False,real,False,True
+0451d00550ef,21 CFR 213.94(e)(1),conflictingDefinition,withdrew or set aside,stands,,material,False,stands,,material,False,real,True,True
+047c8ad6b4f5,25 CFR 273.106(4),circular,stands behind,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+04fc09c69bdb,7 CFR 245.6a(g)(5),contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+05719c666060,40 CFR 86.1816-08(i)(3)(ii),contradiction,stands behind,stands,,material,True,falls,SATISFIABLE,,True,readers disagree,False,False
+0584fa7ee6d9,5 U.S.C. 2302(c)(2)(C)(iii)(III),impossibleRule,stands behind,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+062d0024b5fd,49 U.S.C. 13905(e),contradiction,cured,stands,,material,False,falls,RESOLVED_BY_RULE,,False,readers disagree,False,True
+062d3219d47d,40 CFR 52.2308(e),contradiction,stands behind,stands,,cosmetic,True,stands,,cosmetic,True,real,False,False
+06341aa3ff6e,29 CFR 1614.703(f)(3),contradiction,withdrew or set aside,stands,,cosmetic,False,falls,MISREAD,,False,readers disagree,False,True
+06382dda1d1e,34 CFR 685.210(b)(2)(ii)(B),impossibleRule,withdrew or set aside,stands,,cosmetic,False,falls,SATISFIABLE,,False,readers disagree,False,True
+06585d1e4c2a,40 CFR 86.084-2(4),gap,stands behind,stands,,material,True,stands,,cosmetic,True,real,False,False
+065de1324afa,40 CFR 81.319,contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+0689c20cdbd6,30 CFR 48.22(a)(1)(ii),circular,stands behind,stands,,material,False,stands,,cosmetic,False,real,False,True
+06d83ff05788,29 CFR 1915.51(d)(1)(ii),contradiction,withdrew or set aside,falls,SATISFIABLE,,False,falls,SATISFIABLE,,False,no problem,False,True
+06d8a8bd97c8,40 CFR 60.47Da(g),contradiction,cured,falls,SATISFIABLE,,False,falls,SATISFIABLE,,False,no problem,False,True
+06fa8044127f,47 CFR 27.1507(c)(2),contradiction,cured,stands,,material,False,stands,,material,False,real,True,True
+07303535f614,40 CFR 63.11601(b)(1)(ii),contradiction,stands behind,stands,,material,False,stands,,cosmetic,False,real,False,True
+0785b4076a16,16 U.S.C. 824a-3(m)(2)(A),contradiction,withdrew or set aside,stands,,material,False,falls,RESOLVED_BY_RULE,,False,readers disagree,False,True
+07aea2c5279e,14 CFR 91.205(a),contradiction,cured,stands,,material,False,falls,RESOLVED_BY_RULE,,False,readers disagree,False,True
+0872b5d6b28f,10 CFR 1703.108(g),contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+089617e8ee1f,41 CFR 105-56.015(n),conflictingDefinition,stands behind,stands,,material,False,stands,,cosmetic,False,real,False,True
+089c3bd3181f,40 CFR 63.184(b)(2)(iii)(A),contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+08a0a16958be,26 CFR 1.507-6(a),invertedRule,stands behind,stands,,material,False,stands,,cosmetic,False,real,False,True
+08df1e97f399,34 CFR 682.305(a)(3)(ii)(B),contradiction,stands behind,stands,,material,True,stands,,material,True,real,True,False
+098c2c4e488e,"FR Doc. 04-22207 (2004), heading 3, para. 4",contradiction,withdrew or set aside,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+0993430f0b0e,40 CFR 63.8000(d)(1)(iii)(A),invertedRule,stands behind,stands,,material,False,stands,,cosmetic,False,real,False,True
+09ae3bb539c5,"Pub. L. 117-2, § 1101(f)",impossibleRule,stands behind,stands,,material,True,stands,,material,True,real,True,False
+09be4e31158b,40 CFR 63.9030(c),gap,stands behind,stands,,material,True,stands,,cosmetic,True,real,False,False
+0a1aacf73465,19 U.S.C. 2606(b)(2),contradiction,stands behind,falls,MISREAD,,False,falls,MISREAD,,False,no problem,False,True
+0a68ef3ebfbf,40 CFR 745.89(b)(1)(ii),contradiction,cured,stands,,material,False,stands,,material,False,real,True,True
+0aa5398d99c7,50 CFR 648.59(b)(3)(ii),invertedRule,stands behind,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+0accdc4e06be,45 CFR 2301.150(a)(3),invertedRule,stands behind,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+0add3f6b21e5,15 U.S.C. 77c(b)(1),contradiction,cured,stands,,material,False,stands,,cosmetic,False,real,False,True
+0af7e81fd8c9,50 CFR 260.2(4)(v),contradiction,stands behind,stands,,material,False,stands,,cosmetic,False,real,False,True
+0b4126ec3db8,30 CFR 1206.356(b)(1)(i),contradiction,stands behind,stands,,material,False,falls,RESOLVED_BY_RULE,,False,readers disagree,False,True
+0b5a2df54827,34 CFR 300.712(b),impossibleRule,withdrew or set aside,stands,,material,False,stands,,cosmetic,False,real,False,True
+0b6910bc50af,40 CFR 60.4905(a)(1)(i),contradiction,withdrew or set aside,stands,,material,False,falls,SATISFIABLE,,False,readers disagree,False,True
+0b79f31fa019,42 CFR 413.77(e)(1)(v),contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+0bddfdd11a1f,24 CFR 3280.402(v)(D),contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+0be86be9b73c,42 U.S.C. 3154g(a)(2)(A),circular,withdrew or set aside,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+0bfebb04f562,47 CFR 54.1304(a),contradiction,stands behind,stands,,material,True,stands,,material,True,real,True,False
+0c2ecff599f2,42 U.S.C. 5318a(b)(2),contradiction,withdrew or set aside,stands,,material,False,stands,,material,False,real,True,True
+0c7748128058,40 CFR 430.56(a)(2)(ii),invertedRule,stands behind,stands,,material,False,stands,,material,False,real,True,True
+0c96062ead26,26 CFR 1.48(e)-1(h)(2)(vi),contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+0cc734d9236e,21 CFR 1306.13(c),contradiction,withdrew or set aside,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+0d963fec290d,49 CFR 383.77(b)(2)(i)(C),impossibleRule,stands behind,stands,,material,False,stands,,material,False,real,True,True
+0dae467c9c7a,20 U.S.C. 1088(d)(4)(A),impossibleRule,withdrew or set aside,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+0db07c55f12b,19 CFR 182.95(g)(3)(i),contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+0dccda77832b,21 CFR 328.10(a),contradiction,cured,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+0de0bfafd79c,36 CFR 1235.50(a)(1),contradiction,cured,stands,,material,False,stands,,cosmetic,False,real,False,True
+0e1cc1c36749,28 CFR 54.105(1),circular,cured,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+0e5134f0d483,23 U.S.C. 327(b)(3)(B),impossibleRule,stands behind,stands,,material,False,stands,,cosmetic,False,real,False,True
+0e65efab8e03,50 CFR 648.200(f)(4)(ii)(E),contradiction,stands behind,stands,,material,False,stands,,cosmetic,False,real,False,True
+0ea2e57ff9df,29 CFR 1917.118(b),contradiction,stands behind,falls,SATISFIABLE,,False,falls,SATISFIABLE,,False,no problem,False,True
+0f8765c5964a,42 U.S.C. 297o(c)(1),contradiction,stands behind,falls,RESOLVED_BY_RULE,,False,falls,RESOLVED_BY_RULE,,False,no problem,False,True
+0f9a0a0ca681,26 U.S.C. 4947(a)(2)(B),impossibleRule,stands behind,stands,,material,False,stands,,cosmetic,False,real,False,True
+0fa4a1986cc9,16 U.S.C. 1601(e)(2),impossibleRule,stands behind,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+0fa7700bdf74,40 CFR 60.531(7),contradiction,stands behind,stands,,material,False,stands,,cosmetic,False,real,False,True
+0fb67d3f640d,"Pub. L. 114-87, § 1101(a)(5)(B)(d)(1)",contradiction,withdrew or set aside,stands,,material,True,stands,,cosmetic,True,real,False,False
+0fc074f8a021,42 U.S.C. 6311,impossibleRule,stands behind,stands,,material,False,stands,,cosmetic,False,real,False,True
+1001e0f4c8d3,42 CFR 484.345,conflictingDefinition,stands behind,stands,,material,False,stands,,cosmetic,False,real,False,True
+1037e160303c,40 CFR 52.46(c),contradiction,cured,stands,,material,False,falls,SATISFIABLE,,False,readers disagree,False,True
+103d0882ec18,40 CFR 63.3300(f),contradiction,stands behind,falls,RESOLVED_BY_RULE,,False,stands,,material,False,readers disagree,False,True
+109651c10cb8,22 U.S.C. 7002(b)(3)(F)(iii),contradiction,withdrew or set aside,stands,,material,False,falls,SATISFIABLE,,False,readers disagree,False,True
+10ceab4d6ff7,40 CFR 49.5511(b)(2),contradiction,stands behind,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+1148ec73bff1,40 CFR 52.2231(g),impossibleRule,stands behind,stands,,material,True,stands,,material,True,real,True,False
+114bdad22d2b,42 CFR 484.345(3),conflictingDefinition,stands behind,stands,,material,False,stands,,cosmetic,True,real,False,False
+11565ae99ef5,12 CFR 217.604(a)(4)(iii)(B),contradiction,withdrew or set aside,stands,,material,False,falls,SATISFIABLE,,False,readers disagree,False,True
+1188182bc386,7 U.S.C. 2036(a)(1),contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+11f0105e129b,13 CFR 315.2(4),conflictingDefinition,withdrew or set aside,stands,,material,False,falls,MISREAD,,False,readers disagree,False,True
+120d61022260,46 CFR 52.01-100(b),impossibleRule,stands behind,stands,,material,False,stands,,material,False,real,True,True
+121025a5cdb3,7 CFR 15e.150(a)(3),invertedRule,stands behind,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+124625758480,"Pub. L. 99-399, § 806(c)(3)(B)",contradiction,stands behind,stands,,material,True,stands,,cosmetic,True,real,False,False
+126fceddbbb7,45 CFR 155.335(j)(2)(iv)(B),impossibleRule,stands behind,stands,,material,False,stands,,material,False,real,True,True
+129936cc0e03,18 U.S.C. 3600(a)(10)(C)(ii),invertedRule,withdrew or set aside,stands,,material,False,falls,MISREAD,,False,readers disagree,False,True
+12fed534019b,10 CFR 1303.107(d)(1),invertedRule,stands behind,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+1354db133968,"15 CFR part 783, Supplement No 1 to Part 783",contradiction,stands behind,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+1393bfda1ff4,40 CFR 86.129-94(d)(7)(i)(A)(2),contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+13bff0bd05df,40 CFR 1054.630(a)(4),contradiction,withdrew or set aside,stands,,material,False,stands,,material,False,real,True,True
+13d8fce8bd48,"23 CFR part 658, Appendix C to Part 658",contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+13dbab08c0a5,21 U.S.C. 379j-72(a)(2)(A)(ii),contradiction,withdrew or set aside,stands,,material,False,falls,MISREAD,,False,readers disagree,False,True
+13e262b090c6,10 U.S.C. 1370a(g)(1),contradiction,cured,stands,,material,False,stands,,cosmetic,False,real,False,True
+1454e203cff0,"Pub. L. 118-63, § 1043(b)",impossibleRule,stands behind,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+145df21b177a,40 CFR 49.5512(e)(8)(v),contradiction,stands behind,stands,,material,False,falls,SATISFIABLE,,False,readers disagree,False,True
+145eb47d4e62,40 CFR 63.7825(g)(1)(iii)(B),invertedRule,stands behind,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+1462826bb525,37 U.S.C. 302j(e),contradiction,stands behind,stands,,material,True,stands,,material,True,real,True,False
+14738fb38d54,15 CFR 734.9(k)(1)(i),contradiction,withdrew or set aside,falls,MISREAD,,False,falls,MISREAD,,False,no problem,False,True
+149d3a37af84,42 CFR 8.12(i)(2)(vi),contradiction,stands behind,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+14f8828c6670,26 CFR 301.6323(j)-1(b)(4)(ii),contradiction,withdrew or set aside,falls,RESOLVED_BY_RULE,,False,falls,RESOLVED_BY_RULE,,False,no problem,False,True
+14f950ccddb7,10 CFR 11.15(e)(4)(ii),contradiction,stands behind,stands,,material,False,stands,,cosmetic,False,real,False,True
+150ca7466274,"29 CFR part 510, Appendix A to Part 510",invertedRule,stands behind,stands,,cosmetic,True,stands,,cosmetic,True,real,False,False
+1510d51374eb,7 CFR 1412.71(a)(2),impossibleRule,stands behind,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+152abc0ba33d,40 CFR 52.2285(e)(4),contradiction,cured,stands,,material,True,falls,RESOLVED_BY_RULE,,True,readers disagree,False,False
+156219a72d19,24 CFR 3280.1003(d)(1)(ii)(B),impossibleRule,withdrew or set aside,stands,,cosmetic,False,falls,NO_OVERLAP,,False,readers disagree,False,True
+159b9de309ce,50 CFR 17.108(c)(13)(xiii)(D),contradiction,stands behind,stands,,material,False,stands,,cosmetic,False,real,False,True
+159c0b8697c5,25 CFR 169.116(b)(3),contradiction,cured,stands,,material,False,falls,SATISFIABLE,,False,readers disagree,False,True
+159eae3e19b8,5 CFR 550.103(6)(iii),impossibleRule,stands behind,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+15c914d1c17a,7 CFR 277.18(c)(3)(i)(F),circular,stands behind,stands,,material,False,stands,,cosmetic,False,real,False,True
+164a188a283e,50 CFR 80.83(e),contradiction,cured,stands,,material,False,falls,NO_OVERLAP,,False,readers disagree,False,True
+16587eab6594,40 CFR 60.106(b)(3),contradiction,stands behind,stands,,material,False,stands,,cosmetic,False,real,False,True
+16c0e6673ea1,40 CFR 60.5580a,circular,stands behind,stands,,material,False,stands,,cosmetic,False,real,False,True
+16cd711d9cf1,45 CFR 411.114(d),contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+171e7fd1ed85,38 CFR 36.4306(b)(4),invertedRule,stands behind,stands,,material,False,falls,MISREAD,,False,readers disagree,False,True
+172d1a00c7a1,7 CFR 3.91(b)(1)(xx),invertedRule,stands behind,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+1746b287d6d3,40 CFR 63.11113(f)(2)(i),contradiction,withdrew or set aside,stands,,cosmetic,True,stands,,cosmetic,True,real,False,False
+1752c6a82c6a,10 CFR 51.50(d)(4),contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+175f27e141c2,42 CFR 423.782(a)(2)(iii),contradiction,stands behind,stands,,material,False,falls,SATISFIABLE,,False,readers disagree,False,True
+176a3aabcfd5,42 CFR 413.157(b)(1),contradiction,stands behind,stands,,material,True,stands,,cosmetic,True,real,False,False
+177aaa0f3165,24 CFR 881.502(a)(2)(i),contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+178ca8282cef,47 CFR 1.61(b)(1)(iii),contradiction,stands behind,stands,,material,False,stands,,cosmetic,False,real,False,True
+17aeecf69ae2,17 CFR 201.34(b)(4),invertedRule,stands behind,stands,,material,False,falls,RESOLVED_BY_RULE,,False,readers disagree,False,True
+17bf4f2311c1,21 CFR 514.11(e)(2),gap,stands behind,stands,,material,False,stands,,material,False,real,True,True
+17c0254692ce,43 U.S.C. 2902(9),circular,withdrew or set aside,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+17c280cbc1be,49 U.S.C. 44508(f)(1),contradiction,stands behind,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+17fc8b618a1e,47 CFR 76.2000(d)(1)(iii),contradiction,withdrew or set aside,stands,,material,True,falls,SATISFIABLE,,True,readers disagree,False,False
+182711520156,34 CFR 607.2(c),contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+18a82b1e24c9,26 CFR 1.6011-11(d)(3),contradiction,withdrew or set aside,falls,NO_OVERLAP,,False,falls,MISREAD,,False,no problem,False,True
+18c7cea096a5,37 CFR 202.24(a)(2),contradiction,stands behind,stands,,material,False,stands,,cosmetic,False,real,False,True
+18c984198766,10 U.S.C. 2004,contradiction,withdrew or set aside,stands,,material,False,falls,RESOLVED_BY_RULE,,False,readers disagree,False,True
+191a447d6086,40 CFR 97.43(c)(7),contradiction,cured,stands,,material,True,stands,,material,True,real,True,False
+19822a6d4fd6,17 CFR 37.3(a)(4),impossibleRule,withdrew or set aside,falls,MISREAD,,False,falls,MISREAD,,False,no problem,False,True
+199406d36bda,7 U.S.C. 5843(a)(2),contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+19b5660c48b4,45 CFR 148.316(b),contradiction,withdrew or set aside,stands,,cosmetic,True,stands,,cosmetic,True,real,False,False
+1a4947bd7f0c,"FR Doc. 97-16457 (1997), para. 2",contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+1a4f2818563d,10 CFR 431.102,conflictingDefinition,withdrew or set aside,falls,NO_OVERLAP,,False,falls,NO_OVERLAP,,False,no problem,False,True
+1a728d0f1031,40 CFR 62.15980(b)(4),contradiction,withdrew or set aside,stands,,material,False,stands,,cosmetic,False,real,False,True
+1a8d88989f18,"Pub. L. 119-21, § 5A(b)(2)",contradiction,withdrew or set aside,stands,,material,False,stands,,material,False,real,True,True
+1a8e1d0418e7,29 CFR 20.203(e),conflictingDefinition,stands behind,stands,,material,False,stands,,cosmetic,False,real,False,True
+1ad15ab9b670,49 CFR 192.3(4)(ii),gap,stands behind,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+1ae314cf1fd3,24 CFR 3280.402(v)(E),contradiction,stands behind,stands,,material,False,stands,,cosmetic,False,real,False,True
+1ae95744c2b2,7 CFR 250.69(a)(2),contradiction,stands behind,stands,,material,False,stands,,cosmetic,False,real,False,True
+1b2855a2bb4c,49 CFR 236.1021(h),contradiction,cured,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+1ba354ec3050,21 CFR 1.283(a)(1)(ii),contradiction,cured,stands,,material,False,stands,,material,False,real,True,True
+1bad033964ae,40 CFR 60.50b(b)(2),contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+1bdd3126368a,42 U.S.C. 6283(a)(3),invertedRule,stands behind,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+1c489347a49f,49 CFR 173.304(f)(6),impossibleRule,stands behind,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+1cda785e5fb9,49 CFR 538.5(a),contradiction,stands behind,falls,SATISFIABLE,,False,falls,SATISFIABLE,,True,no problem,False,False
+1cef3ff35a4b,20 CFR 618.665(b)(2),contradiction,withdrew or set aside,falls,MISREAD,,False,falls,MISREAD,,False,no problem,False,True
+1d0e68be43c9,7 U.S.C. 2000(b)(3),contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+1d25bc6f3e2a,50 CFR 660.79(zz)(7),contradiction,stands behind,stands,,material,False,stands,,cosmetic,False,real,False,True
+1d3c1a704929,9 CFR 3.28(b)(3)(ii),contradiction,stands behind,falls,SATISFIABLE,,False,falls,SATISFIABLE,,False,no problem,False,True
+1d5c483c9d8e,16 U.S.C. 3744(d)(2),contradiction,withdrew or set aside,stands,,material,False,falls,SATISFIABLE,,False,readers disagree,False,True
+1d68609572a3,47 CFR 101.1333(d)(2),gap,stands behind,stands,,material,False,stands,,cosmetic,False,real,False,True
+1db83cb9fdce,8 CFR 1003.2(g)(1),contradiction,cured,stands,,material,False,falls,RESOLVED_BY_RULE,,False,readers disagree,False,True
+1e3096160b06,43 CFR 51.27(e)(5)(x),contradiction,cured,stands,,material,False,falls,RESOLVED_BY_RULE,,False,readers disagree,False,True
+1e47a62bd066,12 CFR 1005.20(c),contradiction,cured,falls,SATISFIABLE,,False,falls,SATISFIABLE,,False,no problem,False,True
+1e9ea441913b,42 CFR 484.345(3),conflictingDefinition,stands behind,falls,NO_OVERLAP,,False,falls,NO_OVERLAP,,False,no problem,False,True
+1eab7efeee97,26 U.S.C. 163(j)(9)(C),circular,cured,stands,,material,False,stands,,cosmetic,False,real,False,True
+1ebba7f9f1ed,42 CFR 460.24(b),impossibleRule,stands behind,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+1ec18de64a5a,20 CFR 651.10(2),impossibleRule,stands behind,stands,,material,False,stands,,material,False,real,True,True
+1ec479ceaeb5,19 CFR 171.51(b)(6),contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+1ecc497d3822,5 CFR 1631.11(a)(4),contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+1efa96294393,31 CFR 501.701(b),contradiction,stands behind,stands,,cosmetic,False,falls,MISREAD,,False,readers disagree,False,True
+1f281b9ac039,42 U.S.C. 16391(e)(1),contradiction,withdrew or set aside,stands,,material,False,stands,,cosmetic,False,real,False,True
+1f2c4b226233,12 U.S.C. 635i-3(g)(2)(B),gap,withdrew or set aside,stands,,material,False,stands,,cosmetic,False,real,False,True
+1f402ce6e0a8,26 CFR 1.72-6(a)(3),contradiction,withdrew or set aside,stands,,material,False,stands,,cosmetic,False,real,False,True
+1f60fe369f71,47 CFR 80.371(c)(1)(ii),contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+1f94de8af98c,"Pub. L. 119-21, § 70411(a)(1)",circular,stands behind,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+1fa0440fe1a1,31 U.S.C. 5323(g)(3)(B)(ii)(II),impossibleRule,withdrew or set aside,stands,,material,False,falls,SATISFIABLE,,False,readers disagree,False,True
+1fa50e24bb93,7 CFR 305.9(d)(3),contradiction,withdrew or set aside,stands,,material,False,stands,,cosmetic,False,real,False,True
+1fac37d146de,40 CFR 62.14535(b),gap,stands behind,stands,,cosmetic,True,stands,,cosmetic,True,real,False,False
+1fc8d9301452,24 CFR 206.3,impossibleRule,stands behind,stands,,cosmetic,False,falls,SATISFIABLE,,False,readers disagree,False,True
+1fd7f9164d72,10 CFR 300.5(b)(1),contradiction,withdrew or set aside,stands,,material,False,stands,,cosmetic,True,real,False,False
+1fde0fa56e56,50 CFR 622.187(c)(1),contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+1fe4dd3324e1,"40 CFR part 266, Appendix IX to Part 266, paragraph (G)",contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+1ffb9463b327,10 CFR 71.71(c),contradiction,stands behind,stands,,material,False,stands,,cosmetic,False,real,False,True
+1ffd314b7cba,44 CFR 19.105(1),circular,cured,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+20470d610d7e,49 CFR 37.139,invertedRule,stands behind,stands,,cosmetic,False,stands,,cosmetic,True,real,False,False
+206b3a5579bc,43 U.S.C. 1629h(b)(1),impossibleRule,stands behind,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+20b0282797dd,47 CFR 95.1911(c),contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+21234116bf23,7 CFR 15a.105(1),circular,cured,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+21803a447c0f,12 CFR 205.20(c),contradiction,cured,falls,SATISFIABLE,,False,falls,SATISFIABLE,,False,no problem,False,True
+220947266c2b,"40 CFR part 50, Appendix T to Part 50, paragraph (c)(ii)(B)",contradiction,withdrew or set aside,stands,,material,False,stands,,material,False,real,True,True
+222bc143ccce,9 CFR 93.201(d),contradiction,cured,stands,,material,False,stands,,material,False,real,True,True
+2279c0928e56,14 CFR 171.315(a)(3),invertedRule,withdrew or set aside,stands,,material,False,stands,,material,False,real,True,True
+2305385e4a16,14 CFR 135.168(e),contradiction,stands behind,stands,,material,False,stands,,cosmetic,False,real,False,True
+23a5c588cb06,38 CFR 3.317(a)(1)(ii),impossibleRule,stands behind,stands,,material,False,stands,,material,False,real,True,True
+23b16300a9fe,42 U.S.C. 8803(a)(2),impossibleRule,stands behind,stands,,material,True,stands,,material,True,real,True,False
+23f0101f523c,"40 CFR part 63, Table 5 to Subpart AAAAA of Part 63",invertedRule,stands behind,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+23fe29511739,40 CFR 171.105(e)(6)(iii),invertedRule,stands behind,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+24549d7e24b2,37 CFR 201.28(j)(3)(viii),contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+245953e6a7e1,20 CFR 404.405(p),contradiction,withdrew or set aside,stands,,material,True,stands,,cosmetic,True,real,False,False
+2459c91691ee,42 CFR 484.205(i)(4)(iii)(D),gap,stands behind,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+2463010eddd5,42 U.S.C. 7410(k)(1)(B),contradiction,stands behind,stands,,material,False,stands,,cosmetic,False,real,False,True
+24745055f2a4,49 CFR 219.5,conflictingDefinition,stands behind,stands,,material,False,stands,,cosmetic,False,real,False,True
+24a48a50a9ca,47 CFR 76.607(a)(3)(ii)(B),gap,stands behind,stands,,material,False,stands,,material,False,real,True,True
+24bf6292417b,"Pub. L. 105-178, § 1110(e)(2)",contradiction,withdrew or set aside,stands,,material,True,falls,SATISFIABLE,,True,readers disagree,False,False
+24e1425194bd,7 CFR 1463.106(e)(3),contradiction,stands behind,stands,,material,True,stands,,material,True,real,True,False
+24eb773a1c08,14 CFR 61.161(b)(3),contradiction,stands behind,stands,,material,False,falls,SATISFIABLE,,False,readers disagree,False,True
+24eff28a7002,12 U.S.C. 5390(h)(14)(D),contradiction,withdrew or set aside,falls,MISREAD,,False,falls,MISREAD,,False,no problem,False,True
+24f0caffdbd3,12 U.S.C. 4567(e),impossibleRule,stands behind,stands,,material,False,stands,,material,False,real,True,True
+24f38503adda,49 CFR 385.609(a)(2),contradiction,withdrew or set aside,falls,SATISFIABLE,,False,falls,SATISFIABLE,,True,no problem,False,False
+25b30a2faca9,14 CFR 93.341(c)(5),contradiction,cured,stands,,material,False,stands,,material,False,real,True,True
+25e096a76ff9,21 CFR 510.600(c),contradiction,stands behind,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+260966ef3d0a,50 CFR 14.255(a)(2),contradiction,stands behind,stands,,material,False,stands,,material,True,real,True,False
+2626fb335bf7,12 CFR 271.16(g),contradiction,cured,stands,,material,False,falls,RESOLVED_BY_RULE,,False,readers disagree,False,True
+262a544cf583,49 U.S.C. 41718(i)(4)(A),impossibleRule,stands behind,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+2673b75fd0bd,19 CFR 24.16(g)(3)(iii),contradiction,withdrew or set aside,stands,,cosmetic,False,falls,RESOLVED_BY_RULE,,False,readers disagree,False,True
+2678a031897f,42 U.S.C. 8253(e)(4)(B)(i),contradiction,withdrew or set aside,stands,,material,True,stands,,material,True,real,True,False
+269110827b8b,45 CFR 149.510(c)(1)(iv)(A)(3),contradiction,stands behind,stands,,material,False,stands,,cosmetic,False,real,False,True
+26bf4aae0ca1,"10 CFR part 429, Appendix C to Subpart C of Part 429, paragraph (b)(7)(ii)",contradiction,stands behind,stands,,material,False,stands,,cosmetic,False,real,False,True
+26fbf4368a07,18 CFR 11.2(c)(4),impossibleRule,stands behind,stands,,material,True,stands,,material,True,real,True,False
+2736adc299bc,7 CFR 292.12(g),contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+27a3b660963a,41 CFR 105-60.804,contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+2807a12025fd,25 CFR 262.5(d),contradiction,cured,stands,,material,False,stands,,material,False,real,True,True
+2815b83ec032,28 CFR 50.10(d)(4),contradiction,withdrew or set aside,falls,SATISFIABLE,,False,falls,SATISFIABLE,,False,no problem,False,True
+281d6e04420a,"Pub. L. 107-56, § 415(a)",impossibleRule,stands behind,stands,,material,True,stands,,cosmetic,True,real,False,False
+2861479b2b5b,40 CFR 63.460(i)(2),contradiction,stands behind,falls,SATISFIABLE,,True,falls,SATISFIABLE,,True,no problem,False,False
+28655c435f74,49 U.S.C. 5312(e)(6)(C),circular,stands behind,stands,,material,False,stands,,cosmetic,False,real,False,True
+288605297052,32 CFR 766.11(c),contradiction,withdrew or set aside,stands,,material,False,stands,,material,False,real,True,True
+2894bb66b4f1,46 U.S.C. 53511(f)(1)(A),contradiction,cured,falls,MISREAD,,False,stands,,material,False,readers disagree,False,True
+28b026ff210a,12 U.S.C. 4110(d)(2)(G),contradiction,withdrew or set aside,stands,,material,False,falls,MISREAD,,False,readers disagree,False,True
+28dcd3d174b2,7 U.S.C. 1926a(g),contradiction,stands behind,stands,,material,False,stands,,cosmetic,False,real,False,True
+28ed0b79dc87,"40 CFR part 52, Appendix D to Part 52",contradiction,stands behind,stands,,material,False,stands,,cosmetic,False,real,False,True
+28effa27bf53,20 U.S.C. 9134(f)(4)(B),contradiction,cured,falls,RESOLVED_BY_RULE,,False,stands,,cosmetic,True,readers disagree,False,False
+2908aeee2406,49 CFR 26.35(b)(1),contradiction,cured,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+299793567c46,40 CFR 74.20(a)(3)(i),gap,stands behind,stands,,material,False,stands,,cosmetic,False,real,False,True
+29cf1c408d77,41 CFR 60-300.65(h)(2)(ii),contradiction,cured,stands,,material,False,stands,,material,False,real,True,True
+2a41aaab3c10,42 U.S.C. 6291(53),impossibleRule,withdrew or set aside,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+2a49d52942dd,"10 CFR part 431, Appendix B to Subpart G of Part 431",contradiction,stands behind,stands,,material,False,falls,SATISFIABLE,,False,readers disagree,False,True
+2ac7b545ac79,48 CFR 452.204-70(c),contradiction,cured,stands,,material,False,stands,,material,False,real,True,True
+2b120aab2f1b,40 CFR 122.26(d)(1)(iv)(D)(7),contradiction,withdrew or set aside,falls,SATISFIABLE,,False,falls,SATISFIABLE,,False,no problem,False,True
+2b2a2412523c,29 CFR 4903.1,impossibleRule,stands behind,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+2b8de1aca4d7,50 CFR 660.512(g)(1),invertedRule,stands behind,stands,,cosmetic,True,stands,,cosmetic,True,real,False,False
+2ba0117fa103,"Pub. L. 109-364, div. A, § 733(e)(2)",impossibleRule,stands behind,stands,,material,True,stands,,cosmetic,True,real,False,False
+2bb9198414aa,47 CFR 0.461(j),contradiction,withdrew or set aside,stands,,material,False,stands,,material,False,real,True,True
+2bdf57cab1d9,17 CFR 201.151(e)(3),contradiction,cured,stands,,material,False,stands,,cosmetic,False,real,False,True
+2be214ddefeb,40 CFR 266.602(c)(3),contradiction,stands behind,stands,,material,False,falls,SATISFIABLE,,False,readers disagree,False,True
+2c339dc25d71,49 CFR 238.303(e)(18)(iii),invertedRule,stands behind,stands,,material,False,stands,,material,False,real,True,True
+2c4598801428,12 CFR 404.10(i)(2)(ii),contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+2c4762366fc9,12 U.S.C. 5102(4)(B),impossibleRule,withdrew or set aside,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+2c4ea2201c05,42 U.S.C. 300t-12(c)(3)(B),contradiction,stands behind,stands,,material,False,falls,MISREAD,,False,readers disagree,False,True
+2c7b2a2f9fc3,40 CFR 63.5935(1),invertedRule,stands behind,stands,,material,False,stands,,material,False,real,True,True
+2cc2fc80b461,50 CFR 300.27(c)(4),impossibleRule,stands behind,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+2d0f12acabae,29 CFR 4022.63(e)(1),contradiction,withdrew or set aside,stands,,material,False,stands,,cosmetic,False,real,False,True
+2d99091dbff4,26 CFR 1.955-2(b)(5)(i),gap,stands behind,stands,,cosmetic,True,stands,,cosmetic,False,real,False,False
+2e37c3c5a076,8 U.S.C. 1182(n)(2)(G)(i),invertedRule,stands behind,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+2e48ad79382f,21 CFR 522.313b(e)(2)(iii)(A),contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+2e52046f8f74,31 CFR 802.104,contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+2e8a2f0deb61,22 CFR 64.2(f),circular,withdrew or set aside,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+2eafc5362d6b,42 U.S.C. 7541(c)(6)(A),contradiction,withdrew or set aside,falls,NO_OVERLAP,,False,falls,NO_OVERLAP,,False,no problem,False,True
+2ec4fd052c56,29 CFR 4043.23(f)(2)(ii),contradiction,withdrew or set aside,falls,MISREAD,,False,falls,MISREAD,,False,no problem,False,True
+2f41797028ac,7 CFR 52.2,conflictingDefinition,withdrew or set aside,stands,,cosmetic,False,falls,MISREAD,,False,readers disagree,False,True
+2fda78c7c83a,21 CFR 520.441(d)(4)(iii),contradiction,stands behind,falls,SATISFIABLE,,False,stands,,cosmetic,False,readers disagree,False,True
+3009bcdfaa57,27 CFR 70.92(d)(2)(ii),contradiction,withdrew or set aside,stands,,cosmetic,True,falls,SATISFIABLE,,True,readers disagree,False,False
+303fa609195b,21 CFR 1000.3(j)(1)(ii),circular,cured,stands,,cosmetic,False,falls,MISREAD,,False,readers disagree,False,True
+3051ba5fe9a2,40 CFR 68.120(e),impossibleRule,stands behind,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+3052df573a34,7 U.S.C. 1508(k)(10)(C)(i)(I),circular,stands behind,stands,,material,False,stands,,cosmetic,False,real,False,True
+306374cc7aed,24 CFR 983.208(d)(2)(iii),contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+306477e12a88,42 CFR 1007.21(c)(7),contradiction,withdrew or set aside,stands,,material,False,stands,,material,False,real,True,True
+309a66b7abdd,8 U.S.C. 1184(d)(1),contradiction,withdrew or set aside,stands,,material,False,falls,SATISFIABLE,,False,readers disagree,False,True
+30c945076a19,40 CFR 1068.245(c),contradiction,cured,falls,RESOLVED_BY_RULE,,False,falls,RESOLVED_BY_RULE,,False,no problem,False,True
+30d76b457938,9 CFR 3.28(b)(3)(ii),contradiction,withdrew or set aside,falls,SATISFIABLE,,False,falls,SATISFIABLE,,False,no problem,False,True
+315b0e3ec789,14 U.S.C. 4902(2)(B),impossibleRule,stands behind,stands,,material,False,stands,,material,False,real,True,True
+3177c4816b3c,40 CFR 268.39(e),contradiction,stands behind,falls,MISREAD,,True,falls,RESOLVED_BY_RULE,,True,no problem,False,False
+31947bedd95e,5 U.S.C. 5343(f)(1),contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+31cd2c9ab6d3,40 CFR 51.301,circular,stands behind,stands,,material,False,stands,,cosmetic,False,real,False,True
+3217b54dbccf,50 CFR 217.64(a)(3),contradiction,withdrew or set aside,falls,SATISFIABLE,,False,falls,SATISFIABLE,,False,no problem,False,True
+321d71f73e38,40 CFR 62.13109(b)(2),impossibleRule,stands behind,stands,,material,False,stands,,cosmetic,False,real,False,True
+322ece45eceb,25 CFR 700.145(a)(1)(ii),contradiction,stands behind,stands,,material,False,falls,SATISFIABLE,,False,readers disagree,False,True
+32320b8f9ad2,40 CFR 60.252(b),contradiction,withdrew or set aside,stands,,material,False,stands,,cosmetic,False,real,False,True
+324647d8c95c,36 CFR 404.4(g)(4)(ii),contradiction,withdrew or set aside,stands,,material,False,falls,SATISFIABLE,,False,readers disagree,False,True
+32486649a234,26 CFR 1.274-11(b)(1)(ii),contradiction,stands behind,stands,,material,False,stands,,cosmetic,False,real,False,True
+324cc1658819,22 CFR 227.600(c),contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+3260e0986a79,8 CFR 204.2(a)(1)(iii)(F),contradiction,cured,stands,,material,False,stands,,cosmetic,False,real,False,True
+3298385ee122,40 CFR 52.2285(e),impossibleRule,withdrew or set aside,stands,,material,True,stands,,cosmetic,True,real,False,False
+32b58ad7d5f4,44 CFR 18.600(c),contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+32ca738f57ab,43 U.S.C. 3203(b)(1)(A),impossibleRule,stands behind,stands,,cosmetic,True,stands,,cosmetic,True,real,False,False
+33343402fd4e,40 CFR 421.292(d),invertedRule,stands behind,stands,,material,False,stands,,cosmetic,False,real,False,True
+3353e0d3f786,45 CFR 1148.10(b)(2),contradiction,cured,stands,,material,False,stands,,material,False,real,True,True
+3355f68cacb4,6 U.S.C. 609(b)(4)(B)(ii),contradiction,stands behind,stands,,material,False,stands,,cosmetic,False,real,False,True
+3392bb2d3c26,5 CFR 2635.1004(f)(1),contradiction,withdrew or set aside,stands,,cosmetic,False,falls,SATISFIABLE,,False,readers disagree,False,True
+33d73a22de96,12 CFR 721.3(b)(2)(iv)(A),contradiction,withdrew or set aside,stands,,material,False,falls,SATISFIABLE,,False,readers disagree,False,True
+33e83986cda9,10 U.S.C. 3744(a)(16),contradiction,withdrew or set aside,stands,,material,False,stands,,material,False,real,True,True
+33fbe472fe57,20 U.S.C. 1092(g)(2),contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+3439d8311058,49 CFR 1111.10(c),contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+3479cbe0f46c,40 CFR 147.1750(a),impossibleRule,stands behind,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+34af93dffa33,47 CFR 1.2105(a)(3),contradiction,withdrew or set aside,stands,,material,False,stands,,material,False,real,True,True
+34d81741f4da,46 CFR 54.05-20(a),contradiction,stands behind,stands,,cosmetic,False,stands,,material,False,real,False,True
+34dce712fa75,42 U.S.C. 677(d)(4),contradiction,cured,stands,,material,False,stands,,material,False,real,True,True
+350de0789248,26 CFR 20.2053-6(c)(1),impossibleRule,stands behind,stands,,cosmetic,True,stands,,cosmetic,True,real,False,False
+35329c75790d,34 CFR 685.303(d)(3)(ii),contradiction,cured,stands,,material,False,stands,,cosmetic,False,real,False,True
+35335fe52ee5,49 U.S.C. 41714(i)(4),contradiction,withdrew or set aside,stands,,material,False,stands,,cosmetic,False,real,False,True
+353fe8887237,10 CFR 50.43,contradiction,withdrew or set aside,stands,,material,False,stands,,cosmetic,False,real,False,True
+35452354b12b,49 CFR 178.814(e)(2),impossibleRule,stands behind,stands,,material,False,stands,,cosmetic,False,real,False,True
+354ed85ec1be,50 CFR 23.5,impossibleRule,stands behind,stands,,material,False,stands,,cosmetic,False,real,False,True
+358c585fcb33,36 CFR 7.3(f)(2),contradiction,withdrew or set aside,stands,,material,False,falls,MISREAD,,False,readers disagree,False,True
+35c4a9351e27,31 U.S.C. 310(g)(7)(A),contradiction,stands behind,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+35e0b37a9098,33 CFR 164.72(c),contradiction,withdrew or set aside,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+3629619eecfb,38 CFR 14.600(c)(2),contradiction,stands behind,falls,SATISFIABLE,,False,falls,SATISFIABLE,,False,no problem,False,True
+363397d96b78,20 CFR 901.11(l)(4),contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+366f08819265,49 CFR 173.32(i)(8),contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+367d511d0cd5,19 CFR 181.82(b)(3)(ii),contradiction,withdrew or set aside,falls,MISREAD,,True,falls,MISREAD,,True,no problem,False,False
+368e2fd80768,8 CFR 103.6(d),contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+36a27316691a,32 CFR 1662.11(g)(2),contradiction,withdrew or set aside,stands,,material,False,stands,,material,False,real,True,True
+36a6ba0e6410,42 U.S.C. 290hh(c)(3),contradiction,cured,stands,,material,False,stands,,material,False,real,True,True
+36aa086fef13,26 CFR 1.45X-4(c)(4)(v),contradiction,withdrew or set aside,stands,,material,False,stands,,material,False,real,True,True
+36d846ae0ead,15 U.S.C. 2057c(g)(2)(B),contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+36ff4360d6cc,26 CFR 1.672(f)-2(c),impossibleRule,stands behind,stands,,cosmetic,True,stands,,cosmetic,True,real,False,False
+37020962c041,50 CFR 217.305(b)(8),contradiction,withdrew or set aside,stands,,material,False,stands,,material,False,real,True,True
+371197b1040a,22 CFR 212.5(b)(4),contradiction,stands behind,stands,,cosmetic,False,stands,,material,False,real,False,True
+3745617ce3bc,18 CFR 385.606(e),impossibleRule,withdrew or set aside,stands,,material,False,stands,,material,False,real,True,True
+3745d0d20b6e,38 CFR 21.5294(d)(3)(iv),contradiction,cured,stands,,cosmetic,True,stands,,cosmetic,False,real,False,False
+37ae1c29f97d,40 CFR 63.365(b)(5)(ii)(B),invertedRule,stands behind,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+37c6fbb00e23,10 CFR 5.105(1),circular,cured,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+37d58a9a535f,49 CFR 173.61(e)(5),contradiction,cured,stands,,material,False,stands,,material,False,real,True,True
+37fa101921a6,20 CFR 655.737(c),contradiction,cured,stands,,material,False,stands,,material,False,real,True,True
+3823a61699ec,45 CFR 162.1202(e),contradiction,stands behind,stands,,material,False,stands,,cosmetic,False,real,False,True
+382abd2fa767,26 CFR 1.752-2(b)(3)(ii)(D)(6),contradiction,stands behind,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+382d7da91bc7,50 CFR 32.22(e)(1)(v)(F),contradiction,cured,stands,,material,False,stands,,material,False,real,True,True
+383f389c4203,24 CFR 570.496(d)(9),contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+3852724d8eea,36 CFR 1211.105(1),circular,cured,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+38aa372d50b4,"Pub. L. 118-31, div. A, § 812(b)(1)",impossibleRule,stands behind,stands,,material,False,stands,,cosmetic,False,real,False,True
+38b13c6b4f1f,37 CFR 201.28(l)(1),contradiction,stands behind,stands,,material,False,falls,RESOLVED_BY_RULE,,False,readers disagree,False,True
+3942031dfee4,45 CFR 156.155(a)(3)(i),contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+394541043944,7 CFR 1739.3,conflictingDefinition,stands behind,stands,,material,False,falls,NO_OVERLAP,,False,readers disagree,False,True
+395a02c1c444,50 CFR 218.64(a)(2)(ii),contradiction,cured,stands,,material,False,stands,,material,False,real,True,True
+396015029e15,49 CFR 225.5(4),impossibleRule,stands behind,stands,,material,False,stands,,cosmetic,False,real,False,True
+399073a292db,14 CFR 125.227(g),impossibleRule,stands behind,stands,,cosmetic,False,falls,MISREAD,,False,readers disagree,False,True
+39e43b4d8b58,"40 CFR part 63, Table 1 to Subpart FFFFFF of Part 63",contradiction,withdrew or set aside,stands,,material,False,falls,NO_OVERLAP,,False,readers disagree,False,True
+39e8494ee089,33 U.S.C. 1286(d),contradiction,withdrew or set aside,stands,,material,True,stands,,cosmetic,True,real,False,False
+3a0bc767f44a,41 CFR 101-4.105(1),circular,stands behind,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+3a0f50d6e981,40 CFR 442.2(a),conflictingDefinition,stands behind,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+3a12fa6fb68d,10 CFR 429.46(a)(2)(ii),invertedRule,stands behind,stands,,material,False,stands,,material,False,real,True,True
+3a1df890718a,21 CFR 558.575(e)(1),contradiction,stands behind,stands,,material,False,stands,,cosmetic,False,real,False,True
+3a500710401f,7 CFR 201.58(b)(7)(i),contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+3a5eaf2a04cb,26 CFR 1.663(c)-2(b),contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+3a70043ecb4f,46 U.S.C. 3106(d),contradiction,cured,stands,,material,False,stands,,material,False,real,True,True
+3a857b8bcc35,42 CFR 447.203(c)(2),contradiction,stands behind,stands,,material,False,stands,,cosmetic,False,real,False,True
+3a90f135d3c2,45 CFR 1168.400(g)(1),gap,stands behind,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+3abbf3db680c,12 CFR 217.202(i)(vi),impossibleRule,stands behind,stands,,material,False,stands,,material,False,real,True,True
+3adef503dd7a,14 CFR 121.331(c)(3),contradiction,withdrew or set aside,falls,SATISFIABLE,,False,falls,SATISFIABLE,,False,no problem,False,True
+3b3e500a3a4e,49 CFR 173.336(a),contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+3b5b5359192f,26 CFR 1.1400Z2(f)-1(d),impossibleRule,stands behind,stands,,material,True,stands,,cosmetic,True,real,False,False
+3b6d82273ab9,21 CFR 520.2240b(d)(1)(ii),contradiction,stands behind,stands,,material,False,stands,,cosmetic,False,real,False,True
+3b783db1138e,34 CFR 682.406(a)(12)(iv),contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+3b84a9a5e2fa,16 U.S.C. 410qq-1(c),contradiction,withdrew or set aside,stands,,material,False,stands,,material,False,real,True,True
+3b8a28d886f5,20 CFR 683.125(e),impossibleRule,stands behind,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+3b9f8763cfdc,47 CFR 25.202(h)(4),conflictingDefinition,stands behind,stands,,material,False,stands,,material,False,real,True,True
+3bc90ab1d560,40 CFR 1600.5(a),contradiction,withdrew or set aside,stands,,material,False,falls,RESOLVED_BY_RULE,,False,readers disagree,False,True
+3be94fe676a2,42 CFR 512.705,conflictingDefinition,stands behind,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+3c687e5b34c4,27 CFR 9.247(c)(8),impossibleRule,stands behind,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+3c85a5694cab,42 CFR 423.760(c)(2),impossibleRule,stands behind,stands,,material,False,stands,,material,False,real,True,True
+3c9a28a711ed,26 CFR 1.6045-4(c)(1)(iii),impossibleRule,withdrew or set aside,falls,RESOLVED_BY_RULE,,False,falls,MISREAD,,False,no problem,False,True
+3caa60f689a3,42 U.S.C. 18649(a)(1),impossibleRule,stands behind,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+3cd8ffb3db34,17 CFR 23.156(a)(3)(i)(B),contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+3d134fdb9a09,40 CFR 60.5392c(a)(1)(i),contradiction,withdrew or set aside,falls,SATISFIABLE,,False,falls,SATISFIABLE,,False,no problem,False,True
+3d687ff1cb12,46 CFR 153.2(3),contradiction,stands behind,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+3de3f84cf477,23 CFR 750.153(g),conflictingDefinition,stands behind,stands,,material,False,stands,,cosmetic,False,real,False,True
+3dff1d44fd29,49 CFR 387.41(a),impossibleRule,stands behind,stands,,cosmetic,False,falls,MISREAD,,False,readers disagree,False,True
+3e01438d44ad,34 CFR 682.603(i)(3)(ii),contradiction,withdrew or set aside,stands,,material,True,falls,SATISFIABLE,,False,readers disagree,False,False
+3e510b9d8226,22 U.S.C. 9424(6)(B),impossibleRule,stands behind,stands,,material,False,stands,,cosmetic,False,real,False,True
+3e65de3b3afa,26 CFR 1.382-7(g)(4),contradiction,stands behind,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+3e81b5951d8b,7 CFR 990.1(2),conflictingDefinition,stands behind,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+3ebfa16336c7,45 CFR 149.610(b)(1)(vi)(A),contradiction,stands behind,falls,SATISFIABLE,,False,falls,SATISFIABLE,,False,no problem,False,True
+3efcc06d1478,9 CFR 3.15(f)(3),contradiction,stands behind,falls,SATISFIABLE,,False,falls,SATISFIABLE,,False,no problem,False,True
+3f112f5c22ff,40 CFR 60.539(b),contradiction,stands behind,stands,,cosmetic,False,stands,,material,False,real,False,True
+3f2026bf6993,8 CFR 215.24(e)(5),contradiction,withdrew or set aside,stands,,material,False,falls,SATISFIABLE,,False,readers disagree,False,True
+3f3cd717b432,42 U.S.C. 16161(e),contradiction,withdrew or set aside,falls,SATISFIABLE,,True,stands,,cosmetic,True,readers disagree,False,False
+3f75a803298d,38 CFR 21.7639(c)(2)(i),contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+3f7d0827ca91,22 U.S.C. 10813(e)(2),contradiction,withdrew or set aside,stands,,material,False,stands,,material,False,real,True,True
+3f83ddc1ac20,40 CFR 600.513-08(b)(1),contradiction,withdrew or set aside,falls,RESOLVED_BY_RULE,,False,falls,RESOLVED_BY_RULE,,False,no problem,False,True
+3faac044f2ee,"Pub. L. 111-148, § 3131(d)(5)(E)",impossibleRule,stands behind,stands,,material,True,falls,SATISFIABLE,,True,readers disagree,False,False
+3fe7a388d90c,24 CFR 9.170(g)(3)(iii),contradiction,withdrew or set aside,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+4011ac0d8d55,50 CFR 679.40(a)(10)(i),contradiction,stands behind,falls,RESOLVED_BY_RULE,,False,falls,RESOLVED_BY_RULE,,False,no problem,False,True
+401250e72d77,"Executive Order 10077, sec. 5()",gap,stands behind,stands,,material,True,stands,,cosmetic,True,real,False,False
+406f06bb4e7e,12 CFR 5.43(d)(2)(i),contradiction,withdrew or set aside,stands,,material,False,stands,,material,False,real,True,True
+408681c9c739,"FR Doc. 98-27261 (1998), para. 32",contradiction,withdrew or set aside,stands,,material,False,stands,,material,False,real,True,True
+409e39260a68,33 CFR 151.06(a)(4),contradiction,stands behind,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+40d3e2b6a8b7,24 CFR 87.600(c),contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+40d52fbdaa4a,7 CFR 249.8(c)(1),contradiction,cured,stands,,material,False,stands,,material,False,real,True,True
+4105fd55a4f7,22 CFR 62.21(a),contradiction,stands behind,stands,,material,False,stands,,cosmetic,False,real,False,True
+4108f2dcc74e,30 CFR 1210.152(b),contradiction,cured,stands,,material,False,falls,SATISFIABLE,,False,readers disagree,False,True
+411598f8d8bc,40 CFR 86.1930(b)(2)(iv),contradiction,stands behind,stands,,cosmetic,True,stands,,cosmetic,True,real,False,False
+4137a72331d6,14 CFR 1216.400(d)(3),contradiction,stands behind,stands,,material,False,falls,SATISFIABLE,,False,readers disagree,False,True
+413de12cae90,7 U.S.C. 8716(f)(1)(A),impossibleRule,stands behind,falls,RESOLVED_BY_RULE,,True,falls,SATISFIABLE,,True,no problem,False,False
+4140c4a7ec93,42 U.S.C. 300d-81(f)(3),contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+4168781fd7bb,1 CFR 603.12(c),contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+422f73d1a40f,42 CFR 433.67(b),contradiction,cured,stands,,material,False,stands,,cosmetic,False,real,False,True
+4267106085a9,33 CFR 165.2015,circular,stands behind,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+427e6894c5e8,49 CFR 130.5(3),circular,stands behind,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+429f955a2fc5,31 CFR 29.302,conflictingDefinition,withdrew or set aside,stands,,cosmetic,False,stands,,material,False,real,False,True
+42d1d71bc7cb,47 U.S.C. 763(5)(A)(ii),impossibleRule,stands behind,stands,,material,True,stands,,material,True,real,True,False
+42d529602bfa,40 CFR 75.19(a)(2)(ii)(A),contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+42dd6ba8ca03,50 CFR 32.65(c),contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+42e54476bb9a,40 CFR 52.41(e)(6),contradiction,withdrew or set aside,stands,,material,False,stands,,material,False,real,True,True
+42f426386c97,38 CFR 61.80(r),contradiction,withdrew or set aside,stands,,material,False,stands,,material,False,real,True,True
+43110b6a72b8,18 U.S.C. 3626(e)(2)(A)(ii),impossibleRule,withdrew or set aside,stands,,material,False,falls,MISREAD,,False,readers disagree,False,True
+432bfcbe69dd,"40 CFR part 63, Table 1 to Subpart FFFFFF of Part 63",contradiction,withdrew or set aside,stands,,material,False,stands,,cosmetic,False,real,False,True
+4330944bc076,34 CFR 674.64(d)(1)(ii),contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+43b9a2dcffae,11 U.S.C. 727(a)(12),impossibleRule,stands behind,stands,,material,False,stands,,cosmetic,False,real,False,True
+44144ef4d72f,12 CFR 249.32(j)(1)(iii),contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+441682b8c07c,40 CFR 408.292(a),contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+4431a6b8a93f,29 CFR 1910.178(n)(7)(i),contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+4438fe730cb1,14 CFR 298.2(15),contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+44a2d73b8ebf,26 CFR 300.1(b),impossibleRule,stands behind,stands,,cosmetic,True,falls,RESOLVED_BY_RULE,,True,readers disagree,False,False
+44b95602b67d,50 CFR 622.403(b)(2)(ii),contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+44d6ab75bb46,10 CFR 15.21(b)(3)(ii),contradiction,withdrew or set aside,stands,,material,False,stands,,cosmetic,False,real,False,True
+44e2778cba2c,7 CFR 9.302(5),invertedRule,stands behind,stands,,material,True,stands,,cosmetic,True,real,False,False
+44f2249fce6c,"Pub. L. 117-263, div. A, § 882(f)(3)(B)",circular,withdrew or set aside,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+45208c6c0a2d,2 U.S.C. 166a(a)(2)(B)(i),impossibleRule,stands behind,stands,,cosmetic,False,falls,MISREAD,,False,readers disagree,False,True
+45388bdfd2ce,33 CFR 157.03(7)(iv)(C),conflictingDefinition,withdrew or set aside,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+4542d4c6f59d,29 U.S.C. 3331(b)(1)(B),impossibleRule,stands behind,stands,,material,False,stands,,material,False,real,True,True
+4586a3a7006f,50 CFR 22.6(3),contradiction,cured,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+46025130b462,12 U.S.C. 3348(a)(2),impossibleRule,stands behind,stands,,cosmetic,True,stands,,cosmetic,True,real,False,False
+4657e761a164,7 CFR 3.44(d)(3),impossibleRule,stands behind,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+46a3089aca4d,14 CFR 120.217(d)(4)(iii),contradiction,withdrew or set aside,stands,,material,False,falls,RESOLVED_BY_RULE,,False,readers disagree,False,True
+46d665c13f0e,9 CFR 130.7(a)(1),contradiction,withdrew or set aside,stands,,material,False,falls,SATISFIABLE,,False,readers disagree,False,True
+46eb69a98aff,33 U.S.C. 1281(k),impossibleRule,stands behind,falls,RESOLVED_BY_RULE,,True,stands,,cosmetic,True,readers disagree,False,False
+472d737b4878,24 CFR 3280.607(b)(2)(ii),contradiction,cured,stands,,material,False,stands,,material,False,real,True,True
+473c191567fd,33 CFR 165.1317(f),contradiction,cured,stands,,material,False,falls,OPEN_TERM,,False,readers disagree,False,True
+476cb84a9b7e,15 U.S.C. 9009(e)(2),contradiction,stands behind,stands,,material,True,stands,,material,True,real,True,False
+477e9709d967,47 CFR 101.103(h)(3)(iii),contradiction,withdrew or set aside,stands,,material,False,stands,,material,False,real,True,True
+478ab4dd14f7,20 U.S.C. 6083(d),contradiction,stands behind,falls,RESOLVED_BY_RULE,,True,falls,RESOLVED_BY_RULE,,True,no problem,False,False
+47d3f4232642,9 CFR 11.7(f)(2),contradiction,withdrew or set aside,stands,,material,False,falls,SATISFIABLE,,False,readers disagree,False,True
+47e7c3246eb1,50 CFR 679.91(c)(3)(iii)(A),contradiction,withdrew or set aside,falls,RESOLVED_BY_RULE,,False,stands,,material,False,readers disagree,False,True
+47ff89422094,31 CFR 363.27(f)(1),contradiction,withdrew or set aside,stands,,material,False,falls,SATISFIABLE,,False,readers disagree,False,True
+4803fde169ae,40 CFR 35.3160(d)(3)(iv),contradiction,withdrew or set aside,stands,,material,False,falls,OPEN_TERM,,False,readers disagree,False,True
+48a12e3279a4,25 U.S.C. 3803(e)(3)(B),contradiction,stands behind,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+48ab3dc411d5,26 CFR 1.338-5(d)(3)(i)(B),contradiction,withdrew or set aside,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+48b73448adff,12 CFR 226.18(s)(1),contradiction,cured,stands,,material,False,stands,,cosmetic,False,real,False,True
+48f4fc5259ef,42 U.S.C. 1396t(e)(2)(B),impossibleRule,stands behind,stands,,material,False,stands,,material,False,real,True,True
+48f77b2c18f3,26 CFR 31.3406(c)-1(d),contradiction,stands behind,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+490bf57fc2db,11 CFR 9410.10(a),contradiction,withdrew or set aside,falls,SATISFIABLE,,False,falls,SATISFIABLE,,False,no problem,False,True
+4913ad09bbaa,16 U.S.C. 6592c(a)(2),circular,cured,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+49797eb6ab84,7 CFR 3555.208(b)(1),contradiction,cured,stands,,material,False,falls,RESOLVED_BY_RULE,,False,readers disagree,False,True
+499897130f11,29 U.S.C. 2007(b)(1)(A),contradiction,withdrew or set aside,stands,,material,False,falls,MISREAD,,False,readers disagree,False,True
+49aa39af83b5,40 CFR 147.50(a),contradiction,stands behind,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+49b12f065289,"FR Doc. 2010-7527 (2010), heading 3, para. 8",contradiction,withdrew or set aside,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+49c63668f107,48 CFR 52.222-8,contradiction,stands behind,stands,,material,False,stands,,cosmetic,False,real,False,True
+49cdf503a3d8,26 U.S.C. 6039K(e)(3),impossibleRule,stands behind,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+49d6a5de6b0f,38 CFR 21.9570(l)(2),invertedRule,stands behind,stands,,material,True,stands,,cosmetic,False,real,False,False
+49e5a8c7a14e,50 CFR 37.32(b)(1),contradiction,withdrew or set aside,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+4a2d118000ac,40 CFR 180.356(a),contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+4a36fda73d36,47 CFR 90.619(b)(3),contradiction,stands behind,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+4a3e11043e48,38 CFR 36.4306(b)(3),invertedRule,stands behind,stands,,material,False,falls,MISREAD,,False,readers disagree,False,True
+4a56a11f4591,"40 CFR part 52, Appendix D to Part 52",contradiction,withdrew or set aside,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+4abae3d43451,16 U.S.C. 971h(b)(2),impossibleRule,stands behind,stands,,material,True,stands,,material,True,real,True,False
+4ae5a7f6046f,40 CFR 63.304(b)(8)(i),contradiction,stands behind,stands,,material,False,falls,SATISFIABLE,,False,readers disagree,False,True
+4b03d6f7259b,26 U.S.C. 125(j)(3)(A)(ii)(II),contradiction,withdrew or set aside,stands,,material,False,stands,,cosmetic,False,real,False,True
+4b7bc47d879b,30 CFR 580.71(a),impossibleRule,withdrew or set aside,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+4b7cb7bb791f,40 CFR 98.34(b)(3)(ii)(F),contradiction,withdrew or set aside,falls,SATISFIABLE,,False,falls,SATISFIABLE,,False,no problem,False,True
+4b86e6231138,38 CFR 17.272(a)(28),contradiction,withdrew or set aside,stands,,material,False,stands,,material,False,real,True,True
+4b99f6cbe943,40 CFR 60.5700(a)(3),contradiction,withdrew or set aside,falls,SATISFIABLE,,False,falls,SATISFIABLE,,False,no problem,False,True
+4b9fb1e63930,16 CFR 1211.14(f)(4)(ii)(C),contradiction,withdrew or set aside,falls,SATISFIABLE,,False,falls,SATISFIABLE,,False,no problem,False,True
+4be6c0b685d0,"Executive Order 8809, para. 2",impossibleRule,stands behind,stands,,material,False,stands,,cosmetic,False,real,False,True
+4bf8594481a6,17 CFR 37.3(c)(3)(iii),impossibleRule,stands behind,stands,,cosmetic,True,falls,MISREAD,,True,readers disagree,False,False
+4caa7eee7f1b,"Pub. L. 105-206, § 6009(e)(c)(3)(B)",impossibleRule,stands behind,stands,,material,True,stands,,material,True,real,True,False
+4cd90d87c224,42 U.S.C. 1395w-114c(g)(4)(B)(ii)(II)(aa),circular,stands behind,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+4cd9897a607e,26 U.S.C. 21(g)(3)(A),impossibleRule,withdrew or set aside,falls,RESOLVED_BY_RULE,,True,falls,RESOLVED_BY_RULE,,True,no problem,False,False
+4cda9ff6606c,49 U.S.C. 106(t)(2)(E),contradiction,cured,stands,,material,False,stands,,material,False,real,True,True
+4ce7ece9c1c2,40 CFR 63.184(b)(2)(iii)(C),contradiction,withdrew or set aside,stands,,material,False,stands,,cosmetic,False,real,False,True
+4d9afaa3fc1c,32 CFR 114.6(b)(1)(x),invertedRule,stands behind,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+4dee5d75eb45,21 CFR 1020.30(m),gap,withdrew or set aside,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+4e4453f6f209,47 CFR 54.1516(d),impossibleRule,stands behind,stands,,material,False,stands,,material,False,real,True,True
+4e5a9d753f48,48 CFR 639.107-70(b),impossibleRule,withdrew or set aside,stands,,cosmetic,False,falls,MISREAD,,False,readers disagree,False,True
+4e8a5d70cd1c,21 CFR 177.1050(g),contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+4e9dce2622de,21 CFR 524.1982(c)(1)(vi),contradiction,cured,stands,,material,False,stands,,material,False,real,True,True
+4ea1ec218286,32 CFR 1701.14(b),contradiction,withdrew or set aside,stands,,material,False,stands,,material,False,real,True,True
+4eb5e21df3b7,40 CFR 1051.105(c)(2),contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+4ec2eb8d52fe,45 CFR 309.75(e),contradiction,cured,stands,,material,False,stands,,material,False,real,True,True
+4f20166a5432,38 CFR 3.42,contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+4f5bf5fb79cd,15 U.S.C. 1693l-1(b)(4),impossibleRule,stands behind,stands,,cosmetic,False,falls,SATISFIABLE,,False,readers disagree,False,True
+4fb7e0467768,17 CFR 43.2(i)(ii),circular,cured,stands,,cosmetic,False,falls,MISREAD,,False,readers disagree,False,True
+4fd8d99d4c9f,12 U.S.C. 1831a(f)(3)(B)(iv),impossibleRule,stands behind,stands,,material,False,stands,,cosmetic,False,real,False,True
+4ff49eb92375,14 CFR 121.312(a)(1)(ii),impossibleRule,stands behind,stands,,material,False,stands,,cosmetic,False,real,False,True
+5039e6530432,"17 CFR part 420, Appendix A to Part 420, paragraph (4)",contradiction,withdrew or set aside,falls,SATISFIABLE,,False,falls,SATISFIABLE,,False,no problem,False,True
+505a3cac21d8,22 CFR 138.400(e),contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+506320821983,"Pub. L. 119-101, § 202(a)(4)(A)",circular,stands behind,stands,,material,False,stands,,cosmetic,False,real,False,True
+507d6cc1f4a6,12 CFR 249.3(4)(iii)(C)(2)(ii),conflictingDefinition,stands behind,stands,,material,False,stands,,cosmetic,False,real,False,True
+509012608351,45 CFR 1304.3(c),contradiction,withdrew or set aside,falls,TEXT_MISMATCH,,False,falls,TEXT_MISMATCH,,False,no problem,False,True
+50db69a4f8f2,42 CFR 413.89(e)(2)(ii)(A)(5),contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+50ea29b6487b,42 U.S.C. 283g(d)(3)(A),contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+50f7fbaa4be7,37 CFR 11.28(e),contradiction,withdrew or set aside,stands,,material,False,stands,,material,False,real,True,True
+50ff083ed705,42 U.S.C. 300d-81(f)(2),contradiction,stands behind,stands,,material,False,stands,,cosmetic,False,real,False,True
+51149edb8dbf,7 CFR 1416.302(2),circular,stands behind,stands,,material,False,stands,,material,False,real,True,True
+51379438c333,"FR Doc. 95-6511 (1995), para. 2",contradiction,stands behind,stands,,material,True,stands,,material,True,real,True,False
+514d77922587,27 CFR 70.98(a)(3)(iv),contradiction,withdrew or set aside,stands,,material,False,stands,,material,False,real,True,True
+51720e9d31b4,46 CFR 169.559(b),gap,stands behind,stands,,material,False,stands,,cosmetic,False,real,False,True
+51782dca86fa,20 CFR 404.1088(a),contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+517f6c8774a0,40 CFR 60.5580(4),contradiction,withdrew or set aside,stands,,material,False,stands,,cosmetic,False,real,False,True
+519128aa8896,12 CFR 252.170(d)(1)(i)(C),impossibleRule,stands behind,stands,,material,False,stands,,material,False,real,True,True
+520683f7bad2,15 U.S.C. 1264(c)(6)(C)(i),impossibleRule,stands behind,stands,,cosmetic,False,falls,NO_OVERLAP,,False,readers disagree,False,True
+5250fe62d8c2,26 U.S.C. 465(b)(4),contradiction,cured,stands,,cosmetic,False,falls,RESOLVED_BY_RULE,,False,readers disagree,False,True
+5272c7df784b,34 CFR 645.6(b)(2),impossibleRule,stands behind,stands,,material,False,stands,,material,False,real,True,True
+529b99cc541b,15 CFR 8a.105,circular,cured,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+52ba13b55782,21 CFR 524.1484h(c),contradiction,stands behind,falls,SATISFIABLE,,False,falls,SATISFIABLE,,False,no problem,False,True
+52cf2094a882,34 U.S.C. 12108(a)(2)(A),contradiction,stands behind,stands,,material,True,falls,SATISFIABLE,,True,readers disagree,False,False
+52de2cf1f93d,30 CFR 942.817(f)(1)(ii),contradiction,withdrew or set aside,falls,SATISFIABLE,,False,falls,SATISFIABLE,,False,no problem,False,True
+536ffda69123,38 CFR 36.4204(d)(6)(iv),contradiction,stands behind,falls,SATISFIABLE,,False,falls,SATISFIABLE,,False,no problem,False,True
+539c7fbcff36,12 U.S.C. 2279aa-5(a)(2)(F),invertedRule,stands behind,stands,,material,False,stands,,cosmetic,False,real,False,True
+53a8bf00839a,"2 CFR part 602, Appendix A to Part 602, paragraph (5)(i)",invertedRule,stands behind,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+53b23265530f,42 U.S.C. 7420(d)(3)(C)(ii),contradiction,stands behind,stands,,material,True,stands,,material,True,real,True,False
+53c601f17a4a,42 CFR 416.166(b),gap,stands behind,stands,,cosmetic,True,stands,,cosmetic,True,real,False,False
+53d4209576ca,13 CFR 125.6(f)(3),contradiction,withdrew or set aside,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+5451c940bec2,20 CFR 422.810(i)(1),contradiction,cured,stands,,material,False,stands,,cosmetic,False,real,False,True
+5482a44667dd,50 CFR 665.812(b)(2),contradiction,stands behind,stands,,material,False,stands,,cosmetic,False,real,False,True
+54b7360e5f97,49 CFR 387.5,conflictingDefinition,stands behind,stands,,cosmetic,False,falls,MISREAD,,False,readers disagree,False,True
+54d7fcf40776,47 CFR 61.26(g)(2),impossibleRule,withdrew or set aside,stands,,material,True,stands,,cosmetic,True,real,False,False
+55120a6bfb39,26 CFR 41.4483-3(c),contradiction,stands behind,stands,,material,False,stands,,cosmetic,False,real,False,True
+55354101ffcf,"Pub. L. 119-101, § 908(b)(3)",contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+555701818b49,34 CFR 682.202(a)(2)(v),contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+55946b25c3d8,42 CFR 418.114(b)(6)(i)(A),invertedRule,stands behind,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+55ac69d7868b,42 CFR 495.306(b)(2)(ii),contradiction,cured,stands,,material,False,stands,,material,True,real,True,False
+5608423ad399,"Pub. L. 102-325, § 452(a)",impossibleRule,stands behind,stands,,cosmetic,True,stands,,cosmetic,True,real,False,False
+565cc2802199,48 CFR 52.211-9,contradiction,withdrew or set aside,stands,,material,False,stands,,cosmetic,False,real,False,True
+56765259c49d,15 U.S.C. 9058a(g)(4)(B)(ii),contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+5685be1f99f5,17 CFR 205.2(j)(3)(ii),circular,stands behind,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+56b3d437be75,24 CFR 902.11(c),contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+56b517a2cafa,10 CFR 9.37(d)(4),contradiction,stands behind,falls,RESOLVED_BY_RULE,,False,falls,RESOLVED_BY_RULE,,False,no problem,False,True
+56c9978802d5,20 CFR 901.11(l)(4),contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+573a5333cf19,"19 CFR part 171, Appendix B to Part 171, paragraph (8)(i)(d)",impossibleRule,stands behind,stands,,cosmetic,False,stands,,material,False,real,False,True
+57545cdcc538,5 CFR 430.405(h)(4),contradiction,withdrew or set aside,stands,,material,False,falls,SATISFIABLE,,False,readers disagree,False,True
+57675a9ee99a,30 CFR 732.13(h),contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+57ae4369265c,6 CFR 124.7(b),contradiction,stands behind,stands,,material,False,falls,SATISFIABLE,,False,readers disagree,False,True
+57e3f9bb2122,42 CFR 423.2274(a)(E),contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+58516778c67f,37 U.S.C. 451(b)(10)(B),circular,withdrew or set aside,stands,,material,False,stands,,material,False,real,True,True
+585b75a7dbc1,42 CFR 427.303(b)(3),impossibleRule,stands behind,stands,,cosmetic,False,falls,SATISFIABLE,,False,readers disagree,False,True
+588f5ad24609,32 CFR 525.1(c),impossibleRule,stands behind,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+58b7f81d58ac,42 CFR 430.48(d)(5)(ii)(C),contradiction,withdrew or set aside,stands,,material,False,stands,,cosmetic,False,real,False,True
+58bdc9078fc9,8 CFR 1208.16(b)(3)(iii),contradiction,withdrew or set aside,falls,RESOLVED_BY_RULE,,False,falls,RESOLVED_BY_RULE,,False,no problem,False,True
+58bfdaf8fd44,27 CFR 24.66(a),impossibleRule,stands behind,stands,,material,False,stands,,cosmetic,False,real,False,True
+59213b157a36,47 CFR 25.218(h)(2),gap,stands behind,stands,,material,False,stands,,cosmetic,False,real,False,True
+592c6c793aea,20 U.S.C. 1065(d)(1),contradiction,withdrew or set aside,stands,,material,False,stands,,material,False,real,True,True
+5958dd54242b,34 CFR 1200.150(a)(3),invertedRule,stands behind,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+59f82e0a68fd,12 CFR 1026.40,contradiction,cured,stands,,material,False,stands,,material,False,real,True,True
+59f88623ae90,"40 CFR part 60, Appendix A 8 to Part 60, paragraph (c)",invertedRule,stands behind,stands,,material,False,stands,,material,False,real,True,True
+5a0506d78fb0,19 CFR 12.104h(b)(3),impossibleRule,stands behind,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+5a546dd0678c,26 CFR 1.1374-4(i)(4)(i)(C),contradiction,withdrew or set aside,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+5a8473195292,36 CFR 7.96(g)(4)(vi),contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+5ab8d38934c8,19 U.S.C. 4206(c),contradiction,withdrew or set aside,falls,RESOLVED_BY_RULE,,False,stands,,cosmetic,True,readers disagree,False,False
+5acaa2fa987c,42 U.S.C. 19281(b)(4)(L),contradiction,cured,stands,,material,False,stands,,cosmetic,False,real,False,True
+5aeb621f1ce2,"7 CFR part 1924, Exhibit H to Subpart A of Part 1924",circular,cured,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+5b1251514a66,40 CFR 766.35(a)(2)(i)(B)(4),impossibleRule,stands behind,stands,,material,True,stands,,cosmetic,True,real,False,False
+5b404a08b27d,38 CFR 21.443(a),contradiction,cured,falls,RESOLVED_BY_RULE,,False,falls,RESOLVED_BY_RULE,,False,no problem,False,True
+5b6433e0922a,42 U.S.C. 18071(b),contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+5b9561efbe20,26 CFR 301.7430-2(c)(3)(iii)(C),contradiction,stands behind,stands,,cosmetic,False,stands,,material,False,real,False,True
+5ba61ba19f24,20 U.S.C. 1067k(2),circular,cured,stands,,material,False,stands,,cosmetic,False,real,False,True
+5bc5dbc07581,26 CFR 301.9100-6T(i),contradiction,stands behind,stands,,cosmetic,True,stands,,cosmetic,True,real,False,False
+5bcca0671181,20 CFR 658.705(d),contradiction,withdrew or set aside,stands,,material,False,falls,MISREAD,,False,readers disagree,False,True
+5be385d213b8,20 CFR 404.241(c)(1)(iii),contradiction,stands behind,stands,,material,False,stands,,cosmetic,False,real,False,True
+5c07db7c91da,"Pub. L. 107-107, div. A, § 543(d)(2)(A)",gap,stands behind,stands,,cosmetic,True,falls,SATISFIABLE,,True,readers disagree,False,False
+5c0aa44b2353,40 CFR 84.25(a)(2)(iii),contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+5c656b642de4,48 CFR 225.1101(3),contradiction,withdrew or set aside,stands,,material,False,falls,RESOLVED_BY_RULE,,False,readers disagree,False,True
+5c6942609af0,40 CFR 419.44(b)(1),gap,stands behind,stands,,material,False,stands,,cosmetic,False,real,False,True
+5c6d99aeca0d,36 CFR 291.30(b)(4),contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+5c7c424ef047,40 CFR 116.3,circular,stands behind,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+5cd6ec74e844,50 CFR 217.294(f)(9),contradiction,stands behind,stands,,material,False,stands,,cosmetic,False,real,False,True
+5d11a2e9c0e5,42 CFR 411.206,impossibleRule,stands behind,stands,,material,False,stands,,cosmetic,False,real,False,True
+5d1696d47135,29 CFR 1610.15(e)(1),contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+5d2c543e033d,40 CFR 60.743(a)(3)(v)(B),impossibleRule,stands behind,stands,,material,False,stands,,material,False,real,True,True
+5d3fce4b44f4,16 U.S.C. 460tt(c)(1),contradiction,cured,stands,,material,False,stands,,material,False,real,True,True
+5d44ddfd0f4a,28 CFR 11.21(c),conflictingDefinition,stands behind,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+5de8fc766e5f,22 CFR 1701.150(a)(3),invertedRule,stands behind,stands,,material,False,stands,,cosmetic,False,real,False,True
+5e5a20f658ec,34 CFR 395.1(e),conflictingDefinition,stands behind,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+5eb0272da03f,21 CFR 520.2345d(d)(1)(ii),contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+5ec1ee2bab5a,33 CFR 155.5075(a)(2),contradiction,stands behind,stands,,material,False,falls,SATISFIABLE,,False,readers disagree,False,True
+5f2e7ad0e121,26 U.S.C. 83(i)(2)(C)(i)(II),circular,stands behind,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+5f84865594b3,49 CFR 40.265(c)(1)(iv)(A),contradiction,withdrew or set aside,stands,,material,False,falls,SATISFIABLE,,False,readers disagree,False,True
+5fc8d0f0ea9f,7 CFR 330.203(a)(2),contradiction,cured,stands,,cosmetic,False,falls,RESOLVED_BY_RULE,,False,readers disagree,False,True
+5fcc62714ce5,7 CFR 1430.404(b),contradiction,stands behind,stands,,material,False,stands,,cosmetic,False,real,False,True
+5fd548c849f3,42 CFR 406.13(e),impossibleRule,stands behind,stands,,material,False,stands,,cosmetic,False,real,False,True
+5fd5fcbdda8d,40 CFR 63.1930(a),contradiction,stands behind,stands,,material,True,stands,,cosmetic,True,real,False,False
+5ffad9ae774b,24 CFR 905.306(f),contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+6018c2e63604,47 CFR 76.55(e)(2)(i),contradiction,stands behind,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+602269c85f0a,37 CFR 201.11(h)(5),contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+603467a33724,14 CFR 135.156(b),contradiction,cured,stands,,material,False,falls,RESOLVED_BY_RULE,,False,readers disagree,False,True
+605021950c12,45 CFR 509.5(g),contradiction,stands behind,stands,,material,False,stands,,cosmetic,False,real,False,True
+605d393b5f56,29 CFR 1470.24(e)(2)(i),impossibleRule,stands behind,stands,,material,False,stands,,cosmetic,False,real,False,True
+60bc41f62365,12 CFR 261.16(g),contradiction,cured,stands,,material,False,falls,RESOLVED_BY_RULE,,False,readers disagree,False,True
+60cf39c0e6e8,32 CFR 199.10(b)(5),contradiction,withdrew or set aside,stands,,material,False,stands,,material,False,real,True,True
+60dd168d0a78,34 CFR 682.202(a)(6)(i)(A),contradiction,withdrew or set aside,stands,,material,True,stands,,cosmetic,True,real,False,False
+60ddca40c128,"Pub. L. 95-171, § 9(b)",contradiction,stands behind,stands,,material,True,stands,,material,True,real,True,False
+60fad9cb8b94,10 CFR 110.2(4)(ii),contradiction,withdrew or set aside,stands,,material,False,stands,,cosmetic,False,real,False,True
+6117431176a0,50 CFR 35.1,conflictingDefinition,stands behind,stands,,material,False,falls,TEXT_MISMATCH,,False,readers disagree,False,True
+611ab002dfe8,"Pub. L. 101-508, § 4106(d)(1)",contradiction,withdrew or set aside,stands,,material,True,stands,,material,True,real,True,False
+612261d8e4cc,48 CFR 31.205-16(b)(2)(i),gap,stands behind,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+614491edb54f,23 CFR 750.153(a),conflictingDefinition,stands behind,stands,,material,False,stands,,cosmetic,False,real,False,True
+6152c3ae1f39,9 CFR 319.303(d)(1),contradiction,stands behind,stands,,material,False,stands,,cosmetic,False,real,False,True
+6180a025ca5d,32 CFR 720.3(c)(3),gap,stands behind,stands,,material,False,stands,,material,False,real,True,True
+61944c9b04e2,26 CFR 1.860F-4(e)(1)(ii)(A)(3),impossibleRule,stands behind,stands,,cosmetic,True,stands,,cosmetic,True,real,False,False
+61c0b13a37a3,26 CFR 54.9815-2711(c)(1),impossibleRule,stands behind,stands,,cosmetic,True,stands,,cosmetic,True,real,False,False
+61ea84142a8d,34 U.S.C. 12511(b)(4),impossibleRule,stands behind,stands,,material,False,stands,,material,False,real,True,True
+6201b903e356,10 CFR 1042.105(1),circular,cured,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+6279b14fd140,5 CFR 831.1721(a)(4),contradiction,stands behind,stands,,cosmetic,False,falls,SATISFIABLE,,False,readers disagree,False,True
+628cc8edcfd4,12 CFR 271.2(b),circular,withdrew or set aside,falls,MISREAD,,False,falls,MISREAD,,False,no problem,False,True
+6355922f6cda,40 CFR 63.7825(h)(1)(iii)(B),invertedRule,stands behind,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+636f7235cf7a,31 CFR 800.219(d),contradiction,stands behind,stands,,material,False,stands,,cosmetic,False,real,False,True
+639e86699119,46 CFR 503.32(a)(1)(iii),invertedRule,stands behind,stands,,material,False,stands,,cosmetic,False,real,False,True
+63ce98b7f844,7 U.S.C. 9015(c),impossibleRule,withdrew or set aside,stands,,material,False,stands,,material,False,real,True,True
+63f18cf5747e,12 CFR 1026.2(a)(17)(v),contradiction,stands behind,stands,,material,False,stands,,cosmetic,False,real,False,True
+643c704e172d,"Pub. L. 118-159, div. A, § 569B(e)",impossibleRule,stands behind,stands,,material,True,stands,,cosmetic,True,real,False,False
+64d39eb248f5,42 U.S.C. 1581(c),impossibleRule,stands behind,falls,RESOLVED_BY_RULE,,True,stands,,cosmetic,True,readers disagree,False,False
+65175a23a236,42 U.S.C. 7436(g),impossibleRule,stands behind,falls,RESOLVED_BY_RULE,,False,falls,SATISFIABLE,,False,no problem,False,True
+6560d805cc7f,10 CFR 431.92(8)(iv),impossibleRule,stands behind,stands,,material,False,stands,,cosmetic,False,real,False,True
+65a82faee124,40 CFR 65.43(a)(4)(iii),contradiction,cured,stands,,material,False,stands,,cosmetic,False,real,False,True
+65b57d35627b,"2 CFR part 200, Appendix V to Part 200, paragraph (2)",contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+65ea5d30d785,14 CFR 382.9(e)(2),contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+6618ba095439,43 CFR 18.600(c),contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+668108223801,5 CFR 831.402,circular,stands behind,stands,,cosmetic,False,falls,MISREAD,,False,readers disagree,False,True
+6681cad995e4,30 CFR 75.820(d)(3),contradiction,withdrew or set aside,stands,,material,False,falls,SATISFIABLE,,False,readers disagree,False,True
+6689d819b8d1,42 U.S.C. 1761(a)(13)(C)(i),impossibleRule,stands behind,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+66fd27f38e3b,43 CFR 36.2(j),contradiction,stands behind,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+66fd5b02d69e,"49 CFR part 380, Appendix B to Part 380",contradiction,stands behind,stands,,material,False,falls,RESOLVED_BY_RULE,,False,readers disagree,False,True
+67548d05ca00,42 CFR 412.610(c)(2)(i)(B),contradiction,withdrew or set aside,stands,,cosmetic,False,falls,MISREAD,,False,readers disagree,False,True
+676d38d14fc4,40 CFR 434.63(c),contradiction,withdrew or set aside,stands,,material,False,falls,SATISFIABLE,,False,readers disagree,False,True
+676dd45f714b,31 CFR 536.507(a)(2),contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+678559a67e7d,40 CFR 49.164(b)(7),circular,stands behind,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+678a00e28495,42 U.S.C. 2210(i)(6)(B),contradiction,withdrew or set aside,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+679ed69a2a9b,43 CFR 3487.1(h)(1),invertedRule,stands behind,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+68649aac52c9,36 CFR 7.20(a)(8)(ii)(G),contradiction,stands behind,stands,,cosmetic,False,falls,SATISFIABLE,,False,readers disagree,False,True
+688040a9078f,24 CFR 92.3(e),contradiction,stands behind,stands,,material,True,stands,,material,True,real,True,False
+68afa1799300,49 CFR 173.303(a),contradiction,cured,stands,,material,False,falls,RESOLVED_BY_RULE,,False,readers disagree,False,True
+68ccb3fce839,42 CFR 423.100(5)(iii),impossibleRule,stands behind,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+68d79d7d8120,50 CFR 648.204(a)(2),impossibleRule,stands behind,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+69147b974cbf,42 U.S.C. 7671h(c),contradiction,withdrew or set aside,stands,,material,True,stands,,material,True,real,True,False
+693f1001d4cd,26 U.S.C. 805(a),contradiction,cured,stands,,material,False,stands,,material,False,real,True,True
+69446f6ea09d,20 CFR 404.702,impossibleRule,stands behind,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+694760554e0f,19 CFR 207.7(f)(3),contradiction,cured,stands,,material,False,falls,RESOLVED_BY_RULE,,False,readers disagree,False,True
+6957d0a74518,"14 CFR part 121, Appendix M to Part 121",impossibleRule,stands behind,stands,,material,False,stands,,cosmetic,False,real,False,True
+695da3e4cc01,50 CFR 32.64(a)(3)(iv)(A),contradiction,stands behind,stands,,material,False,falls,SATISFIABLE,,False,readers disagree,False,True
+698dab127d43,31 CFR 205.2,conflictingDefinition,stands behind,stands,,material,False,stands,,material,False,real,True,True
+69918f941380,10 U.S.C. 12733(3),contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+69b2f42bc501,14 CFR 61.195(l),contradiction,cured,stands,,material,False,stands,,cosmetic,False,real,False,True
+69f16645218c,18 U.S.C. 1028(b)(2)(B),contradiction,stands behind,stands,,material,False,falls,RESOLVED_BY_RULE,,False,readers disagree,False,True
+6a12fe8bdfaf,40 CFR 69.22(a)(2),contradiction,stands behind,stands,,material,True,stands,,material,True,real,True,False
+6a7110456beb,40 CFR 419.44(b)(2),gap,stands behind,stands,,material,False,stands,,cosmetic,False,real,False,True
+6b095233e0ca,30 CFR 46.5(f),contradiction,stands behind,stands,,material,False,falls,SATISFIABLE,,False,readers disagree,False,True
+6b5718668f32,46 CFR 95.05-10(e)(1),contradiction,stands behind,falls,SATISFIABLE,,False,falls,SATISFIABLE,,False,no problem,False,True
+6b7b8ff75859,26 CFR 1.883-5(d),contradiction,stands behind,stands,,material,True,stands,,cosmetic,False,real,False,False
+6b86f9e75ef6,40 CFR 195.20(e)(1),contradiction,stands behind,stands,,material,True,stands,,material,True,real,True,False
+6b930eb92219,12 U.S.C. 3101(15),circular,stands behind,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+6bdafaec5566,15 U.S.C. 1640(a)(2)(A)(i),contradiction,stands behind,stands,,material,False,falls,RESOLVED_BY_RULE,,False,readers disagree,False,True
+6bef2e9ad4d0,42 U.S.C. 6982(l),contradiction,withdrew or set aside,falls,RESOLVED_BY_RULE,,True,falls,RESOLVED_BY_RULE,,True,no problem,False,False
+6c3241170a11,"Pub. L. 116-283, div. A, § 519(a)",contradiction,withdrew or set aside,stands,,material,False,stands,,cosmetic,False,real,False,True
+6c34cab48eee,46 CFR 10.221(c),contradiction,cured,stands,,material,False,stands,,material,False,real,True,True
+6c4960795fa9,"14 CFR part 420, Appendix E to Part 420",contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+6c54739286c0,22 U.S.C. 2511(c)(2)(G),contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+6c714e371efc,40 CFR 63.1368,contradiction,withdrew or set aside,falls,SATISFIABLE,,False,falls,SATISFIABLE,,False,no problem,False,True
+6c75bb760d5a,38 CFR 3.276(e)(4),contradiction,stands behind,stands,,cosmetic,False,stands,,cosmetic,True,real,False,False
+6c8b7a2ead3f,7 CFR 3555.101(d)(3)(vi),contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+6cd672a6ab43,33 CFR 117.1041(b)(2),contradiction,stands behind,falls,SATISFIABLE,,False,stands,,material,False,readers disagree,False,True
+6cd7ab600a6c,42 U.S.C. 12747(b)(3),gap,stands behind,stands,,material,True,stands,,cosmetic,True,real,False,False
+6d479668315f,49 U.S.C. 13905(f)(3),impossibleRule,stands behind,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+6d52460433ce,25 U.S.C. 2012,impossibleRule,withdrew or set aside,stands,,material,False,stands,,material,False,real,True,True
+6d7c1c9c7693,30 CFR 77.103(c),impossibleRule,stands behind,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+6dea0e77dce4,50 CFR 660.512(f)(2),impossibleRule,stands behind,stands,,material,True,stands,,cosmetic,True,real,False,False
+6e2452676b98,42 U.S.C. 1320b-9a(f)(1)(A),contradiction,stands behind,stands,,material,False,stands,,material,True,real,True,False
+6e40ddcf326d,15 U.S.C. 1194(e)(5)(C)(i),impossibleRule,stands behind,stands,,cosmetic,False,falls,MISREAD,,False,readers disagree,False,True
+6e542ff0895b,21 CFR 101.9(c)(7),contradiction,withdrew or set aside,falls,SATISFIABLE,,False,falls,SATISFIABLE,,False,no problem,False,True
+6e860625791b,37 U.S.C. 101(18),circular,stands behind,stands,,cosmetic,False,falls,MISREAD,,False,readers disagree,False,True
+6ea881bd32b1,40 CFR 63.1260,contradiction,withdrew or set aside,falls,SATISFIABLE,,False,falls,SATISFIABLE,,False,no problem,False,True
+6f09b764e0c1,42 U.S.C. 4014(a)(2),invertedRule,stands behind,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+6f3b3c95e1bd,14 CFR 139.315(c),contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+6f3c3ef72d36,42 U.S.C. 291i(c)(2)(A)(ii),contradiction,stands behind,stands,,material,True,stands,,material,True,real,True,False
+6f3f8efe88d7,44 CFR 61.11(f),contradiction,stands behind,stands,,material,False,stands,,cosmetic,False,real,False,True
+6f4b7f816046,12 CFR 169.2(c),contradiction,stands behind,stands,,material,False,falls,SATISFIABLE,,False,readers disagree,False,True
+6f51e98796c2,36 CFR 223.118(b),impossibleRule,stands behind,stands,,material,False,stands,,cosmetic,False,real,False,True
+6f5946504cdc,12 CFR 324.142(k)(4),contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+6f6dc53bef28,46 U.S.C. 51509(f)(1),contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+6f6f9862d264,38 CFR 21.5066(a),contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+6faf517d8cd3,20 CFR 200.4(k)(1),contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+6fc418d5c909,42 CFR 423.128(d)(5)(v),contradiction,stands behind,stands,,material,False,falls,SATISFIABLE,,False,readers disagree,False,True
+6fcea62a8495,31 CFR 21.600(c),contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+700074a702ac,42 U.S.C. 296(17),conflictingDefinition,stands behind,stands,,material,False,stands,,material,False,real,True,True
+700b78d6b8ea,34 CFR 222.2(i)(3)(v)(B),contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+7021307fa647,"40 CFR part 75, Appendix C to Part 75",contradiction,withdrew or set aside,stands,,material,False,falls,SATISFIABLE,,False,readers disagree,False,True
+70810a252c8c,15 U.S.C. 2227(g)(3)(B),invertedRule,stands behind,stands,,cosmetic,True,stands,,cosmetic,True,real,False,False
+70cc20ecbc3b,47 CFR 80.57(b)(6),conflictingDefinition,stands behind,stands,,material,False,stands,,cosmetic,False,real,False,True
+7141c1024c6b,11 CFR 9034.4(e)(3),contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+71443ba6fe0c,15 U.S.C. 1681j(a)(1)(C)(i),contradiction,stands behind,stands,,cosmetic,False,stands,,cosmetic,True,real,False,False
+716607be0b15,5 U.S.C. 5347(g)(1),impossibleRule,stands behind,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+71c3da91ae84,12 CFR 268.704(b)(1)(i),contradiction,stands behind,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+71c9daefc378,26 CFR 1.884-2(b),invertedRule,stands behind,stands,,cosmetic,True,stands,,cosmetic,True,real,False,False
+722deb2a138e,13 CFR 126.801(b)(5),contradiction,stands behind,stands,,material,False,stands,,cosmetic,False,real,False,True
+7257a353b25a,23 CFR 635.109(a),contradiction,cured,stands,,material,False,stands,,material,False,real,True,True
+72b327e1c8ce,5 CFR 831.632(e)(1)(ii),contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+72cef0419f49,50 CFR 600.1009(e),contradiction,withdrew or set aside,stands,,material,False,falls,SATISFIABLE,,False,readers disagree,False,True
+72d148cfae19,45 CFR 162.1202(d),contradiction,stands behind,stands,,material,False,falls,SATISFIABLE,,False,readers disagree,False,True
+72f418871893,25 CFR 542.6(b)(4)(i),gap,stands behind,stands,,material,False,stands,,cosmetic,False,real,False,True
+731a61f6e5f6,"Pub. L. 119-60, div. A, § 1235(b)(4)",invertedRule,stands behind,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+735b403c172c,18 CFR 1301.11(e)(1),contradiction,stands behind,stands,,material,False,stands,,cosmetic,False,real,False,True
+736b4af8f766,7 CFR 1205.24(b),invertedRule,stands behind,stands,,material,False,stands,,cosmetic,False,real,False,True
+7380b274518b,7 CFR 52.3761(b)(12)(i),gap,stands behind,stands,,material,False,stands,,material,False,real,True,True
+739e99277129,40 CFR 63.8595(f)(4)(ii),contradiction,stands behind,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+73dece248781,40 CFR 5.105(1),circular,cured,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+73df9a47464d,28 CFR 802.10(i)(1)(i),contradiction,cured,stands,,material,False,stands,,cosmetic,False,real,False,True
+73df9d931558,38 U.S.C. 8111(g)(7),circular,cured,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+73ec8203e2f0,45 CFR 305.40(a)(3),contradiction,stands behind,stands,,material,False,stands,,cosmetic,False,real,False,True
+73f0e57b06c1,14 CFR 125.207(b),contradiction,stands behind,stands,,material,False,falls,MISREAD,,False,readers disagree,False,True
+742f010a332d,47 CFR 78.40(b),contradiction,stands behind,stands,,material,True,stands,,material,True,real,True,False
+746eabcacd93,40 CFR 63.11113(f),contradiction,cured,stands,,material,True,falls,RESOLVED_BY_RULE,,True,readers disagree,False,False
+74906f0ee05e,49 CFR 173.27(f)(3),contradiction,stands behind,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+749a18af023a,10 CFR 9.37(g)(1)(iii),contradiction,cured,stands,,material,False,stands,,material,False,real,True,True
+74f720d57405,48 CFR 47.501,impossibleRule,withdrew or set aside,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+75090c0c0e27,29 U.S.C. 1344(c),contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+75617e639c44,48 CFR 204.7106(b)(ii)(C),contradiction,cured,stands,,material,False,stands,,cosmetic,False,real,False,True
+7575e6809a9f,7 CFR 1030.7(h)(7)(i),contradiction,withdrew or set aside,falls,MISREAD,,False,falls,MISREAD,,False,no problem,False,True
+75ae4e4be725,46 CFR 129.340(p)(3),contradiction,cured,stands,,material,False,falls,RESOLVED_BY_RULE,,False,readers disagree,False,True
+75b543620bdd,42 CFR 405.1842(e)(1),contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+75d876e7a4b8,"14 CFR part 36, Appendix G to Part 36, paragraph (i)(4)",invertedRule,stands behind,stands,,material,False,stands,,cosmetic,False,real,False,True
+75ebfba94564,"15 CFR part 742, Supplement No 8 to Part 742, paragraph (b)(5)",contradiction,cured,stands,,material,False,stands,,cosmetic,False,real,False,True
+760455dc4c2c,37 CFR 210.34(d)(1),contradiction,cured,stands,,material,False,stands,,material,False,real,True,True
+761ca2ed76f7,10 CFR 431.102,conflictingDefinition,stands behind,falls,NO_OVERLAP,,False,falls,NO_OVERLAP,,False,no problem,False,True
+7684c7a93074,48 CFR 42.1502(b),contradiction,cured,stands,,material,False,stands,,material,False,real,True,True
+76df98b81bc9,"FR Doc. 06-2941 (2006), heading 8, para. 2",contradiction,stands behind,stands,,cosmetic,True,stands,,cosmetic,False,real,False,False
+76ff7385566f,12 U.S.C. 2279aa-2(a)(5)(C),impossibleRule,withdrew or set aside,stands,,cosmetic,False,falls,NO_OVERLAP,,False,readers disagree,False,True
+77169e06816b,45 CFR 1182.15(a)(2),contradiction,cured,falls,SATISFIABLE,,False,falls,RESOLVED_BY_RULE,,False,no problem,False,True
+7723ac8acf72,25 CFR 224.116(b),invertedRule,stands behind,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+774822a2a370,7 CFR 1421.3(2),impossibleRule,stands behind,stands,,material,False,stands,,cosmetic,False,real,False,True
+775471c9c1e5,30 CFR 7.100(a)(3)(iv),impossibleRule,stands behind,stands,,cosmetic,False,falls,MISREAD,,False,readers disagree,False,True
+7757ce7580d6,31 CFR 316.8(c)(1)(iii),contradiction,stands behind,falls,MISREAD,,True,stands,,cosmetic,True,readers disagree,False,False
+77cf43edf0f3,24 CFR 9.170(h)(2),contradiction,withdrew or set aside,stands,,material,False,falls,SATISFIABLE,,False,readers disagree,False,True
+77e4d407194a,42 CFR 8.34,invertedRule,stands behind,stands,,material,False,stands,,cosmetic,False,real,False,True
+78095a018285,16 U.S.C. 410aaa-81a(c)(3),contradiction,stands behind,stands,,material,False,stands,,cosmetic,False,real,False,True
+78151d635981,49 CFR 1312.1(c),circular,cured,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+781943509e87,15 U.S.C. 638(q)(3)(D)(i),contradiction,cured,stands,,material,False,stands,,material,False,real,True,True
+7849906fdeb4,5 CFR 550.101(a)(1),contradiction,cured,stands,,material,False,stands,,cosmetic,False,real,False,True
+786b6ba432d6,7 U.S.C. 6204(b)(4),impossibleRule,withdrew or set aside,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+787c5cb2dab8,22 CFR 146.105(1),circular,cured,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+788127d653ba,49 CFR 271.11,contradiction,stands behind,falls,RESOLVED_BY_RULE,,False,falls,RESOLVED_BY_RULE,,False,no problem,False,True
+78892561e459,28 CFR 42.206(b),contradiction,withdrew or set aside,stands,,material,False,stands,,material,False,real,True,True
+7909f50ab138,19 CFR 12.73(e)(6),contradiction,cured,falls,RESOLVED_BY_RULE,,False,falls,RESOLVED_BY_RULE,,False,no problem,False,True
+792bf6cb63ba,"31 CFR part 321, Appendix to Part 321, paragraph (e)(3)",contradiction,stands behind,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+79609065dc24,8 CFR 245.23(d)(3),contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+7971bd251cfe,7 CFR 5001.306(b),impossibleRule,withdrew or set aside,stands,,cosmetic,False,falls,MISREAD,,False,readers disagree,False,True
+799307e5a414,"Proclamation 10522, sec. 11(3)",contradiction,stands behind,stands,,material,True,stands,,material,True,real,True,False
+79a5b7e186f6,7 CFR 625.8(f),contradiction,withdrew or set aside,falls,SATISFIABLE,,False,falls,SATISFIABLE,,False,no problem,False,True
+79ab6be100c5,10 CFR 429.68(a)(2)(ii),invertedRule,stands behind,stands,,material,False,stands,,material,False,real,True,True
+79f69610a3b1,45 U.S.C. 231n(j)(5)(D)(i),contradiction,withdrew or set aside,stands,,material,False,falls,SATISFIABLE,,False,readers disagree,False,True
+7a3861182ec6,40 CFR 63.304(b)(8)(ii),contradiction,withdrew or set aside,falls,SATISFIABLE,,False,falls,SATISFIABLE,,False,no problem,False,True
+7a40a4adf6f2,12 CFR 708a.301(3),conflictingDefinition,stands behind,stands,,material,False,stands,,cosmetic,False,real,False,True
+7a8a11248d60,21 CFR 520.602(a),impossibleRule,stands behind,stands,,material,False,stands,,cosmetic,False,real,False,True
+7a9e53fc3d97,47 CFR 1.1117(a)(2),contradiction,withdrew or set aside,stands,,material,False,stands,,material,False,real,True,True
+7af90e1592dc,24 CFR 27.107(c)(2),impossibleRule,withdrew or set aside,stands,,material,False,stands,,cosmetic,False,real,False,True
+7b1ca4100d23,26 CFR 1.1502-16(a)(1)(ii),contradiction,stands behind,stands,,material,False,stands,,cosmetic,False,real,False,True
+7b1e5d0070a2,33 CFR 117.1007(b)(1),contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+7b3d30e01c00,45 CFR 506.17(c),contradiction,stands behind,stands,,material,True,stands,,material,False,real,True,False
+7b4dc38d5913,37 CFR 11.28(d)(2),contradiction,cured,stands,,material,False,stands,,material,False,real,True,True
+7b58f40e4e52,30 CFR 585.500(c),contradiction,cured,falls,SATISFIABLE,,False,stands,,material,False,readers disagree,False,True
+7b6e024b608d,21 U.S.C. 360eee-3(e),contradiction,stands behind,stands,,material,False,stands,,cosmetic,False,real,False,True
+7b82b38d6749,40 CFR 60.5385b(a)(2),invertedRule,stands behind,stands,,material,False,stands,,cosmetic,False,real,False,True
+7bc33aafd5cd,28 CFR 8.2(2),contradiction,withdrew or set aside,falls,MISREAD,,False,falls,MISREAD,,False,no problem,False,True
+7bcdd6f6d077,40 CFR 471.55(g),impossibleRule,withdrew or set aside,stands,,material,False,stands,,material,False,real,True,True
+7bf092cf5ea6,45 CFR 5b.6(b)(1)(ii),invertedRule,stands behind,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+7c216a110786,24 CFR 1000.316(c)(2),gap,stands behind,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+7c22d4d0745e,42 U.S.C. 242c-1(c)(1),contradiction,cured,stands,,material,False,stands,,material,False,real,True,True
+7c33ea4725da,5 CFR 1201.27(b),contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+7c7447eccf1a,42 CFR 512.545(a)(4)(iii),contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+7ce4e9dc21d6,40 CFR 84.31(c)(3)(ii),contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+7d084ddf6d9e,40 CFR 63.1400(h)(6)(i),impossibleRule,stands behind,stands,,material,False,stands,,material,False,real,True,True
+7d2c36416eae,26 CFR 301.6241-2,circular,withdrew or set aside,stands,,cosmetic,False,falls,MISREAD,,False,readers disagree,False,True
+7d6e30732317,33 CFR 117.1089(b),contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+7d7cd4bf4426,37 U.S.C. 501(e)(1),impossibleRule,withdrew or set aside,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+7d7e1737cc11,12 CFR 206.2(b),circular,stands behind,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+7ddf5625f036,7 CFR 2.90(a)(8),contradiction,stands behind,falls,OPEN_TERM,,False,falls,OPEN_TERM,,False,no problem,False,True
+7e2eb65e95e1,"10 CFR part 431, Appendix D to Subpart F of Part 431, paragraph (b)",invertedRule,stands behind,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+7e4d7991232c,40 CFR 60.2145(a)(4),invertedRule,stands behind,stands,,material,False,stands,,material,False,real,True,True
+7e71a3f522d7,12 CFR 324.202(i)(vi),impossibleRule,stands behind,stands,,material,False,stands,,material,False,real,True,True
+7ec1f1109beb,9 CFR 77.31,invertedRule,stands behind,stands,,material,False,stands,,cosmetic,False,real,False,True
+7ee248d93c94,8 CFR 244.2(g),contradiction,stands behind,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+7ef24097c9c4,21 CFR 515.30(a),invertedRule,stands behind,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+7f574062fb1a,18 U.S.C. 666(d)(5),contradiction,stands behind,stands,,material,False,falls,MISREAD,,False,readers disagree,False,True
+7f91eb247182,40 CFR 59.401(5),impossibleRule,stands behind,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+7f9ae47dcf1a,40 CFR 423.16(e)(3)(ii)(B),invertedRule,stands behind,stands,,material,False,stands,,material,False,real,True,True
+7fd07bfb0bd3,14 CFR 61.1(i)(D),circular,cured,stands,,cosmetic,False,falls,MISREAD,,False,readers disagree,False,True
+7fd3cfe9d6da,42 CFR 414.210(g)(2)(i)(B),impossibleRule,stands behind,falls,MISREAD,,False,falls,MISREAD,,False,no problem,False,True
+7fddd08f6cb7,40 CFR 63.749(d)(3)(i),contradiction,stands behind,stands,,material,False,stands,,cosmetic,False,real,False,True
+8037d7a03589,7 CFR 1416.202,circular,withdrew or set aside,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+80a814bafe89,11 U.S.C. 362(c)(4)(D)(i)(III),invertedRule,stands behind,stands,,material,False,stands,,material,False,real,True,True
+80aaee0c6072,40 CFR 1042.650(b)(3),contradiction,cured,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+80b1eb5823d8,7 CFR 277.13(c)(5),impossibleRule,withdrew or set aside,stands,,cosmetic,False,falls,MISREAD,,False,readers disagree,False,True
+80b92f2fc0a0,40 CFR 63.751(b)(6)(iv),contradiction,cured,stands,,material,False,stands,,cosmetic,False,real,False,True
+80e9db509a63,22 CFR 229.105(1),circular,cured,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+80f5a27de2d5,49 CFR 1503.629(e)(2),contradiction,withdrew or set aside,stands,,material,False,stands,,material,False,real,True,True
+8112d67db007,26 CFR 1.737-3(e),contradiction,stands behind,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+811761d092ae,29 CFR 17.12(b),invertedRule,stands behind,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+81392cf9f24a,40 CFR 280.104(d),contradiction,stands behind,stands,,material,False,stands,,cosmetic,False,real,False,True
+81493d299754,"FR Doc. E8-17645 (2008), heading 26, para. 3",contradiction,stands behind,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+8158d5004b8d,46 U.S.C. 51302(c)(5),contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+81b1964fcae9,8 CFR 245a.1(b),conflictingDefinition,stands behind,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+81d39010a935,49 CFR 571.225(d),contradiction,cured,stands,,material,False,stands,,material,False,real,True,True
+820a2c613a21,24 CFR 221.255(e),contradiction,stands behind,stands,,material,True,stands,,material,True,real,True,False
+8251d530e389,"50 CFR part 680, Table 1 to Part 680",impossibleRule,stands behind,stands,,material,False,stands,,cosmetic,False,real,False,True
+829ff4f4a5d9,42 CFR 412.116(b)(3)(ii)(C),contradiction,cured,stands,,material,False,stands,,material,False,real,True,True
+82d1caab4c42,33 U.S.C. 2269(b)(4)(B),contradiction,withdrew or set aside,stands,,material,False,stands,,material,False,real,True,True
+82f62bf8291e,14 CFR 121.313(j),contradiction,withdrew or set aside,stands,,material,False,stands,,cosmetic,False,real,False,True
+83016b7ab807,42 U.S.C. 7546(b)(2)(B),contradiction,withdrew or set aside,stands,,material,False,falls,SATISFIABLE,,False,readers disagree,False,True
+83081caac89f,5 CFR 841.203(b),contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+83095f972aef,7 U.S.C. 1964(b)(2),impossibleRule,stands behind,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+83157a182d4a,42 U.S.C. 300ff-14(h)(3),contradiction,cured,stands,,material,False,falls,RESOLVED_BY_RULE,,False,readers disagree,False,True
+833ad740b8dd,26 CFR 1.1443-1(c),impossibleRule,stands behind,stands,,material,True,stands,,cosmetic,True,real,False,False
+83412636a6d7,47 CFR 25.121(a)(2),contradiction,cured,stands,,material,False,falls,RESOLVED_BY_RULE,,False,readers disagree,False,True
+839bea586ddf,12 CFR 790.2(a),contradiction,stands behind,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+83fb30b7c24d,25 CFR 115.605(a)(4),contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+83fdb863a08a,40 CFR 147.1400(a)(2),contradiction,stands behind,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+84234403f6b3,41 CFR 105-56.003(l),conflictingDefinition,stands behind,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+843c14ae5f38,47 CFR 78.105(a)(1)(iii)(B),contradiction,stands behind,stands,,material,False,stands,,cosmetic,False,real,False,True
+8446ac76d123,17 CFR 230.406(e),contradiction,withdrew or set aside,stands,,material,False,stands,,cosmetic,False,real,False,True
+846ea76a029b,26 CFR 514.2(a)(1),invertedRule,stands behind,stands,,cosmetic,True,stands,,cosmetic,False,real,False,False
+849dd101dabd,7 CFR 1469.21(d)(3),contradiction,cured,stands,,material,False,falls,SATISFIABLE,,False,readers disagree,False,True
+84eb8e06a4d5,15 U.S.C. 78o-10(e)(1)(A),invertedRule,stands behind,stands,,material,False,stands,,cosmetic,False,real,False,True
+84fb05aa2051,"40 CFR part 60, Table 1 to Subpart AAAA of Part 60",contradiction,withdrew or set aside,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+84fbcadc700f,15 U.S.C. 7706(f)(5)(C),impossibleRule,stands behind,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+85580edf34a3,40 CFR 79.55(g)(2),contradiction,withdrew or set aside,falls,SATISFIABLE,,False,falls,SATISFIABLE,,False,no problem,False,True
+859975f871f9,17 CFR 162.9(a),contradiction,cured,stands,,material,False,stands,,material,False,real,True,True
+85b3642383fd,29 CFR 570.58(a)(1),contradiction,cured,falls,RESOLVED_BY_RULE,,False,falls,RESOLVED_BY_RULE,,False,no problem,False,True
+85d81c32f450,42 U.S.C. 254b-2(e),contradiction,withdrew or set aside,stands,,material,False,stands,,material,False,real,True,True
+85f5e971ded3,40 CFR 63.1571(a)(6)(ii)(B)(2),invertedRule,stands behind,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+85ff24e4a0b9,13 CFR 117.15,contradiction,withdrew or set aside,falls,SATISFIABLE,,False,falls,SATISFIABLE,,False,no problem,False,True
+8618ba0cac3d,37 CFR 201.11(h)(3)(vi),contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+866f0058e88f,12 CFR 229.20(c),contradiction,withdrew or set aside,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+86d912832d10,18 U.S.C. 207(f)(2),impossibleRule,stands behind,stands,,material,False,stands,,material,False,real,True,True
+870bdaf19c56,24 CFR 26.52(l),contradiction,withdrew or set aside,stands,,material,False,falls,SATISFIABLE,,False,readers disagree,False,True
+870d8bb9041f,"40 CFR part 63, Table 3 to Subpart BB of Part 63",contradiction,stands behind,stands,,material,False,falls,SATISFIABLE,,False,readers disagree,False,True
+87140b039c06,32 CFR 705.35(b)(3),invertedRule,stands behind,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+871b04d1fded,46 CFR 57.06-4(h),contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+8789a0693b75,33 CFR 151.27(g),contradiction,stands behind,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+87db7915f59d,28 CFR 36.304(d)(L)(3),contradiction,stands behind,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+87e2263c1037,11 CFR 106.7(c),contradiction,stands behind,stands,,material,False,stands,,cosmetic,False,real,False,True
+88bc51d5645a,45 CFR 2584.103(d),contradiction,withdrew or set aside,stands,,material,False,stands,,cosmetic,False,real,False,True
+88bdddfbce50,29 CFR 531.56(e),contradiction,stands behind,stands,,cosmetic,False,stands,,material,False,real,False,True
+88d19a257767,"38 CFR part 18, Appendix B to Subpart E of Part 18, paragraph (3)",contradiction,withdrew or set aside,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+892955b3415c,38 CFR 1.511(b),contradiction,stands behind,stands,,material,False,stands,,cosmetic,False,real,False,True
+89aac30aa1e5,19 U.S.C. 1305(c),contradiction,withdrew or set aside,stands,,material,False,falls,SATISFIABLE,,False,readers disagree,False,True
+89fdca06a7b5,33 U.S.C. 610(b)(2)(A)(i),contradiction,stands behind,stands,,material,False,stands,,cosmetic,False,real,False,True
+8a1baeb4050a,12 U.S.C. 25b(b)(1)(A),impossibleRule,stands behind,stands,,material,False,stands,,cosmetic,False,real,False,True
+8a220fc41873,7 CFR 5001.130(d)(2)(ii),contradiction,withdrew or set aside,stands,,material,False,stands,,material,False,real,True,True
+8a31d12fbfe6,15 U.S.C. 377(b)(1),contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+8a3330e4d10e,40 CFR 63.3004(2)(ii),conflictingDefinition,stands behind,stands,,material,True,stands,,cosmetic,True,real,False,False
+8a565748bd3e,"Pub. L. 118-159, div. A, § 925(c)(3)(B)",contradiction,stands behind,stands,,material,True,stands,,material,True,real,True,False
+8a61ed294a78,46 CFR 61.05-10(g),contradiction,stands behind,falls,SATISFIABLE,,False,falls,SATISFIABLE,,False,no problem,False,True
+8a8fb92a9618,26 CFR 1.672(f)-4(b)(4)(ii),contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+8aca75916491,15 U.S.C. 1639b(e)(1),invertedRule,withdrew or set aside,stands,,material,False,stands,,cosmetic,False,real,False,True
+8ae3675a45bf,"FR Doc. 2024-06557 (2024), heading 8, para. 9",invertedRule,stands behind,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+8aed8af3c439,46 CFR 61.10-5(b)(3),contradiction,withdrew or set aside,stands,,material,False,stands,,material,False,real,True,True
+8b494167d6c5,24 CFR 3.105(1),circular,cured,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+8b6d37685e4c,32 CFR 536.78(d)(2),contradiction,stands behind,falls,RESOLVED_BY_RULE,,False,falls,RESOLVED_BY_RULE,,False,no problem,False,True
+8bc3b6202fdf,7 CFR 1466.37(g)(1),impossibleRule,withdrew or set aside,stands,,cosmetic,False,falls,OPEN_TERM,,False,readers disagree,False,True
+8bcab1ccd6f1,29 CFR 1926.51(c)(1),contradiction,withdrew or set aside,stands,,material,False,falls,SATISFIABLE,,False,readers disagree,False,True
+8bd90d9d904c,18 CFR 808.2(d),contradiction,cured,stands,,material,False,stands,,material,False,real,True,True
+8bf784b37077,42 CFR 410.79(i),conflictingDefinition,stands behind,stands,,material,False,stands,,material,False,real,True,True
+8c1711b2fc04,18 U.S.C. 1033(b)(2),contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+8c350836c6b0,38 CFR 17.272(a)(44)(i),contradiction,cured,stands,,material,False,falls,RESOLVED_BY_RULE,,False,readers disagree,False,True
+8ca038637ec5,26 CFR 302.1-3(a)(2)(ii),contradiction,stands behind,falls,SATISFIABLE,,False,falls,SATISFIABLE,,False,no problem,False,True
+8cf6b309ff12,29 CFR 1910.1017(d)(2)(iii),contradiction,stands behind,stands,,material,False,falls,SATISFIABLE,,False,readers disagree,False,True
+8cfafa99558a,"FR Doc. 96-12751 (1996), para. 11",invertedRule,stands behind,stands,,cosmetic,True,stands,,cosmetic,True,real,False,False
+8d1ca01da40c,48 U.S.C. 1574(ii)(A),contradiction,cured,stands,,material,False,falls,RESOLVED_BY_RULE,,False,readers disagree,False,True
+8d544dd82c6a,50 CFR 622.375(b)(4)(ii),contradiction,withdrew or set aside,falls,RESOLVED_BY_RULE,,False,falls,SATISFIABLE,,False,no problem,False,True
+8de6544aaa6d,25 CFR 542.18(e),contradiction,stands behind,falls,SATISFIABLE,,False,stands,,material,False,readers disagree,False,True
+8e043ac1fe04,19 CFR 191.51(b)(2)(iv),contradiction,stands behind,stands,,material,True,stands,,material,True,real,True,False
+8e146e992aeb,32 CFR 623.7(f)(1),contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+8e1f973a689b,12 CFR 345.51(e),contradiction,withdrew or set aside,stands,,material,False,falls,MISREAD,,False,readers disagree,False,True
+8e4fc489cd52,46 CFR 169.229(a)(1),contradiction,withdrew or set aside,falls,SATISFIABLE,,False,falls,SATISFIABLE,,False,no problem,False,True
+8e9041903b0b,42 U.S.C. 19502(a)(4)(A),circular,stands behind,stands,,material,False,stands,,cosmetic,False,real,False,True
+8ea822ddce90,23 CFR 490.713(d)(3),invertedRule,stands behind,stands,,material,False,stands,,cosmetic,False,real,False,True
+8ebeee2e0c5b,7 CFR 273.12(f)(3)(ii)(A),impossibleRule,withdrew or set aside,stands,,material,False,falls,MISREAD,,False,readers disagree,False,True
+8ec643f737ed,48 CFR 1239.7001(2),contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+8ec66f2b44c0,18 U.S.C. 3626(f)(2)(C),contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+8eeee280ed93,21 CFR 155.120(v)(vii),contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+8ef318114327,26 CFR 303.1-3(a)(2)(ii),contradiction,stands behind,falls,SATISFIABLE,,False,falls,SATISFIABLE,,False,no problem,False,True
+8f152bf3336d,"Pub. L. 106-117, § 613(b)(2)",contradiction,withdrew or set aside,stands,,cosmetic,True,falls,MISREAD,,True,readers disagree,False,False
+8f1af5135d23,12 CFR 217.32(d),contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+8f7ef93ac807,25 U.S.C. 2005(e)(2)(C)(i),conflictingDefinition,stands behind,stands,,material,False,stands,,material,False,real,True,True
+8f82f76b54ba,23 U.S.C. 602(a)(5)(B)(i),contradiction,withdrew or set aside,falls,SATISFIABLE,,False,falls,SATISFIABLE,,False,no problem,False,True
+8fb62aff4ee6,18 CFR 292.204(a),contradiction,cured,stands,,material,False,stands,,material,False,real,True,True
+8fce32507e5e,"FR Doc. E7-18588 (2007), heading 16, para. 1",invertedRule,stands behind,stands,,material,False,stands,,cosmetic,False,real,False,True
+9027d666df9f,12 CFR 702.102(a)(3)(ii),contradiction,stands behind,stands,,material,False,stands,,cosmetic,False,real,False,True
+902ba2228c9a,24 CFR 1005.439(c)(1),contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+903c43f43ecd,40 CFR 49.172(c)(1),impossibleRule,stands behind,stands,,cosmetic,False,falls,SATISFIABLE,,False,readers disagree,False,True
+903f02a05d21,"16 CFR part 305, Appendix B3 to Part 305",contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+904b6c0f92b5,42 CFR 84.149(d)(2),contradiction,withdrew or set aside,stands,,material,False,falls,SATISFIABLE,,False,readers disagree,False,True
+905704f41a57,49 U.S.C. 44901(l)(3)(A),impossibleRule,stands behind,stands,,material,False,stands,,cosmetic,False,real,False,True
+905a6029e283,42 CFR 486.312(a),contradiction,withdrew or set aside,stands,,material,False,stands,,cosmetic,False,real,False,True
+90bb7227f2f2,15 U.S.C. 2229a(a)(1)(H),invertedRule,stands behind,stands,,material,False,stands,,cosmetic,False,real,False,True
+90ed2538774a,8 U.S.C. 1815(d),contradiction,cured,stands,,material,False,stands,,material,False,real,True,True
+91144983b1ba,32 CFR 2001.26(b)(3),contradiction,stands behind,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+9117c8a6e4d6,21 CFR 520.260(c)(1)(iii)(B),contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+9149c7614c27,7 CFR 869.3,circular,withdrew or set aside,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+918220bd8b2a,22 U.S.C. 4605(e)(3),contradiction,stands behind,falls,RESOLVED_BY_RULE,,True,falls,RESOLVED_BY_RULE,,True,no problem,False,False
+9182f644796f,7 U.S.C. 1445j(a)(2)(A)(ii),impossibleRule,withdrew or set aside,stands,,cosmetic,True,falls,SATISFIABLE,,True,readers disagree,False,False
+91da15d237aa,24 CFR 103.400(a)(2)(ii),impossibleRule,withdrew or set aside,stands,,material,False,stands,,cosmetic,False,real,False,True
+9226b9111937,49 CFR 174.63(e),contradiction,cured,stands,,material,False,stands,,material,False,real,True,True
+922cb2fd0dc8,5 CFR 847.606(c),invertedRule,stands behind,stands,,material,False,stands,,cosmetic,False,real,False,True
+925ed2e99cad,16 U.S.C. 823c(d),impossibleRule,stands behind,stands,,cosmetic,False,falls,MISREAD,,False,readers disagree,False,True
+930bd64de46f,43 CFR 3206.14(a),contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+930da34b6ec5,47 CFR 73.3594(a)(1)(ii),contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+9316a8535e79,6 U.S.C. 322(d)(4)(B),circular,cured,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+931b5c465031,45 CFR 1184.7(g),impossibleRule,stands behind,stands,,material,False,stands,,cosmetic,False,real,False,True
+93583ffda3d4,5 U.S.C. 405(f)(5),contradiction,withdrew or set aside,stands,,material,False,falls,RESOLVED_BY_RULE,,False,readers disagree,False,True
+9372ccdb3087,7 CFR 718.2(4),contradiction,cured,stands,,material,False,stands,,material,False,real,True,True
+93804e8ccfe8,21 CFR 314.430(c),contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+93e370d68ee3,20 U.S.C. 2391(b)(1)(A),contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+942eb3d493cb,39 CFR 3030.129(d),circular,stands behind,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+9467beb4aa8e,42 CFR 403.320(b)(1),gap,stands behind,stands,,cosmetic,True,stands,,cosmetic,True,real,False,False
+947c4899e543,49 CFR 537.9(a)(2),impossibleRule,stands behind,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+9486b8d81248,26 CFR 1.9002-1(b),contradiction,withdrew or set aside,stands,,material,True,stands,,material,True,real,True,False
+94b2876ce383,"FR Doc. 01-1336 (2001), heading 18, para. 13",contradiction,withdrew or set aside,stands,,material,False,falls,RESOLVED_BY_RULE,,False,readers disagree,False,True
+94b6a2f0acf5,40 CFR 49.163(d)(4)(iii)(A),contradiction,withdrew or set aside,stands,,material,False,stands,,cosmetic,False,real,False,True
+94f15537950f,7 U.S.C. 936c(b)(1),impossibleRule,stands behind,stands,,cosmetic,False,falls,RESOLVED_BY_RULE,,False,readers disagree,False,True
+9522ef27cd39,45 CFR 1148.10(c)(1)(ii),contradiction,cured,stands,,material,False,stands,,material,False,real,True,True
+954d92dfa3b5,21 U.S.C. 355(d),contradiction,stands behind,stands,,material,False,stands,,cosmetic,False,real,False,True
+95525a7632ae,43 CFR 41.105(1),circular,cured,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+955c3456e848,7 U.S.C. 2702(r),impossibleRule,stands behind,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+95b8fe358d33,40 CFR 63.7783(c),contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+95eb13d0066b,25 CFR 273.159,contradiction,stands behind,stands,,cosmetic,True,stands,,cosmetic,True,real,False,False
+95f19b848ee1,47 CFR 27.1134(a)(3),contradiction,stands behind,falls,SATISFIABLE,,False,falls,SATISFIABLE,,False,no problem,False,True
+95f37c359c51,46 U.S.C. 54301(a)(11)(B)(ii),contradiction,cured,stands,,material,False,stands,,cosmetic,False,real,False,True
+961424fdf7ec,40 CFR 13.29,contradiction,withdrew or set aside,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+967aa42a8982,34 CFR 682.603,contradiction,stands behind,stands,,cosmetic,True,stands,,cosmetic,False,real,False,False
+96a8a99d9fce,48 CFR 2834.002(c),contradiction,withdrew or set aside,stands,,material,False,stands,,cosmetic,False,real,False,True
+96b44e20ff81,7 CFR 1b.4(d)(24)(i)(J),contradiction,withdrew or set aside,stands,,material,False,stands,,material,False,real,True,True
+96d6070da5c3,49 U.S.C. 40117(l)(5),contradiction,withdrew or set aside,stands,,material,False,stands,,material,False,real,True,True
+9761fe9da00d,34 U.S.C. 11133(a)(13)(B)(ii)(II),impossibleRule,stands behind,falls,RESOLVED_BY_RULE,,False,stands,,cosmetic,False,readers disagree,False,True
+9775d6ac61e2,48 CFR 228.370-1(4),impossibleRule,withdrew or set aside,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+97f8d8fa9932,18 U.S.C. 43(b)(3)(A),contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+97f9c9267ac7,9 CFR 113.65(b)(3)(ii),contradiction,stands behind,stands,,material,False,stands,,cosmetic,False,real,False,True
+9859322aa1a2,40 CFR 63.7283(e),contradiction,cured,stands,,material,True,stands,,material,True,real,True,False
+9871ca825466,12 CFR 217.32(d),contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+9892a8412ef9,20 U.S.C. 7702(h)(2)(A),contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+99033b757f45,34 CFR 668.242,impossibleRule,withdrew or set aside,stands,,material,False,stands,,cosmetic,False,real,False,True
+99270d5a8059,"40 CFR part 63, Appendix A to Subpart UUUUU of Part 63",contradiction,stands behind,stands,,material,False,falls,SATISFIABLE,,False,readers disagree,False,True
+99306183c5f7,34 CFR 106.2(g)(1),circular,cured,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+9944dd41b616,12 U.S.C. 1715z-11a(b)(6)(B),impossibleRule,withdrew or set aside,stands,,material,False,falls,MISREAD,,False,readers disagree,False,True
+99614eee2290,7 U.S.C. 1635j(c)(1)(C)(ii)(II)(aa),contradiction,stands behind,stands,,material,False,stands,,cosmetic,False,real,False,True
+998ed0060605,"29 CFR part 1440, Appendix to Part 1440, paragraph (14)(d)",contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+998fbe0d3b20,21 CFR 866.5940(b)(3)(ii)(A)(3),contradiction,withdrew or set aside,falls,SATISFIABLE,,False,falls,SATISFIABLE,,False,no problem,False,True
+99be5ac44511,45 CFR 2554.14(h),contradiction,cured,stands,,material,False,stands,,material,False,real,True,True
+9a13b8823a8a,14 CFR 135.225(c),contradiction,cured,stands,,material,False,stands,,material,False,real,True,True
+9a495fd99a18,12 CFR 1301.12(e)(1)(iii),contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+9a884b86577a,5 CFR 530.202(14)(vi),contradiction,cured,falls,RESOLVED_BY_RULE,,False,falls,RESOLVED_BY_RULE,,False,no problem,False,True
+9aa59d41e6c6,40 CFR 61.139(c)(1),invertedRule,stands behind,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+9abc2ff4c164,21 CFR 522.2404(c)(2),contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+9acdd35f7ef5,12 CFR 237.11,contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+9aed9a70373a,42 CFR 417.150(1),contradiction,cured,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+9afbba2d9679,40 CFR 761.215(c)(1),contradiction,withdrew or set aside,stands,,material,False,stands,,material,False,real,True,True
+9b3a58ec1f56,7 CFR 930.158(c)(3)(ii),contradiction,cured,falls,RESOLVED_BY_RULE,,False,falls,RESOLVED_BY_RULE,,False,no problem,False,True
+9b4ad44c5ffe,"Pub. L. 119-75, div. F, § 7045(e)(3)(A)",impossibleRule,stands behind,stands,,material,False,stands,,material,False,real,True,True
+9b85e74c05aa,25 CFR 115.605(a)(5),contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+9bacbda6ae5c,"FR Doc. E7-18588 (2007), heading 12, para. 1",invertedRule,stands behind,stands,,material,False,stands,,cosmetic,False,real,False,True
+9bdb7ccba1f2,21 CFR 520.596(a),impossibleRule,stands behind,stands,,material,False,stands,,material,False,real,True,True
+9c1359b0b91a,37 CFR 381.4(a),contradiction,cured,stands,,material,False,stands,,material,False,real,True,True
+9c169f987621,40 CFR 1036.225(f),impossibleRule,withdrew or set aside,stands,,cosmetic,False,falls,MISREAD,,False,readers disagree,False,True
+9c480cd0cb82,42 CFR 413.85(g),contradiction,withdrew or set aside,stands,,material,False,falls,RESOLVED_BY_RULE,,False,readers disagree,False,True
+9c4e88415e42,24 CFR 905.400(i)(6)(i)(B),contradiction,stands behind,stands,,material,False,stands,,cosmetic,False,real,False,True
+9c610352132a,49 CFR 242.105(f),contradiction,withdrew or set aside,stands,,material,True,stands,,material,True,real,True,False
+9c7070fcc39d,21 CFR 520.1120a(e),contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+9c848640cdc3,17 U.S.C. 104A,circular,stands behind,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+9ca68b4fc169,19 CFR 4.96(f),impossibleRule,stands behind,stands,,cosmetic,False,falls,MISREAD,,False,readers disagree,False,True
+9cc4ac159c99,24 CFR 3280.705(b)(4),contradiction,withdrew or set aside,falls,SATISFIABLE,,False,falls,SATISFIABLE,,False,no problem,False,True
+9ce940bb2b68,18 CFR 385.215(c),contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+9d023044f23b,43 CFR 10.11(j)(8),contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+9d2c75e80c24,"Pub. L. 118-63, § 960(d)(2)(A)",gap,stands behind,stands,,material,False,stands,,cosmetic,False,real,False,True
+9d2cae33cc8e,12 CFR 618.8330(b),contradiction,withdrew or set aside,stands,,material,False,stands,,cosmetic,False,real,False,True
+9d6d17383477,38 CFR 21.9571(l)(2),invertedRule,stands behind,stands,,material,False,stands,,material,False,real,True,True
+9d956f41dd6f,29 U.S.C. 795h(a)(1),contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+9df1683b3ed8,5 U.S.C. 8348(h)(2)(C),impossibleRule,stands behind,stands,,material,False,stands,,material,False,real,True,True
+9e5b38472c77,40 CFR 63.1196,conflictingDefinition,stands behind,stands,,material,False,falls,MISREAD,,False,readers disagree,False,True
+9e85186d9f8a,"Pub. L. 110-432, div. B, § 222(b)",invertedRule,stands behind,stands,,cosmetic,True,stands,,cosmetic,True,real,False,False
+9f1b03888d3f,40 CFR 421.292(c),invertedRule,stands behind,stands,,material,False,stands,,cosmetic,False,real,False,True
+9f318277ecac,42 CFR 512.510(b)(2),contradiction,withdrew or set aside,falls,MISREAD,,True,falls,MISREAD,,True,no problem,False,False
+9f9110c7ffc6,21 CFR 516.161(b)(2)(i)(C),contradiction,cured,stands,,material,False,stands,,material,False,real,True,True
+9fb53a8c18ed,5 CFR 890.808(d)(2),gap,stands behind,stands,,material,False,stands,,cosmetic,False,real,False,True
+9fb5e0858009,7 CFR 990.1(2),conflictingDefinition,stands behind,stands,,material,False,stands,,cosmetic,False,real,False,True
+9fc331f0689a,38 U.S.C. 7297(h)(1)(A),contradiction,withdrew or set aside,stands,,material,False,stands,,material,False,real,True,True
+a0351ee23435,46 CFR 502.27(a)(2),contradiction,stands behind,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+a05fee9a17c8,45 CFR 2490.150(a)(3),invertedRule,stands behind,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+a07bc2f579c5,"Pub. L. 119-75, div. D, § 156(9)",contradiction,withdrew or set aside,falls,MISREAD,,False,stands,,material,False,readers disagree,False,True
+a0b4a35e35a3,34 CFR 682.404(g)(1)(ii)(D),contradiction,stands behind,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+a0eda7de0ecb,30 CFR 48.22(a)(2),circular,stands behind,stands,,material,False,stands,,material,False,real,True,True
+a10712d9d236,15 U.S.C. 78mm(a)(1),contradiction,withdrew or set aside,falls,RESOLVED_BY_RULE,,False,falls,RESOLVED_BY_RULE,,False,no problem,False,True
+a12e6533dc3a,34 CFR 657.7(b),circular,cured,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+a142fa8f7c5e,7 CFR 226.17a(o)(4),contradiction,cured,stands,,material,False,falls,SATISFIABLE,,False,readers disagree,False,True
+a1cbe25f9c3c,"Proclamation 10882, para. 57",contradiction,withdrew or set aside,stands,,material,False,stands,,material,False,real,True,True
+a227eafbde84,42 U.S.C. 1395ccc(d)(2),contradiction,stands behind,stands,,material,False,stands,,cosmetic,False,real,False,True
+a2336677b065,49 CFR 195.302(c)(1)(ii),impossibleRule,withdrew or set aside,stands,,material,True,falls,SATISFIABLE,,True,readers disagree,False,False
+a236b32f8359,12 CFR 239.62(b)(1)(i),impossibleRule,stands behind,stands,,material,False,stands,,material,False,real,True,True
+a23be4a944b4,7 CFR 1414.3(3),conflictingDefinition,stands behind,stands,,material,False,stands,,material,False,real,True,True
+a251cd523e9e,42 CFR 425.630(f)(2)(ii)(B),contradiction,stands behind,stands,,material,False,stands,,cosmetic,False,real,False,True
+a27494362a50,50 CFR 648.87(b)(1)(i)(E)(1),contradiction,cured,stands,,material,False,stands,,material,False,real,True,True
+a274f845520f,40 CFR 60.5580a(4),circular,stands behind,stands,,material,False,stands,,material,False,real,True,True
+a286a3bbff55,"40 CFR part 52, Appendix D to Part 52",contradiction,stands behind,stands,,material,False,stands,,cosmetic,False,real,False,True
+a28fc7ba05c7,"18 CFR part 157, Appendix I to Subpart F of Part 157, paragraph (c)",contradiction,cured,stands,,material,False,stands,,material,False,real,True,True
+a2c0c30d20fd,29 CFR 1926.1153(c)(3),gap,withdrew or set aside,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+a2d1eeb15adf,40 CFR 1036.246(b)(2)(iii),invertedRule,stands behind,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+a3020698d899,12 CFR 3.132(c)(3)(ii),contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+a30a0cefead8,7 CFR 1901.203(c)(4)(iv),gap,stands behind,stands,,material,False,stands,,material,False,real,True,True
+a32b31096b00,22 U.S.C. 10813(a),contradiction,stands behind,stands,,material,True,stands,,material,True,real,True,False
+a33aec383378,2 U.S.C. 1979(e)(1),impossibleRule,stands behind,falls,MISREAD,,True,stands,,cosmetic,True,readers disagree,False,False
+a359a0a9020e,40 CFR 63.9540(a)(2),circular,stands behind,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+a3629394af39,50 CFR 14.161(c),contradiction,stands behind,falls,SATISFIABLE,,False,falls,SATISFIABLE,,False,no problem,False,True
+a3c77d4e5467,40 CFR 124.2(a),conflictingDefinition,withdrew or set aside,stands,,material,False,stands,,cosmetic,False,real,False,True
+a3da85f2ee3f,49 CFR 383.141(c),contradiction,withdrew or set aside,stands,,material,False,stands,,material,False,real,True,True
+a3f9f40ad867,47 CFR 101.141(a)(4),impossibleRule,stands behind,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+a4041f6674f1,49 U.S.C. 60115(e),contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+a4133465164b,"Pub. L. 116-276, § 2(1)(B)(iv)",impossibleRule,withdrew or set aside,stands,,material,False,falls,MISREAD,,False,readers disagree,False,True
+a4f2efa8ef11,49 CFR 195.12(c)(1)(ii),contradiction,withdrew or set aside,stands,,material,True,falls,MISREAD,,True,readers disagree,False,False
+a50f2717e070,8 U.S.C. 1188(b)(2)(B),impossibleRule,withdrew or set aside,falls,SATISFIABLE,,False,falls,MISREAD,,False,no problem,False,True
+a51c0db23b80,48 CFR 225.1101(10)(i)(A),contradiction,stands behind,stands,,material,False,stands,,cosmetic,False,real,False,True
+a568eae14a2e,32 CFR 199.14(a)(2)(ii)(B),gap,withdrew or set aside,stands,,material,True,stands,,material,True,real,True,False
+a5717f325960,16 U.S.C. 5502(6)(A),gap,stands behind,stands,,material,False,stands,,cosmetic,False,real,False,True
+a5937d9c984e,7 CFR 718.306(b)(1),impossibleRule,withdrew or set aside,stands,,cosmetic,False,falls,MISREAD,,False,readers disagree,False,True
+a5abac645368,50 CFR 260.39(h)(4),contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+a5d3d30dbdfe,19 U.S.C. 2571(6)(B),circular,stands behind,stands,,material,False,stands,,cosmetic,False,real,False,True
+a70b2ad5bd7b,33 U.S.C. 1321(b)(7)(D),contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+a754f39847ea,26 CFR 1.45R-2(f),contradiction,stands behind,stands,,material,False,stands,,cosmetic,False,real,False,True
+a79dbb009506,40 CFR 60.57c(h)(10),contradiction,cured,stands,,material,False,falls,SATISFIABLE,,False,readers disagree,False,True
+a7e784c353d2,41 CFR 102-34.35(11),circular,stands behind,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+a8512ff89e5c,"24 CFR part 1000, Appendix B to Part 1000, paragraph (ii)",circular,stands behind,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+a85d91e4ec28,10 CFR 74.43(b)(6),invertedRule,stands behind,stands,,material,False,stands,,cosmetic,False,real,False,True
+a879b5beed8f,49 CFR 270.105,contradiction,stands behind,falls,RESOLVED_BY_RULE,,False,falls,RESOLVED_BY_RULE,,False,no problem,False,True
+a899fff54f42,42 U.S.C. 657(c)(4),impossibleRule,withdrew or set aside,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+a89debbc3155,7 U.S.C. 1340(3),contradiction,withdrew or set aside,stands,,material,False,stands,,material,True,real,True,False
+a90c2892cc7c,33 CFR 117.317(h),contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+a9a8b68c5cf8,9 CFR 3.28(b)(2)(ii),contradiction,stands behind,falls,SATISFIABLE,,False,falls,SATISFIABLE,,False,no problem,False,True
+a9b298b71338,8 U.S.C. 1254a(c)(1)(B)(iii),contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+a9d2764ef565,42 U.S.C. 300gg-45(b)(2)(B),impossibleRule,stands behind,stands,,cosmetic,True,stands,,cosmetic,True,real,False,False
+a9e73ddc792a,20 CFR 726.5,gap,stands behind,stands,,material,True,stands,,cosmetic,True,real,False,False
+aa0b35e3dbd6,15 U.S.C. 9121(b)(3)(B),impossibleRule,stands behind,stands,,material,True,stands,,material,True,real,True,False
+aa123254f676,47 CFR 32.2000(f)(3)(i),contradiction,cured,stands,,material,False,falls,SATISFIABLE,,False,readers disagree,False,True
+aa18363fc37a,25 CFR 11.314(e),contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+aaa449dcd7c2,"FR Doc. 96-3129 (1996), para. 8",gap,withdrew or set aside,stands,,material,False,stands,,material,False,real,True,True
+aae1b6a204ef,18 CFR 367.4290(c),contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+ab570ea4e8a3,12 U.S.C. 1782(c)(1)(A)(iii)(I),contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+ab716ecc0c6b,10 U.S.C. 2484(h)(1)(A),contradiction,cured,falls,RESOLVED_BY_RULE,,False,falls,RESOLVED_BY_RULE,,False,no problem,False,True
+ab7518d44580,"10 CFR part 430, Appendix U to Subpart B of Part 430, paragraph (h)(10)(i)",contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+ab7cac2e3436,29 CFR 801.2(c),circular,cured,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+ab97933506d5,36 CFR 242.27(e)(5)(iv)(E)(3),contradiction,cured,stands,,material,False,stands,,material,False,real,True,True
+abc995b432af,30 CFR 75.1107-10(d),impossibleRule,stands behind,stands,,cosmetic,False,falls,SATISFIABLE,,False,readers disagree,False,True
+ac0955bd0978,26 U.S.C. 30B(e)(5)(A)(ii),contradiction,stands behind,stands,,material,True,stands,,cosmetic,True,real,False,False
+ac0ec94a1217,34 CFR 637.4(b),circular,cured,stands,,material,False,stands,,cosmetic,False,real,False,True
+ac1e08c2e033,44 CFR 152.2,conflictingDefinition,stands behind,stands,,material,False,stands,,cosmetic,False,real,False,True
+ac2888243bb9,12 CFR 347.209(b)(2),contradiction,stands behind,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+ac2bf356189f,"Pub. L. 115-141, div. H, § 311(e)(2)(B)",gap,withdrew or set aside,stands,,material,False,stands,,material,False,real,True,True
+acbc8587453d,15 U.S.C. 78lll(7)(B),conflictingDefinition,stands behind,stands,,material,False,stands,,material,False,real,True,True
+acec99b16c99,48 CFR 852.243-70,contradiction,withdrew or set aside,stands,,material,False,stands,,material,False,real,True,True
+adacf9fc1fff,43 CFR 3832.12(a)(2)(ii),contradiction,withdrew or set aside,stands,,material,False,stands,,material,False,real,True,True
+adc25d57bdf4,40 CFR 7.145(a)(6),contradiction,withdrew or set aside,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+add51cd89de0,15 CFR 742.9(a)(3)(i),contradiction,cured,falls,TEXT_MISMATCH,,False,falls,TEXT_MISMATCH,,False,no problem,False,True
+ade289ba75a8,49 CFR 360.5T(e),contradiction,stands behind,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+adf35ea50f39,10 CFR 601.600(c),contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+ae0601edd4df,5 U.S.C. 5314,contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+ae110a8b02f8,"Executive Order 14222, sec. 4(a)",impossibleRule,stands behind,stands,,cosmetic,False,falls,MISREAD,,False,readers disagree,False,True
+ae98c34df306,10 U.S.C. 4173(c)(1)(C),contradiction,withdrew or set aside,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+aecea83fa468,20 CFR 618.910(d),contradiction,withdrew or set aside,stands,,material,False,stands,,material,False,real,True,True
+aef4d6e8ede6,33 CFR 165.1151(c)(3),contradiction,cured,stands,,material,False,falls,RESOLVED_BY_RULE,,False,readers disagree,False,True
+af3da01e0e17,40 CFR 437.46(a),invertedRule,stands behind,stands,,material,False,stands,,cosmetic,False,real,False,True
+af612610348e,40 CFR 79.62(d)(6)(i),impossibleRule,stands behind,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+af7dcb96c5b3,21 CFR 1271.55(c),contradiction,cured,stands,,material,False,falls,SATISFIABLE,,False,readers disagree,False,True
+af8c4c20ad6c,7 CFR 1735.14(c)(2),contradiction,cured,stands,,material,False,stands,,material,False,real,True,True
+afa1a184e9b7,20 U.S.C. 1415(m)(1)(D),contradiction,withdrew or set aside,stands,,material,False,falls,RESOLVED_BY_RULE,,False,readers disagree,False,True
+afe3ede9d1ff,26 CFR 54.4977-1T(c)(2),impossibleRule,stands behind,stands,,cosmetic,True,falls,RESOLVED_BY_RULE,,True,readers disagree,False,False
+aff4d4ea0cb2,10 CFR 50.55a(g)(6)(ii)(D),contradiction,stands behind,stands,,material,False,stands,,cosmetic,False,real,False,True
+affd2d722215,49 CFR 173.306(b)(1),contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+b0601b32bb36,"Pub. L. 87-793, § 1101(b)",gap,stands behind,stands,,cosmetic,True,falls,MISREAD,,True,readers disagree,False,False
+b06f32f62153,22 CFR 503.7,contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+b097460815b1,30 CFR 1210.205(b),contradiction,cured,stands,,material,False,stands,,cosmetic,False,real,False,True
+b0cb8818c915,42 CFR 422.50(a),contradiction,stands behind,stands,,material,False,stands,,cosmetic,False,real,False,True
+b106397673b1,8 CFR 1209.2(e),contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+b11ef38f9f2a,7 U.S.C. 7107(c)(5),contradiction,withdrew or set aside,stands,,material,False,stands,,material,False,real,True,True
+b19b043e9e51,38 CFR 4.118(a),conflictingDefinition,stands behind,stands,,material,False,stands,,material,False,real,True,True
+b1b68b6f403b,42 U.S.C. 1395w-115(d)(2)(B),contradiction,cured,stands,,material,False,stands,,material,False,real,True,True
+b22d1652139d,40 CFR 63.997(e)(2)(iv)(I)(3),invertedRule,stands behind,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+b2e6f7521a97,40 CFR 421.44,invertedRule,stands behind,stands,,material,False,stands,,cosmetic,False,real,False,True
+b36bccee05ff,"Pub. L. 119-75, div. E, § 702",contradiction,withdrew or set aside,stands,,material,True,stands,,material,False,real,True,False
+b3823c1f682f,7 CFR 5001.130(c)(4),contradiction,withdrew or set aside,stands,,material,False,falls,MISREAD,,False,readers disagree,False,True
+b38db023b241,14 CFR 91.1057(e),conflictingDefinition,stands behind,stands,,material,False,stands,,material,False,real,True,True
+b3a14c0c4336,24 CFR 93.301(f)(1)(vi)(B)(3),contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+b3b593a8f890,20 U.S.C. 1095a(b),contradiction,stands behind,stands,,material,False,falls,SATISFIABLE,,False,readers disagree,False,True
+b3e0acf59444,40 CFR 723.250(j)(2)(viii),contradiction,cured,falls,SATISFIABLE,,False,falls,RESOLVED_BY_RULE,,False,no problem,False,True
+b3e6ce0c0219,26 CFR 1.6038-2(a)(3),impossibleRule,stands behind,stands,,cosmetic,True,stands,,cosmetic,True,real,False,False
+b40adda610a4,"Pub. L. 118-63, § 731(2)(G)",impossibleRule,withdrew or set aside,falls,MISREAD,,True,falls,MISREAD,,True,no problem,False,False
+b41328c54990,40 CFR 52.152(c)(54)(i)(B),contradiction,withdrew or set aside,falls,NO_OVERLAP,,True,stands,,cosmetic,True,readers disagree,False,False
+b42d6517bc7f,45 CFR 1158.600(c),contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+b44ab4627c78,40 CFR 63.1547(j)(3)(i)(A),contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+b45106f19990,14 CFR 1251.503(k),conflictingDefinition,stands behind,stands,,material,False,stands,,material,False,real,True,True
+b4614dcf5c92,"Pub. L. 119-27, § 4(c)(5)(A)",contradiction,cured,stands,,material,False,falls,RESOLVED_BY_RULE,,False,readers disagree,False,True
+b48144514d05,40 CFR 98.6(iv)(2),conflictingDefinition,withdrew or set aside,stands,,cosmetic,False,falls,MISREAD,,False,readers disagree,False,True
+b48171363be6,42 U.S.C. 7651o(d)(2),contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+b4e764abe6e8,30 CFR 1220.015(a)(1),impossibleRule,withdrew or set aside,stands,,material,False,stands,,cosmetic,False,real,False,True
+b51c446bcf19,40 CFR 282.94(d)(1)(ii)(B)(2),contradiction,stands behind,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+b585c78393f3,7 CFR 4270.11(a)(1),contradiction,cured,stands,,material,False,stands,,cosmetic,False,real,False,True
+b5dd1ef7ceb0,13 CFR 301.4(a),contradiction,cured,stands,,material,False,stands,,cosmetic,False,real,False,True
+b639f29a691c,30 U.S.C. 924(b),impossibleRule,withdrew or set aside,stands,,material,True,falls,MISREAD,,True,readers disagree,False,False
+b656536d18ed,29 CFR 2550.408b-1(d)(2),impossibleRule,stands behind,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+b65ac9859e40,5 U.S.C. 5316,contradiction,stands behind,stands,,material,False,falls,MISREAD,,False,readers disagree,False,True
+b723cf731281,32 CFR 196.105(1),circular,cured,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+b79c4558710b,7 CFR 58.137(c),contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+b7db9f5d3674,7 CFR 9.2(2),invertedRule,stands behind,stands,,material,False,stands,,material,True,real,True,False
+b7f0ae1dd778,46 U.S.C. 2101(55)(A)(ii),impossibleRule,stands behind,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+b80be1e5f788,22 CFR 138.600(c),contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+b83855833ae4,16 U.S.C. 539p(e)(1)(B),contradiction,withdrew or set aside,stands,,material,False,stands,,cosmetic,False,real,False,True
+b856b05548c8,40 CFR 2.301(c),contradiction,cured,falls,RESOLVED_BY_RULE,,False,falls,RESOLVED_BY_RULE,,False,no problem,False,True
+b884c87af244,"Pub. L. 100-4, § 301(f)",impossibleRule,stands behind,stands,,material,True,stands,,material,True,real,True,False
+b8b418019a08,12 CFR 242.2(3)(iii),impossibleRule,withdrew or set aside,stands,,cosmetic,False,falls,MISREAD,,False,readers disagree,False,True
+b8c21afea280,"40 CFR part 70, Appendix A to Part 70, paragraph (y)(1)",contradiction,stands behind,stands,,cosmetic,True,stands,,cosmetic,True,real,False,False
+b8c59a1598f7,40 CFR 96.84(f),impossibleRule,withdrew or set aside,stands,,material,False,stands,,cosmetic,True,real,False,False
+b8e4bf0ecb36,12 CFR 324.132(c)(3)(ii),contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+b8faf2880c44,18 U.S.C. 175b(a)(3),contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+b92d0c5cea54,21 CFR 660.35(a)(3),invertedRule,stands behind,stands,,material,False,stands,,cosmetic,False,real,False,True
+b94c909ffff9,40 CFR 131.36(b)(4)(d),contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+ba867b2c7747,29 U.S.C. 1415(b)(3)(A),contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+ba8aa2815249,49 CFR 179.101-1,contradiction,stands behind,stands,,material,False,falls,SATISFIABLE,,False,readers disagree,False,True
+ba8b97dc43cc,49 U.S.C. 22402(h)(2),contradiction,withdrew or set aside,stands,,material,False,stands,,material,False,real,True,True
+bab40c28e4ce,7 CFR 1951.10(a)(5),contradiction,cured,stands,,material,False,stands,,material,False,real,True,True
+babbeba6fdf1,24 CFR 3280.811(b)(3),contradiction,withdrew or set aside,stands,,material,False,stands,,material,False,real,True,True
+baf75a7584b0,20 CFR 422.850(a)(2)(i),contradiction,stands behind,stands,,material,False,stands,,cosmetic,False,real,False,True
+bb018791d310,19 CFR 122.187(b)(2),contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+bb776e71a5d8,40 CFR 86.000-24(b),contradiction,cured,falls,RESOLVED_BY_RULE,,False,falls,RESOLVED_BY_RULE,,True,no problem,False,False
+bbbcd3a644ad,16 CFR 1211.14(f)(5)(iv)(D),contradiction,withdrew or set aside,falls,RESOLVED_BY_RULE,,False,falls,SATISFIABLE,,False,no problem,False,True
+bbf78ed63ab3,42 CFR 401.713(d)(5)(ii),contradiction,withdrew or set aside,stands,,material,False,falls,MISREAD,,False,readers disagree,False,True
+bc31766ea015,43 U.S.C. 1629c(b)(1)(A),contradiction,stands behind,stands,,material,True,stands,,material,True,real,True,False
+bc6c27f90d5c,21 CFR 520.2261b(d)(1)(ii),gap,stands behind,stands,,material,False,stands,,cosmetic,False,real,False,True
+bd099e5dd18c,40 CFR 60.6105(b),contradiction,stands behind,stands,,material,False,stands,,cosmetic,False,real,False,True
+bd24f2154016,50 CFR 32.34(a)(3)(viii),contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+bd279184933d,40 CFR 59.503(3)(iii),conflictingDefinition,stands behind,stands,,material,False,stands,,cosmetic,False,real,False,True
+bd3d5e9c8a81,17 U.S.C. 1508(b)(2)(B)(iii),impossibleRule,stands behind,stands,,material,False,stands,,material,False,real,True,True
+bd65145668b2,40 CFR 63.881,conflictingDefinition,stands behind,stands,,material,False,falls,MISREAD,,False,readers disagree,False,True
+bd75482968cd,40 CFR 60.2973(f),contradiction,stands behind,stands,,material,False,stands,,cosmetic,False,real,False,True
+bd7cff653659,42 U.S.C. 1314b(d)(3)(E),contradiction,withdrew or set aside,falls,SATISFIABLE,,True,falls,SATISFIABLE,,True,no problem,False,False
+bdb15fec9f40,31 CFR 285.8(c),contradiction,cured,stands,,material,False,stands,,material,False,real,True,True
+bdb830cf1213,5 CFR 831.301(a)(3)(ii),contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+be12df07402f,24 CFR 92.251(f)(3)(ii),contradiction,stands behind,stands,,cosmetic,False,falls,RESOLVED_BY_RULE,,False,readers disagree,False,True
+be5200f66e69,18 CFR 284.227(c),contradiction,withdrew or set aside,stands,,material,True,falls,MISREAD,,True,readers disagree,False,False
+bea1f2e0c111,42 U.S.C. 12006(b)(5)(E),impossibleRule,stands behind,stands,,cosmetic,True,stands,,cosmetic,True,real,False,False
+bf09e6a43fba,"Pub. L. 99-514, § 1875(c)(2)",contradiction,withdrew or set aside,falls,MISREAD,,False,falls,RESOLVED_BY_RULE,,True,no problem,False,False
+bf3a7f959c16,40 CFR 63.10021(h)(4)(i),contradiction,withdrew or set aside,stands,,cosmetic,True,falls,SATISFIABLE,,True,readers disagree,False,False
+bf6fdad33d34,40 CFR 144.88,contradiction,stands behind,stands,,material,True,stands,,material,True,real,True,False
+bf8f33c77790,32 CFR 260.6(b)(4),contradiction,cured,stands,,material,False,stands,,material,False,real,True,True
+bfb0e843b8ed,42 U.S.C. 300ff-28(b)(3)(C),contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+bfb6353148eb,34 CFR 685.209(h)(4),impossibleRule,stands behind,stands,,cosmetic,False,stands,,material,False,real,False,True
+bff698f615a7,"40 CFR part 63, Table 21 to Subpart UUU of Part 63",invertedRule,stands behind,stands,,material,False,stands,,cosmetic,False,real,False,True
+c085175186f0,17 CFR 240.17Ad-11(b)(1),gap,stands behind,stands,,material,False,stands,,material,False,real,True,True
+c08e8c85f8e8,40 CFR 86.1805-04(b),contradiction,cured,stands,,material,False,falls,RESOLVED_BY_RULE,,False,readers disagree,False,True
+c0918099e8a8,34 CFR 668.47(c)(5)(vi),contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+c0d9c98434dc,22 CFR 122.3(a)(2),contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+c0e7b3343d24,33 U.S.C. 1267(a)(2),circular,cured,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+c0e853c24cbc,20 CFR 655.735(f)(2),contradiction,withdrew or set aside,falls,MISREAD,,False,falls,MISREAD,,False,no problem,False,True
+c0f5953b3c88,13 CFR 107.730(f),contradiction,withdrew or set aside,stands,,material,False,stands,,cosmetic,False,real,False,True
+c101f94a1799,24 CFR 884.214(b)(2),invertedRule,stands behind,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+c126fd7a040c,5 CFR 178.102(c)(5),impossibleRule,stands behind,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+c156440547df,49 CFR 175.702(b)(2),contradiction,withdrew or set aside,falls,SATISFIABLE,,False,falls,SATISFIABLE,,False,no problem,False,True
+c1958d17656a,"Pub. L. 118-159, div. A, § 652(b)(2)",contradiction,stands behind,falls,TEXT_MISMATCH,,False,falls,TEXT_MISMATCH,,False,no problem,False,True
+c1bbef644889,10 U.S.C. 4864(k)(2)(A),conflictingDefinition,stands behind,stands,,material,False,stands,,material,False,real,True,True
+c1c2c82feed1,40 CFR 63.11180(5),contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+c1d62acd776b,"Pub. L. 119-27, § 7(e)(2)(D)(i)(I)",invertedRule,stands behind,stands,,material,False,stands,,cosmetic,False,real,False,True
+c1f5479550a5,15 U.S.C. 2413(b),invertedRule,stands behind,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+c20eb5676868,22 U.S.C. 1465e(c),contradiction,stands behind,stands,,material,True,stands,,cosmetic,True,real,False,False
+c23d2f4081bf,10 CFR 431.102,conflictingDefinition,stands behind,falls,NO_OVERLAP,,False,falls,NO_OVERLAP,,False,no problem,False,True
+c24750c6f084,49 CFR 573.4,circular,withdrew or set aside,stands,,material,False,stands,,cosmetic,False,real,False,True
+c26d54a60f28,20 CFR 655.1220(d),contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+c281474e0591,38 CFR 21.4153,contradiction,cured,stands,,material,False,stands,,cosmetic,False,real,False,True
+c2f5fd134c0a,7 CFR 999.600(g)(3),contradiction,withdrew or set aside,falls,SATISFIABLE,,False,falls,SATISFIABLE,,False,no problem,False,True
+c3159c25b6d6,19 CFR 24.34(a),contradiction,cured,stands,,material,False,stands,,material,False,real,True,True
+c374ddad1c83,"10 CFR part 431, Appendix B to Subpart Y of Part 431",contradiction,withdrew or set aside,stands,,material,True,stands,,material,False,real,True,False
+c378a24b8316,14 CFR 120.217(f)(5),contradiction,stands behind,stands,,material,False,stands,,cosmetic,False,real,False,True
+c3adc4f032c4,30 CFR 75.323(d)(1),contradiction,withdrew or set aside,stands,,material,False,stands,,cosmetic,False,real,False,True
+c3d0468a7975,26 CFR 1.631-3(c)(1)(ii),contradiction,stands behind,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+c3e88991eb38,40 CFR 86.160-00(d)(8),contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+c43e622d574a,50 CFR 32.59(d),contradiction,stands behind,stands,,material,False,falls,SATISFIABLE,,False,readers disagree,False,True
+c43fdced107a,40 CFR 62.14454(e)(10),contradiction,cured,stands,,material,False,stands,,material,False,real,True,True
+c470989bce94,49 CFR 393.11(c),contradiction,stands behind,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+c49e18826dde,42 CFR 427.501(d)(1)(ii),contradiction,withdrew or set aside,falls,SATISFIABLE,,False,falls,SATISFIABLE,,False,no problem,False,True
+c4d03d32d350,"Pub. L. 119-21, § 10503",circular,stands behind,stands,,material,False,stands,,cosmetic,False,real,False,True
+c55afbb4844f,24 CFR 982.404(d)(2)(ii),contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+c59c8b2e0809,9 CFR 381.412(g)(2),contradiction,cured,falls,RESOLVED_BY_RULE,,False,falls,SATISFIABLE,,False,no problem,False,True
+c5af50ea7bb2,50 CFR 32.64(a)(3)(iv)(B),contradiction,withdrew or set aside,falls,SATISFIABLE,,False,falls,SATISFIABLE,,False,no problem,False,True
+c5baf0bf2e6d,"40 CFR part 268, Appendix VII to Part 268",contradiction,stands behind,stands,,material,True,stands,,cosmetic,True,real,False,False
+c5be18a98532,42 CFR 484.115(g)(1)(i),invertedRule,stands behind,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+c5e8d16649d7,34 CFR 200.100(b)(2)(i),impossibleRule,stands behind,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+c6445485bd6f,21 CFR 173.25(b)(2),contradiction,stands behind,stands,,material,False,stands,,cosmetic,False,real,False,True
+c6672224fde1,7 CFR 5001.141(b)(13),contradiction,cured,stands,,material,False,falls,RESOLVED_BY_RULE,,False,readers disagree,False,True
+c668362972e2,"FR Doc. 2011-9916 (2011), heading 8, para. 2",contradiction,cured,falls,RESOLVED_BY_RULE,,True,stands,,material,False,readers disagree,False,False
+c6db24826a2c,50 CFR 226.201(a)(2),contradiction,cured,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+c72651266a3b,30 CFR 75.153(c),impossibleRule,stands behind,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+c733c5addf19,20 CFR 25.101(a),gap,stands behind,stands,,material,False,stands,,material,False,real,True,True
+c73bd428fbbf,40 CFR 96.202(3)(ii),contradiction,stands behind,stands,,material,True,stands,,cosmetic,True,real,False,False
+c7682353a778,40 CFR 60.722a(a)(3),contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+c7757231253f,45 CFR 156.515(d),contradiction,withdrew or set aside,stands,,material,False,stands,,material,True,real,True,False
+c7f57c072da9,43 CFR 2565.1(c),gap,stands behind,stands,,material,False,stands,,material,False,real,True,True
+c8240a24ddc4,31 U.S.C. 3352(i)(2)(D)(iii),contradiction,stands behind,stands,,cosmetic,False,falls,MISREAD,,False,readers disagree,False,True
+c83a5d5a2095,17 CFR 23.451(e)(1)(ii),impossibleRule,withdrew or set aside,stands,,material,False,falls,MISREAD,,False,readers disagree,False,True
+c8bdee79f830,47 U.S.C. 340(f)(1)(B),impossibleRule,stands behind,stands,,material,False,stands,,material,False,real,True,True
+c8c0f21367eb,18 U.S.C. 670(c)(2),contradiction,stands behind,stands,,material,False,stands,,cosmetic,False,real,False,True
+c8c6ac0cae3e,42 CFR 21.75(a)(4),contradiction,withdrew or set aside,stands,,material,False,stands,,material,False,real,True,True
+c8da0031d409,42 U.S.C. 300jj-18(c),impossibleRule,stands behind,stands,,cosmetic,False,stands,,cosmetic,True,real,False,False
+c91b766d35e6,50 CFR 32.59(d),contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+c92d46fc8e01,5 CFR 534.406(b),contradiction,withdrew or set aside,stands,,material,True,stands,,cosmetic,True,real,False,False
+c9865fcfe3b8,48 CFR 52.211-8,contradiction,withdrew or set aside,stands,,material,False,stands,,cosmetic,False,real,False,True
+c9f8c107e267,18 CFR 281.209(d)(2),contradiction,withdrew or set aside,stands,,material,False,stands,,material,False,real,True,True
+ca4dd49ddc8c,29 CFR 1926.913(e),invertedRule,stands behind,stands,,material,False,stands,,material,False,real,True,True
+ca53f4744117,20 CFR 718.204(c)(2),contradiction,cured,stands,,material,False,stands,,material,False,real,True,True
+ca5a9d96af67,40 CFR 52.256(b)(2),impossibleRule,stands behind,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+ca87bafb3eed,33 U.S.C. 2701(29),circular,stands behind,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+cb3b829d8385,25 CFR 75.1(f),circular,stands behind,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+cb49974db74c,37 U.S.C. 354(e)(1),circular,stands behind,stands,,cosmetic,True,stands,,cosmetic,True,real,False,False
+cb58e4e7e2fd,5 CFR 2634.408(c)(2)(iii)(A),contradiction,cured,stands,,material,False,stands,,cosmetic,False,real,False,True
+cb8b95f8d113,7 CFR 718.8(e),contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+cbfc5d03bfcd,49 CFR 299.433(b)(3),invertedRule,withdrew or set aside,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+cc3ff84a7c99,7 CFR 273.2(c)(7)(viii),contradiction,stands behind,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+cc4351ffd2c8,42 CFR 510.301(a)(5)(iv),contradiction,stands behind,stands,,material,False,stands,,cosmetic,True,real,False,False
+cc4942fc6999,10 CFR 431.92,conflictingDefinition,stands behind,falls,NO_OVERLAP,,False,falls,NO_OVERLAP,,False,no problem,False,True
+cc83e7c69cb3,33 CFR 165.550(a)(1)(ii),gap,stands behind,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+ccd3be953fa4,7 CFR 275.24(a)(6),contradiction,cured,stands,,material,False,falls,RESOLVED_BY_RULE,,False,readers disagree,False,True
+ccdb284d0898,42 U.S.C. 5116b(b)(1)(A),impossibleRule,stands behind,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+cd003eed1ce3,40 CFR 63.11582(b)(4),invertedRule,stands behind,stands,,material,False,stands,,material,False,real,True,True
+cd09a938ccd3,24 CFR 1005.103(3),impossibleRule,stands behind,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+cd0c7c5d14e2,26 CFR 1.179B-1T(d)(2)(ii)(B)(6),contradiction,cured,stands,,material,True,falls,SATISFIABLE,,True,readers disagree,False,False
+cd0f5cad825a,40 CFR 421.302(b),contradiction,stands behind,falls,SATISFIABLE,,False,stands,,cosmetic,False,readers disagree,False,True
+cd224e088ab7,21 CFR 1020.31(b)(2),contradiction,stands behind,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+cd36250093f9,42 CFR 484.102(d)(2)(i)(A),contradiction,stands behind,stands,,material,False,stands,,cosmetic,False,real,False,True
+cd618e10e10a,2 U.S.C. 1382(c)(6)(B),contradiction,withdrew or set aside,stands,,material,False,stands,,cosmetic,False,real,False,True
+cdae3eb7af9b,29 U.S.C. 660(b),contradiction,withdrew or set aside,stands,,material,False,stands,,material,False,real,True,True
+cdb37783ddb0,7 U.S.C. 2034(c),contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+cdde805872fe,11 CFR 106.7(e)(3),contradiction,cured,stands,,material,False,stands,,cosmetic,False,real,False,True
+cdfe7b66cfb8,19 CFR 210.4(d)(2)(iii)(B),invertedRule,withdrew or set aside,stands,,material,False,falls,RESOLVED_BY_RULE,,False,readers disagree,False,True
+ce492791fb0b,13 CFR 128.102(2),contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+ce672a8f2f44,40 CFR 63.8(f)(6),contradiction,stands behind,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+ceb604c8cd58,"Pub. L. 117-81, div. A, § 1701(u)(2)(F)(ii)(c)(2)",contradiction,stands behind,stands,,material,True,stands,,cosmetic,True,real,False,False
+ced8440c59d9,33 CFR 165.707(c),contradiction,cured,stands,,material,False,stands,,material,False,real,True,True
+cf7f19dd4909,25 CFR 11.314(c),contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+cf83fed18cec,7 CFR 301.38-4(b)(2)(i),contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+cfec21072c34,46 CFR 111.30-25(g),impossibleRule,stands behind,stands,,material,False,stands,,material,False,real,True,True
+cfff637c00e1,37 CFR 226.4(e)(3),contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+d0584ffe60be,48 CFR 225.1101(10)(i)(D),contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+d072c11fbe77,17 CFR 230.497(d),contradiction,withdrew or set aside,falls,SATISFIABLE,,False,falls,SATISFIABLE,,False,no problem,False,True
+d07555323145,40 CFR 272.951(c)(3)(iii),contradiction,withdrew or set aside,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+d09917f583cc,48 CFR 42.705-1(a)(3),contradiction,cured,stands,,cosmetic,False,falls,OPEN_TERM,,False,readers disagree,False,True
+d0a8b98a5870,40 CFR 62.15945,contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+d10461af768f,37 CFR 11.9(e)(1)(ii),contradiction,withdrew or set aside,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+d13da1d04d43,7 U.S.C. 2013(a)(2)(B)(iii)(I),contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+d13fc54f5f37,15 U.S.C. 9501(14)(A)(ii),circular,stands behind,stands,,material,False,stands,,material,False,real,True,True
+d15973280941,34 CFR 668.2(v)(8)(v),contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+d22766369216,25 CFR 292.2(4),impossibleRule,stands behind,stands,,material,False,stands,,cosmetic,False,real,False,True
+d250d1ba88d7,46 CFR 151.50-42(d),impossibleRule,withdrew or set aside,falls,MISREAD,,False,falls,MISREAD,,False,no problem,False,True
+d25ef5fcbc96,8 CFR 245.24(d)(5)(iii),contradiction,withdrew or set aside,falls,SATISFIABLE,,False,falls,SATISFIABLE,,False,no problem,False,True
+d2756eef00dd,33 CFR 165.791(c)(3),contradiction,cured,falls,OPEN_TERM,,False,stands,,cosmetic,False,readers disagree,False,True
+d289fe3ecd0a,32 CFR 552.119(a),contradiction,stands behind,stands,,material,False,stands,,cosmetic,False,real,False,True
+d2a9394765ab,30 CFR 48.2(a)(2),circular,stands behind,stands,,material,False,stands,,cosmetic,False,real,False,True
+d3319ef7683a,"Pub. L. 119-21, § 100017(d)",contradiction,cured,stands,,material,False,falls,MISREAD,,False,readers disagree,False,True
+d34b016cfd8e,40 CFR 412.2(k)(1),conflictingDefinition,withdrew or set aside,stands,,material,False,falls,MISREAD,,False,readers disagree,False,True
+d363d708280d,12 U.S.C. 1701z-11(b)(8),circular,withdrew or set aside,falls,OPEN_TERM,,False,falls,OPEN_TERM,,False,no problem,False,True
+d3869968ef15,26 CFR 1.904-7(b),gap,stands behind,stands,,cosmetic,True,stands,,cosmetic,True,real,False,False
+d3a9e7b1559b,44 CFR 65.14(b)(1),contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+d3af2291a445,40 CFR 63.1218(c)(3)(ii),contradiction,withdrew or set aside,stands,,material,False,stands,,material,False,real,True,True
+d3c11cac7570,47 CFR 64.6306(b)(1)(i),impossibleRule,withdrew or set aside,stands,,material,True,falls,MISREAD,,True,readers disagree,False,False
+d3ca9b46f2a1,51 U.S.C. 50134(a)(2),contradiction,withdrew or set aside,stands,,material,False,stands,,cosmetic,False,real,False,True
+d3e3b6a72197,42 CFR 476.1(4),conflictingDefinition,withdrew or set aside,stands,,material,False,falls,MISREAD,,False,readers disagree,False,True
+d3fe434f6c51,9 CFR 590.720(a),contradiction,withdrew or set aside,falls,SATISFIABLE,,False,falls,SATISFIABLE,,False,no problem,False,True
+d4266096ef4c,"42 CFR part 5, Appendix A to Part 5, paragraph (i)(d)(2)",contradiction,stands behind,stands,,material,False,stands,,cosmetic,False,real,False,True
+d443d26252dc,50 CFR 37.21(b),contradiction,stands behind,stands,,material,True,stands,,cosmetic,True,real,False,False
+d44b34473014,42 U.S.C. 8834(d)(4)(C),conflictingDefinition,stands behind,stands,,material,False,stands,,material,False,real,True,True
+d4781505c6fc,49 CFR 561.3(b)(3),gap,stands behind,stands,,material,False,stands,,material,False,real,True,True
+d4a36373e16e,12 U.S.C. 2808(b)(3),contradiction,stands behind,stands,,material,False,stands,,cosmetic,False,real,False,True
+d4e662676904,29 CFR 1915.118,contradiction,stands behind,stands,,material,False,stands,,cosmetic,False,real,False,True
+d4eb3baf3080,40 CFR 52.21(b)(18)(i),contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+d50a0313c24c,22 CFR 209.2,invertedRule,stands behind,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+d50ab7c103aa,34 CFR 222.40(d)(2)(iii),contradiction,withdrew or set aside,stands,,cosmetic,False,stands,,material,False,real,False,True
+d5155dc7727c,30 CFR 1210.153(b),contradiction,cured,stands,,material,False,stands,,cosmetic,False,real,False,True
+d51b12da4eec,49 CFR 26.63(b)(4)(vi),contradiction,withdrew or set aside,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+d534db5187d7,27 CFR 45.11(2),impossibleRule,stands behind,stands,,material,False,falls,RESOLVED_BY_RULE,,False,readers disagree,False,True
+d56e980f76f3,14 CFR 93.339(a),contradiction,cured,stands,,material,False,stands,,cosmetic,False,real,False,True
+d581dc40bb81,42 CFR 414.1405(g)(2),contradiction,withdrew or set aside,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+d58bb3eda930,21 CFR 520.1660d(d)(1)(ii),contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+d59491f59ac2,42 CFR 412.526(b)(1),gap,stands behind,stands,,cosmetic,True,stands,,cosmetic,True,real,False,False
+d5a58196f5f7,21 CFR 171.1(g),contradiction,cured,stands,,material,False,stands,,material,False,real,True,True
+d5ae367364a1,40 CFR 118.2(4),conflictingDefinition,withdrew or set aside,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+d5f380a583db,42 U.S.C. 300ff-31a(c)(4)(A)(i),contradiction,withdrew or set aside,stands,,material,False,falls,MISREAD,,False,readers disagree,False,True
+d5f57b88a88a,43 CFR 3900.2(12),circular,stands behind,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+d64048e67773,28 CFR 79.75(e),contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+d69dc732d289,"14 CFR part 61, Special Federal Aviation Regulation No 73, paragraph (a)(1)",impossibleRule,withdrew or set aside,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+d6b740048824,47 CFR 54.1716(b),contradiction,stands behind,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+d778d82c0f7f,16 CFR 305.20(g)(11),contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+d7a71d75eb59,49 CFR 232.103(n)(1),contradiction,withdrew or set aside,falls,RESOLVED_BY_RULE,,False,falls,RESOLVED_BY_RULE,,False,no problem,False,True
+d7ab66d6b2ae,50 CFR 679.42(e)(8)(ii),gap,stands behind,stands,,material,False,stands,,cosmetic,False,real,False,True
+d7be71250b9f,24 CFR 3280.811(b)(5)(iv),contradiction,stands behind,stands,,material,False,stands,,cosmetic,False,real,False,True
+d7f63a43204f,42 U.S.C. 5188(d),contradiction,stands behind,falls,RESOLVED_BY_RULE,,False,stands,,cosmetic,False,readers disagree,False,True
+d7fd50c54144,40 CFR 60.482-10(k)(3),contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+d83595d93d83,42 U.S.C. 18711,contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+d8416eba776f,38 U.S.C. 1512(a)(3)(B),contradiction,stands behind,stands,,material,True,stands,,material,True,real,True,False
+d894419d432f,8 CFR 1245.2(a)(2)(i)(C)(3),contradiction,cured,stands,,material,False,falls,RESOLVED_BY_RULE,,False,readers disagree,False,True
+d895877f02c2,22 U.S.C. 1465e(e),contradiction,stands behind,stands,,material,True,stands,,material,True,real,True,False
+d8a2869bfd00,40 CFR 86.1810-01(h)(iv)(C),contradiction,stands behind,stands,,material,True,stands,,cosmetic,True,real,False,False
+d9036132fffa,40 CFR 600.315-08(c)(2),contradiction,stands behind,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+d951d2baf1cd,18 U.S.C. 2704(b)(4),contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+d955fa6baea3,30 CFR 842.11(b)(1),contradiction,cured,falls,RESOLVED_BY_RULE,,False,falls,RESOLVED_BY_RULE,,False,no problem,False,True
+d990989e1e10,46 CFR 133.150(f)(2),impossibleRule,stands behind,stands,,material,False,stands,,cosmetic,False,real,False,True
+d9a12430971c,42 U.S.C. 1766(f)(2)(B),impossibleRule,withdrew or set aside,stands,,cosmetic,False,stands,,material,False,real,False,True
+d9b6c20be06f,7 CFR 1728.98(a)(21),contradiction,stands behind,stands,,material,False,stands,,cosmetic,False,real,False,True
+d9bd7ff1e4a9,14 CFR 33.78(a)(1),contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+d9e5b6f45347,49 CFR 20.600(c),contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+d9eb314473f4,"Pub. L. 117-263, div. E, § 5934(c)(3)(A)",contradiction,withdrew or set aside,stands,,material,False,stands,,cosmetic,False,real,False,True
+d9f66191e0b0,26 CFR 26.2654-1(a)(1)(ii)(B),circular,withdrew or set aside,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+d9fe0e3edbb8,5 CFR 630.1303(1),impossibleRule,withdrew or set aside,stands,,material,False,falls,MISREAD,,False,readers disagree,False,True
+da1189ecd863,49 CFR 1544.101(f),impossibleRule,withdrew or set aside,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+da17206a6279,"Pub. L. 112-5, § 308(b)",circular,withdrew or set aside,stands,,cosmetic,True,stands,,cosmetic,True,real,False,False
+da2b2f1825b3,49 CFR 229.73(b)(3),contradiction,stands behind,falls,SATISFIABLE,,False,falls,SATISFIABLE,,False,no problem,False,True
+da7b5fedab88,34 CFR 682.407(e)(1)(ii),contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+daa5e7802231,42 U.S.C. 7412(r)(6)(J),invertedRule,stands behind,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+dac44d6456b3,44 CFR 206.377(c),contradiction,stands behind,stands,,material,False,stands,,cosmetic,False,real,False,True
+dae5214a745c,21 CFR 101.69(c),contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+daf39afee572,40 CFR 350.18(a),contradiction,withdrew or set aside,falls,MISREAD,,False,stands,,material,False,readers disagree,False,True
+daf663f7f31c,5 CFR 890.501(b)(1),contradiction,withdrew or set aside,stands,,material,False,stands,,cosmetic,False,real,False,True
+dafa60a959a0,26 CFR 301.6611-1(h)(2)(ii),contradiction,withdrew or set aside,stands,,cosmetic,False,falls,SATISFIABLE,,False,readers disagree,False,True
+db503365093a,49 CFR 89.21(b)(3),contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+db549399cbf6,34 CFR 608.10(b)(2),impossibleRule,stands behind,stands,,cosmetic,False,falls,SATISFIABLE,,False,readers disagree,False,True
+db7ab7d0f158,42 U.S.C. 15881(b),contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+dba22d06a4b0,5 CFR 841.605(b)(3)(ii),contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+dbc72931993b,40 CFR 418.32(a),contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+dbe18e95fcbb,17 CFR 201.440(d)(2),contradiction,cured,stands,,material,False,stands,,cosmetic,False,real,False,True
+dbec260564e3,34 U.S.C. 11279(3)(A)(i),impossibleRule,stands behind,stands,,material,False,stands,,material,False,real,True,True
+dbf83e8d3082,13 CFR 102.8(c)(2),contradiction,cured,stands,,material,False,stands,,material,False,real,True,True
+dc4c484c0c1e,24 CFR 14.125(a),invertedRule,stands behind,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+dc55dff27206,29 CFR 1410.3(d),contradiction,cured,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+dc880b0f6fdf,38 CFR 36.4232(a),contradiction,cured,stands,,material,False,stands,,cosmetic,False,real,False,True
+dc9da4f321a3,40 CFR 705.15(d)(3),invertedRule,stands behind,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+dc9db8506af6,20 U.S.C. 1136a(f)(2),impossibleRule,withdrew or set aside,falls,MISREAD,,False,falls,MISREAD,,False,no problem,False,True
+dc9fa56cc54a,36 CFR 223.118(c)(1),contradiction,cured,stands,,material,False,stands,,material,False,real,True,True
+dcd05e571fa1,42 U.S.C. 1490u(d)(2),impossibleRule,stands behind,stands,,material,False,falls,MISREAD,,False,readers disagree,False,True
+dce7f9698021,26 CFR 1.45-8(b),invertedRule,stands behind,stands,,material,False,stands,,cosmetic,False,real,False,True
+dd20cb4df278,19 U.S.C. 2497(g)(7)(B)(i),contradiction,stands behind,stands,,material,True,stands,,cosmetic,True,real,False,False
+dd421b702777,40 CFR 86.107-96(d)(4),contradiction,stands behind,falls,RESOLVED_BY_RULE,,False,stands,,cosmetic,False,readers disagree,False,True
+dd4e9cefd1e8,21 CFR 1150.3(2),conflictingDefinition,stands behind,stands,,material,False,stands,,cosmetic,False,real,False,True
+dd756d10f2bf,40 CFR 751.407(f)(6)(iv),contradiction,cured,stands,,material,False,falls,RESOLVED_BY_RULE,,False,readers disagree,False,True
+ddd4a41ee45f,40 CFR 1033.530(h)(3)(i),contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+ddf23d78888b,"10 CFR part 430, Appendix J3 to Subpart B of Part 430",contradiction,stands behind,falls,SATISFIABLE,,False,falls,SATISFIABLE,,False,no problem,False,True
+de062c0e64af,47 CFR 73.872(c),contradiction,withdrew or set aside,stands,,material,False,stands,,material,False,real,True,True
+de27e81e3f85,"Pub. L. 107-273, div. C, § 11031(c)(1)(F)(ii)",contradiction,stands behind,stands,,material,True,stands,,material,True,real,True,False
+deecd5800da7,40 CFR 418.32(b),contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+deffb2f80e6f,15 CFR 922.232(f)(2),contradiction,withdrew or set aside,stands,,material,False,stands,,cosmetic,False,real,False,True
+df314e342131,20 CFR 404.272(d),contradiction,stands behind,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+df4e22c14fa3,32 CFR 537.14(c)(3)(i),contradiction,cured,stands,,material,False,stands,,cosmetic,False,real,False,True
+dff9c192e0a8,42 CFR 413.106(f)(3),contradiction,cured,stands,,cosmetic,False,falls,RESOLVED_BY_RULE,,False,readers disagree,False,True
+e032fdbbb772,"42 CFR part 5, Appendix B to Part 5, paragraph (a)",invertedRule,stands behind,stands,,material,False,stands,,cosmetic,False,real,False,True
+e07c6e93571c,"Pub. L. 106-113, div. B, § 1000(a)(6)(tII)(s225)(e)(2)",impossibleRule,withdrew or set aside,falls,TEXT_MISMATCH,,True,falls,TEXT_MISMATCH,,False,no problem,False,False
+e08e24dd0aca,48 CFR 252.225-7018,contradiction,stands behind,stands,,material,False,stands,,cosmetic,False,real,False,True
+e0f7b5a2ddb5,43 CFR 2933.33(d),contradiction,withdrew or set aside,stands,,material,False,stands,,material,False,real,True,True
+e1ab2247c2c3,7 CFR 1726.24(b)(3)(ii),contradiction,cured,stands,,material,False,stands,,material,False,real,True,True
+e1cf4d8a4860,19 CFR 351.107(d)(1)(ii)(C),impossibleRule,stands behind,stands,,material,False,stands,,cosmetic,False,real,False,True
+e23941406352,"Pub. L. 119-21, § 71115(a)(1)",gap,stands behind,stands,,material,False,stands,,material,False,real,True,True
+e28abe2640b5,45 CFR 618.105(1),circular,stands behind,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+e3458789fdde,37 CFR 210.30(d)(2)(i),contradiction,stands behind,stands,,material,False,stands,,cosmetic,False,real,False,True
+e355d9941910,17 CFR 30.7(l)(2),conflictingDefinition,withdrew or set aside,stands,,material,False,stands,,material,False,real,True,True
+e395bddaa597,"Pub. L. 119-60, div. A, § 526(c)(1)(A)(iii)",contradiction,withdrew or set aside,stands,,material,False,falls,SATISFIABLE,,False,readers disagree,False,True
+e3bd522f6113,49 CFR 571.106(f),contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+e42bafd574e4,"FR Doc. 00-31874 (2000), heading 3, para. 4",invertedRule,stands behind,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+e48a7ae2f560,38 U.S.C. 8213(a)(2),contradiction,stands behind,stands,,material,False,stands,,material,True,real,True,False
+e4ae21cbf190,38 CFR 21.5294(c)(2),contradiction,stands behind,stands,,material,True,stands,,material,True,real,True,False
+e5418e05962b,"Pub. L. 117-263, div. I, § 9303(b)(1)",contradiction,withdrew or set aside,stands,,material,False,stands,,material,False,real,True,True
+e56b58acfc2e,50 CFR 300.220(d)(2),contradiction,withdrew or set aside,stands,,material,False,stands,,cosmetic,False,real,False,True
+e5b477d42ae4,14 CFR 61.129(h)(4)(ii)(B),contradiction,stands behind,stands,,material,False,falls,SATISFIABLE,,False,readers disagree,False,True
+e5e0ad933cbe,7 CFR 9.101,gap,stands behind,stands,,material,True,stands,,material,True,real,True,False
+e60ca2db52ba,40 CFR 1051.315(b),contradiction,stands behind,stands,,material,False,stands,,cosmetic,False,real,False,True
+e633a49cf86a,28 CFR 71.3(a),contradiction,stands behind,falls,RESOLVED_BY_RULE,,False,falls,RESOLVED_BY_RULE,,False,no problem,False,True
+e63662e8dbd6,21 CFR 184.1259(d),contradiction,withdrew or set aside,stands,,material,False,stands,,material,False,real,True,True
+e642ba0b758a,13 CFR 125.5(a)(1),contradiction,cured,stands,,material,False,stands,,material,False,real,True,True
+e6465a7ccbcd,"Pub. L. 119-75, div. B, § 523",contradiction,withdrew or set aside,stands,,material,False,stands,,cosmetic,False,real,False,True
+e65b1d73c771,7 CFR 4290.760(b),contradiction,withdrew or set aside,stands,,material,False,stands,,material,False,real,True,True
+e691b8aade07,42 CFR 410.15(v)(F)(c)(2),impossibleRule,stands behind,stands,,cosmetic,False,falls,NO_OVERLAP,,False,readers disagree,False,True
+e69eb5edf286,14 CFR 120.217(d)(3),contradiction,stands behind,stands,,material,False,stands,,cosmetic,False,real,False,True
+e6aa3915895d,49 CFR 176.168(f),invertedRule,stands behind,stands,,material,False,stands,,cosmetic,False,real,False,True
+e6b8542faa87,45 CFR 286.115(d)(2),impossibleRule,stands behind,stands,,material,False,stands,,material,False,real,True,True
+e6c7566646fa,21 CFR 558.128(e),contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+e6f05197a35f,40 CFR 63.509(a)(6),invertedRule,stands behind,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+e70933c3cde9,7 CFR 1980.1020(b)(1),impossibleRule,stands behind,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+e736100b1467,26 U.S.C. 6721(e)(2)(A),contradiction,stands behind,stands,,material,True,stands,,material,True,real,True,False
+e75e4cc7af9c,10 CFR 490.2(3)(iii),contradiction,withdrew or set aside,falls,SATISFIABLE,,False,falls,MISREAD,,False,no problem,False,True
+e7662556544f,12 U.S.C. 1834b(a)(2)(B),contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+e7a36416cb3a,11 U.S.C. 1301(a),contradiction,withdrew or set aside,falls,RESOLVED_BY_RULE,,False,falls,RESOLVED_BY_RULE,,False,no problem,False,True
+e8189a309ef6,21 CFR 558.195(b),contradiction,stands behind,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+e85cd9103814,46 CFR 525.3(f),contradiction,withdrew or set aside,stands,,material,False,stands,,cosmetic,False,real,False,True
+e8e31181be75,12 CFR 226.5b(f)(3)(i),contradiction,cured,stands,,material,False,falls,RESOLVED_BY_RULE,,False,readers disagree,False,True
+e92010d324a8,25 CFR 162.101,contradiction,withdrew or set aside,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+e92e7f8a6bd7,12 CFR 1310.2(5),impossibleRule,withdrew or set aside,stands,,cosmetic,False,falls,MISREAD,,False,readers disagree,False,True
+e955b06ef574,29 CFR 1208.2(b),impossibleRule,stands behind,stands,,material,False,falls,SATISFIABLE,,False,readers disagree,False,True
+e9755f363d5f,5 CFR 870.405(g)(5),contradiction,stands behind,stands,,material,False,stands,,cosmetic,False,real,False,True
+e9971f19c302,47 CFR 27.1202(g)(1),contradiction,stands behind,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+ea09be937632,29 CFR 1915.118,contradiction,stands behind,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+ea1229b8ad0c,49 CFR 571.225(g)(4),contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+ea29ddb6db0d,40 CFR 280.105(f),contradiction,withdrew or set aside,stands,,material,False,stands,,material,False,real,True,True
+ea2ac3598b58,25 U.S.C. 2005(e)(1)(F)(ii),contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+ea9e78587bab,26 CFR 301.6903-1(b),contradiction,stands behind,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+ead534503a74,42 U.S.C. 5116b(b)(1)(B),impossibleRule,stands behind,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+eb1df9172351,43 CFR 2627.3(b)(4),contradiction,stands behind,stands,,material,True,stands,,material,True,real,True,False
+eb708fe9077e,7 CFR 3560.160(e),contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+eb89ba19258f,12 U.S.C. 5906(e)(2)(D)(i)(I),invertedRule,stands behind,stands,,material,False,stands,,cosmetic,False,real,False,True
+eb9b433c1858,51 U.S.C. 50915(d)(2)(D),contradiction,stands behind,falls,SATISFIABLE,,False,falls,SATISFIABLE,,False,no problem,False,True
+ebcd9047809b,5 CFR 1636.150(a)(3),invertedRule,stands behind,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+ec3e45abf579,48 CFR 3052.209-76,contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+ec59b59f0f18,50 CFR 36.33(b),contradiction,cured,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+ec5d7e161665,7 CFR 1720.12(b)(2),contradiction,withdrew or set aside,stands,,material,False,falls,SATISFIABLE,,False,readers disagree,False,True
+ecad6256a53f,26 CFR 1.382-5(f),contradiction,stands behind,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+ed136edb1d51,12 U.S.C. 5537(e)(2),contradiction,withdrew or set aside,stands,,material,False,stands,,material,True,real,True,False
+ed174f53253e,6 CFR 17.105(g),circular,stands behind,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+ed2bd15380b7,47 U.S.C. 503(b)(2)(D),contradiction,cured,stands,,material,False,falls,RESOLVED_BY_RULE,,False,readers disagree,False,True
+ed5b14783b92,42 U.S.C. 503(m),impossibleRule,stands behind,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+ed7031c0aaa2,42 CFR 413.220(b)(6),contradiction,stands behind,stands,,material,True,stands,,material,True,real,True,False
+ed97260f2bad,2 U.S.C. 1604(c)(2),contradiction,stands behind,stands,,material,False,stands,,cosmetic,False,real,False,True
+edb08b538e82,47 U.S.C. 903(e)(3),contradiction,stands behind,stands,,material,True,stands,,cosmetic,True,real,False,False
+edb14266fcdf,40 CFR 63.119(f)(3),contradiction,cured,stands,,material,False,stands,,material,False,real,True,True
+ee1b173266c2,47 CFR 1.4(f),contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+ee578a846a6a,45 CFR 1326.20(d)(4),contradiction,withdrew or set aside,stands,,material,False,stands,,material,False,real,True,True
+ee71fbb85409,40 CFR 423.17(c)(1),contradiction,withdrew or set aside,stands,,material,False,falls,SATISFIABLE,,False,readers disagree,False,True
+ee8da84ddc41,25 CFR 1000.1050(d),contradiction,withdrew or set aside,falls,SATISFIABLE,,False,falls,SATISFIABLE,,False,no problem,False,True
+eebd00c9c006,50 CFR 622.224(b),contradiction,stands behind,stands,,material,False,stands,,cosmetic,False,real,False,True
+eedf56953279,"12 CFR part 370, Appendix B to Part 370",contradiction,cured,stands,,material,False,stands,,cosmetic,False,real,False,True
+ef07f5ac33d5,5 CFR 1320.11(d),impossibleRule,withdrew or set aside,stands,,material,False,falls,MISREAD,,False,readers disagree,False,True
+ef503742ad10,10 CFR 1046.4(a)(1),contradiction,withdrew or set aside,falls,SATISFIABLE,,False,falls,RESOLVED_BY_RULE,,False,no problem,False,True
+ef9e132b3f31,20 U.S.C. 6335(c)(1)(C)(v),gap,stands behind,stands,,material,False,stands,,cosmetic,False,real,False,True
+efad16790eae,42 CFR 430.42(c)(7),contradiction,withdrew or set aside,stands,,material,False,stands,,material,False,real,True,True
+efb5dd404777,45 CFR 2105.45(e),contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+f047a6fbbaba,26 U.S.C. 25F(g)(1)(A),impossibleRule,stands behind,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+f0571e277a5b,24 CFR 1006.315(d),contradiction,cured,stands,,material,False,falls,RESOLVED_BY_RULE,,False,readers disagree,False,True
+f05c4f0cd087,42 CFR 414.1370(h)(4)(ii),impossibleRule,stands behind,stands,,material,True,stands,,material,True,real,True,False
+f0b69a7f7d39,8 CFR 208.7(a)(2),contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+f0fa450c970a,20 CFR 429.202(d)(3),circular,stands behind,stands,,material,False,stands,,cosmetic,False,real,False,True
+f0fb32b8d61b,26 CFR 1.409(p)-1T(d)(2)(ii)(D),contradiction,stands behind,stands,,material,True,stands,,material,True,real,True,False
+f14046b60a55,42 CFR 402.105(h),contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+f15aa06c5f41,"2 CFR part 170, Appendix A to Part 170, paragraph (c)",impossibleRule,stands behind,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+f179a838ef75,40 CFR 63.124(b)(2),contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+f1ad4d45ceab,33 U.S.C. 3602(6),circular,withdrew or set aside,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+f1c580c28057,46 U.S.C. 12119(d),circular,stands behind,stands,,material,False,stands,,cosmetic,False,real,False,True
+f1eea8f430fa,42 CFR 414.234(b)(6),contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+f1ffe451805d,"Pub. L. 112-144, § 107",gap,withdrew or set aside,stands,,material,True,stands,,material,True,real,True,False
+f205c9530a01,14 CFR 63.42(b),invertedRule,stands behind,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+f20d6e6debad,42 CFR 413.65(g)(7)(iv),impossibleRule,withdrew or set aside,stands,,cosmetic,False,stands,,material,False,real,False,True
+f29edf090bea,31 U.S.C. 5321(a)(7),contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+f31247ee02b1,26 CFR 1.458-1(e)(3)(ii)(C),contradiction,withdrew or set aside,stands,,material,False,stands,,cosmetic,False,real,False,True
+f36d1095b014,42 CFR 417.402(b),contradiction,withdrew or set aside,stands,,material,True,stands,,material,True,real,True,False
+f376545738e8,7 CFR 1450.2(b)(13),conflictingDefinition,stands behind,stands,,material,False,falls,RESOLVED_BY_RULE,,False,readers disagree,False,True
+f38299a10a41,40 CFR 86.094-14(b)(5)(ii),gap,stands behind,stands,,material,False,stands,,cosmetic,False,real,False,True
+f3d584e8264a,26 CFR 1.280F-1T(c)(2)(ii),contradiction,stands behind,stands,,cosmetic,False,stands,,cosmetic,True,real,False,False
+f42964a8918c,40 CFR 763.99(b),contradiction,withdrew or set aside,stands,,material,False,falls,RESOLVED_BY_RULE,,True,readers disagree,False,False
+f4430633502e,17 CFR 270.22e-4(a)(12),contradiction,stands behind,falls,RESOLVED_BY_RULE,,False,falls,RESOLVED_BY_RULE,,False,no problem,False,True
+f447319762cb,40 CFR 63.463(g)(4)(i)(A),invertedRule,stands behind,stands,,material,False,stands,,cosmetic,False,real,False,True
+f46f4e08010f,29 CFR 18.50(c)(2)(ii)(F),contradiction,stands behind,stands,,material,False,stands,,cosmetic,False,real,False,True
+f4748b8be88b,21 CFR 558.248(b),contradiction,stands behind,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+f481a30488ac,42 U.S.C. 4019(b)(1),contradiction,stands behind,stands,,material,False,falls,SATISFIABLE,,False,readers disagree,False,True
+f486eace222a,34 U.S.C. 12511(d)(3)(B),impossibleRule,stands behind,stands,,material,False,stands,,cosmetic,False,real,False,True
+f49b8003fd8d,40 CFR 63.11603(b)(2)(iii),contradiction,stands behind,stands,,cosmetic,False,falls,RESOLVED_BY_RULE,,False,readers disagree,False,True
+f51db3837884,47 CFR 101.101,contradiction,stands behind,stands,,material,False,stands,,cosmetic,False,real,False,True
+f544ffd562f0,36 CFR 251.57(b),contradiction,stands behind,stands,,material,False,stands,,cosmetic,False,real,False,True
+f59db3eac708,22 CFR 192.3(f),conflictingDefinition,stands behind,stands,,material,False,stands,,cosmetic,False,real,False,True
+f5d95392c8e0,"FR Doc. 08-971 (2008), heading 27, para. 1",contradiction,stands behind,stands,,material,True,stands,,material,False,real,True,False
+f6bc471c1c8f,32 CFR 552.119(a),contradiction,stands behind,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+f6c0ce5558f5,47 CFR 73.3571(e)(3),invertedRule,stands behind,stands,,cosmetic,False,stands,,cosmetic,True,real,False,False
+f6e7396509e7,"15 CFR part 742, Supplement No 1 to Part 742, paragraph (4)",contradiction,cured,falls,TEXT_MISMATCH,,False,falls,TEXT_MISMATCH,,False,no problem,False,True
+f722215ba4dc,7 CFR 5001.130(c),contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+f7327eecae1e,12 U.S.C. 5905(b)(6),impossibleRule,stands behind,falls,RESOLVED_BY_RULE,,False,falls,RESOLVED_BY_RULE,,False,no problem,False,True
+f73a808adb29,32 CFR 221.3(4),contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+f781a7d8f181,5 CFR 536.103(2)(iii),impossibleRule,stands behind,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+f7c9a83a36ae,18 CFR 367.4116(b),invertedRule,stands behind,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+f7ec7852654c,13 CFR 136.170(h)(1),contradiction,stands behind,stands,,material,False,stands,,cosmetic,False,real,False,True
+f89ae726b857,26 CFR 1.421-1(b)(2),contradiction,cured,stands,,material,False,falls,RESOLVED_BY_RULE,,False,readers disagree,False,True
+f8f2c6ba97a1,20 CFR 226.51,contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+f90791a9602f,15 U.S.C. 683(g)(9)(A),invertedRule,stands behind,stands,,material,False,stands,,material,False,real,True,True
+f96a74304fb0,42 CFR 440.70(f)(5)(i),contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+f9d02fe2301f,27 CFR 24.178(a),contradiction,withdrew or set aside,falls,MISREAD,,False,falls,MISREAD,,False,no problem,False,True
+f9e7d82f605d,50 U.S.C. 3956(a)(1)(B),impossibleRule,stands behind,stands,,material,False,stands,,material,False,real,True,True
+fa0f2a253f59,40 CFR 60.4865(b)(5),impossibleRule,withdrew or set aside,stands,,material,False,stands,,cosmetic,False,real,False,True
+fa343909eb6f,34 CFR 81.20(e)(1),contradiction,withdrew or set aside,stands,,material,False,falls,SATISFIABLE,,False,readers disagree,False,True
+fa5f99c3dbc2,"FR Doc. 02-12790 (2002), heading 15, para. 2",contradiction,withdrew or set aside,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+fa6fa22b8a42,19 CFR 182.100(a)(2)(i)(D),contradiction,stands behind,stands,,cosmetic,True,stands,,cosmetic,True,real,False,False
+fa7d924c36f2,26 U.S.C. 6324A(d)(5),contradiction,withdrew or set aside,falls,MISREAD,,False,falls,MISREAD,,False,no problem,False,True
+fa82da91f542,12 U.S.C. 1715z-11a(b)(2),circular,stands behind,stands,,material,False,stands,,cosmetic,False,real,False,True
+fa9790f8e0d1,33 CFR 207.187(c),gap,stands behind,stands,,material,False,stands,,material,False,real,True,True
+fb30aeef3540,37 CFR 11.7(b)(1)(ii),contradiction,withdrew or set aside,falls,SATISFIABLE,,False,falls,SATISFIABLE,,False,no problem,False,True
+fb4c936ebf34,15 CFR 15.25(a)(5)(iii),contradiction,withdrew or set aside,stands,,material,False,stands,,material,False,real,True,True
+fb6186e9d38b,5 U.S.C. 5707(b)(2)(B),contradiction,withdrew or set aside,stands,,material,False,stands,,cosmetic,False,real,False,True
+fb9b4cee48bf,47 CFR 90.265(c)(2),contradiction,cured,stands,,material,False,stands,,material,False,real,True,True
+fba0e88f5ff9,30 CFR 50.20-5(a),contradiction,withdrew or set aside,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+fbabc3e24cac,42 CFR 414.310(e),gap,stands behind,stands,,cosmetic,True,stands,,cosmetic,True,real,False,False
+fbb6ee313bbe,"40 CFR part 50, Appendix O to Part 50, paragraph (b)",contradiction,withdrew or set aside,falls,SATISFIABLE,,False,falls,SATISFIABLE,,False,no problem,False,True
+fbdc41b7ec76,40 CFR 147.250(a),impossibleRule,stands behind,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+fc1a5123dcd9,38 CFR 36.4204(d)(1)(i),contradiction,stands behind,stands,,material,False,falls,SATISFIABLE,,False,readers disagree,False,True
+fc20a860bf8a,42 CFR 412.626(b)(1),contradiction,stands behind,stands,,material,True,falls,SATISFIABLE,,True,readers disagree,False,False
+fc4d105783a4,8 U.S.C. 1375b(b)(4)(D),invertedRule,stands behind,stands,,material,False,stands,,material,False,real,True,True
+fc5e211ef9c5,46 CFR 160.023-4(b)(2),contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+fc6c91bb96eb,42 CFR 84.306(a),invertedRule,stands behind,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+fc8dd2df3219,48 CFR 1409.407-3(b),invertedRule,withdrew or set aside,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+fcf1e78792dd,9 CFR 108.7,impossibleRule,stands behind,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+fd892f21d8bf,"31 CFR part 35, Appendix A to Part 35, paragraph (2)",conflictingDefinition,stands behind,stands,,material,False,stands,,cosmetic,False,real,False,True
+fe384fc81da5,23 CFR 490.713(b),conflictingDefinition,stands behind,stands,,cosmetic,False,stands,,cosmetic,False,real,False,True
+fe717cbe7485,7 CFR 292.2(4),conflictingDefinition,stands behind,stands,,material,False,stands,,material,False,real,True,True
+fe86d63c78c3,40 CFR 405.105,contradiction,stands behind,stands,,material,False,stands,,material,False,real,True,True
+fe8a87422386,34 CFR 682.404(h),contradiction,stands behind,stands,,material,True,stands,,material,True,real,True,False
+feabb6180f9e,42 CFR 484.345(3),conflictingDefinition,stands behind,stands,,cosmetic,False,falls,NO_OVERLAP,,False,readers disagree,False,True
+ff1b86b28fb8,42 CFR 409.61(d)(2),impossibleRule,withdrew or set aside,falls,MISREAD,,False,falls,MISREAD,,False,no problem,False,True
+ff8a9b5ca8f6,49 CFR 178.59(a),contradiction,cured,stands,,cosmetic,False,stands,,material,False,real,False,True
+ffa34716ca03,20 U.S.C. 6337(d)(1)(A)(iii)(V),gap,stands behind,stands,,material,False,stands,,cosmetic,False,real,False,True

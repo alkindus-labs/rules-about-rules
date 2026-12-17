@@ -1,0 +1,493 @@
+source_id,citation,lex_words,target_citation,target_status,mechanism,verdict,verdict_cx,rule_code_cx,new
+26349e47a816,10 CFR 1009.1,31 U.S.C. 483a,31 U.S.C. 483a,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t31/s9701
+34cdef6f04b3,10 CFR 624.102-4(a),41 U.S.C. 601,41 U.S.C. 601,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t41/s7101
+938b2ff14489,12 CFR 1208.1(b)(2)(ii),41 U.S.C. 601,41 U.S.C. 601,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t41/s7101
+1ee93dd415ff,12 CFR 313.1(b)(2),41 U.S.C. 601,41 U.S.C. 601,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t41/s7101
+dbabe5d75d8b,12 CFR 403.10(c),31 U.S.C. 483a,31 U.S.C. 483a,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t31/s9701
+adcfdac25811,12 CFR 793.9,31 U.S.C. 231,31 U.S.C. 231,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t31/s3729
+3d31a14ae632,12 CFR 797.1(b)(2),41 U.S.C. 601,41 U.S.C. 601,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t41/s7101
+0a8804870198,13 CFR 147.100,41 U.S.C. 701,41 U.S.C. 701,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t41/s8102
+8968ada8e8f7,14 CFR 1204.501(a)(2)(vi),40 U.S.C. 471,40 U.S.C. 471,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t40/s101
+95d93f48eb28,14 CFR 152.5(f)(1),49 U.S.C. 1504,49 U.S.C. 1504,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t49/s40115
+fcb035a9b4be,17 CFR 200.508(d),31 U.S.C. 483a,31 U.S.C. 483a,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t31/s9701
+3dfdcc010ea6,18 CFR 1316.7,41 U.S.C. 701(b)(2),41 U.S.C. 701(b)(2),no_such_section,no_such_section_slip,GENUINE_DEFECT,UNKNOWN,A8,/us/usc/t41/s8102
+c395835c24f0,18 CFR 3a.23(b),31 U.S.C. 483a,31 U.S.C. 483a,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t31/s9701
+a532d9aed5f1,19 CFR 11.12b,31 U.S.C. 483a,31 U.S.C. 483a,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t31/s9701
+8010cc8c757e,19 CFR 12.85(a),"46 U.S.C. 1454, 1456, 1488",46 U.S.C. 1456,no_such_section,no_such_section_slip,GENUINE_DEFECT,UNKNOWN,A8,/us/usc/t46/s4302
+8e56c6a983e9,19 CFR 12.85(a),"46 U.S.C. 1454, 1456, 1488",46 U.S.C. 1454,no_such_section,no_such_section_slip,GENUINE_DEFECT,UNKNOWN,A8,/us/usc/t46/s4302
+6aa8562ff382,19 CFR 12.85(c)(2),46 U.S.C. 1458,46 U.S.C. 1458,no_such_section,no_such_section_slip,GENUINE_DEFECT,UNKNOWN,A8,/us/usc/t46/s4305
+e7b319cec634,19 CFR 177.2(b)(2)(iv),46 U.S.C. 289,46 U.S.C. 289,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t46/s55103
+1876710fc7b1,19 CFR 177.31,41 U.S.C. 10a,41 U.S.C. 10a,no_such_section,stale_successor,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t41/s8302
+382fb0ab6e2d,19 CFR 177.9(b)(4),46 U.S.C. 289,46 U.S.C. 289,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t46/s55103
+bc9692e4a6df,19 CFR 190.133(c),46 U.S.C. 2101(14a),46 U.S.C. 2101(14a),live_section_missing_subdiv,no_such_subdivision,GENUINE_DEFECT,UNKNOWN,A8,/us/usc/t46/s102; /us/usc/t46/s103; /us/usc/t46/s104; /us/usc/t46/s105
+ee3d6a7d435a,19 CFR 191.133(c),46 U.S.C. 2101(14a),46 U.S.C. 2101(14a),live_section_missing_subdiv,no_such_subdivision,GENUINE_DEFECT,UNKNOWN,A8,/us/usc/t46/s102; /us/usc/t46/s103; /us/usc/t46/s104; /us/usc/t46/s105
+39eb923718e0,19 CFR 192.0,46 U.S.C. 91,46 U.S.C. 91,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t46/s60105
+0fad6fb3d5ea,19 CFR 201.202(b)(3)(ii),41 U.S.C. 601,41 U.S.C. 601,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t41/s7101
+5d22a54dcc81,19 CFR 207.91,5 U.S.C. 310(f),5 U.S.C. 310(f),no_such_section,stale_successor,GENUINE_DEFECT,UNKNOWN,A8,/us/usc/t28/s515
+9dfb6387fc14,19 CFR 24.18(f),31 U.S.C. 483a,31 U.S.C. 483a,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t31/s9701
+53d4d64a201e,2 CFR 1329.10(b),41 U.S.C. 705,41 U.S.C. 705,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t41/s8106
+307f0d5bd773,2 CFR 1401.100(b),41 U.S.C. 705,41 U.S.C. 705,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t41/s8106
+c2ba86ef8ec4,2 CFR 1536.10(b),41 U.S.C. 705,41 U.S.C. 705,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t41/s8106
+bb0f795b089a,2 CFR 180.800(c)(5),41 U.S.C. 701,41 U.S.C. 701,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t41/s8102
+9647a56f2986,2 CFR 1882.5,41 U.S.C. 701,41 U.S.C. 701,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t41/s8102
+ddc8655264d5,2 CFR 2245.10(b),41 U.S.C. 705,41 U.S.C. 705,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t41/s8106
+bea6756fb409,2 CFR 2339.10(b),41 U.S.C. 705,41 U.S.C. 705,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t41/s8106
+7f8553cd13f2,2 CFR 2429.10(b),41 U.S.C. 705,41 U.S.C. 705,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t41/s8106
+371d8e951889,2 CFR 3001.10(b),41 U.S.C. 705,41 U.S.C. 705,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t41/s8106
+04b1bc587ab1,2 CFR 3186.10(b),41 U.S.C. 705,41 U.S.C. 705,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t41/s8106
+859d50e76724,2 CFR 3256.100,41 U.S.C. 701,41 U.S.C. 701,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t41/s8102
+ee121d22eaac,2 CFR 3256.100(b),41 U.S.C. 705,41 U.S.C. 705,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t41/s8106
+3ca59c70ffe1,2 CFR 3373.10(b),41 U.S.C. 705,41 U.S.C. 705,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t41/s8106
+c7810cda597f,2 CFR 382.10(b),41 U.S.C. 705,41 U.S.C. 705,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t41/s8106
+f175ec9b9830,2 CFR 782.10(b),41 U.S.C. 705,41 U.S.C. 705,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t41/s8106
+168ec6f121d0,2 CFR 902.10,41 U.S.C. 701,41 U.S.C. 701,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t41/s8102
+a76e04787b18,2 CFR 902.10(b),41 U.S.C. 705,41 U.S.C. 705,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t41/s8106
+92eb557d6a5b,20 CFR 201.1,"45 U.S.C. 228a, 228j",45 U.S.C. 228j,omitted,stale_successor,GENUINE_DEFECT,UNKNOWN,A8,/us/usc/t5/s5108
+4c09712225a1,20 CFR 202.1,"45 U.S.C. 228a, 228j",45 U.S.C. 228j,omitted,stale_successor,GENUINE_DEFECT,UNKNOWN,A8,/us/usc/t5/s5108
+2dca800f8e8d,20 CFR 203.1,"45 U.S.C. 228a, 228j",45 U.S.C. 228j,omitted,stale_successor,GENUINE_DEFECT,UNKNOWN,A8,/us/usc/t5/s5108
+c60c8428fe09,20 CFR 258.1,45 U.S.C. 228j,45 U.S.C. 228j,omitted,stale_successor,GENUINE_DEFECT,UNKNOWN,A8,/us/usc/t5/s5108
+ff39bb2965bf,20 CFR 654.11,41 U.S.C. 10a,41 U.S.C. 10a,no_such_section,stale_successor,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t41/s8302
+a48054542086,20 CFR 701.501(b)(2)(E),46 U.S.C. 2101(21a),46 U.S.C. 2101(21a),live_section_missing_subdiv,no_such_subdivision,GENUINE_DEFECT,UNKNOWN,A8,/us/usc/t46/s102; /us/usc/t46/s103; /us/usc/t46/s104; /us/usc/t46/s105
+f3a041a187a0,20 CFR 901.12,31 U.S.C. 483a,31 U.S.C. 483a,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t31/s9701
+e1fc4552db62,22 CFR 1003.5(e)(2),31 U.S.C. 483a,31 U.S.C. 483a,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t31/s9701
+8a852d5e3488,22 CFR 1006.800(c)(5),41 U.S.C. 701,41 U.S.C. 701,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t41/s8102
+adf6a00fd536,22 CFR 1008.100,41 U.S.C. 701,41 U.S.C. 701,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t41/s8102
+f38a2b5d2a27,22 CFR 1008.100,41 U.S.C. 701,41 U.S.C. 701,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t41/s8102
+219d2a1e5460,22 CFR 1203.735-216(b)(4),46 U.S.C. 683,46 U.S.C. 683,no_such_section,no_such_section_slip,GENUINE_DEFECT,UNKNOWN,A8,/us/usc/t46/s10318
+2c9dfc10e49a,22 CFR 132.1,41 U.S.C. 10a,41 U.S.C. 10a,no_such_section,stale_successor,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t41/s8302
+64c02988adf8,22 CFR 133.100,41 U.S.C. 701,41 U.S.C. 701,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t41/s8102
+ef10d171e137,22 CFR 133.100,41 U.S.C. 701,41 U.S.C. 701,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t41/s8102
+bdc0ed68f44d,22 CFR 1507.8(b),31 U.S.C. 483a,31 U.S.C. 483a,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t31/s9701
+7618268d8628,22 CFR 1508.800(c)(5),41 U.S.C. 701,41 U.S.C. 701,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t41/s8102
+46b0a3bd87b7,22 CFR 1509.100,41 U.S.C. 701,41 U.S.C. 701,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t41/s8102
+d0ad5dedc6e4,22 CFR 1509.100,41 U.S.C. 701,41 U.S.C. 701,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t41/s8102
+03445b690527,22 CFR 312.100,41 U.S.C. 701,41 U.S.C. 701,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t41/s8102
+e9dbaba56e7c,22 CFR 312.100,41 U.S.C. 701,41 U.S.C. 701,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t41/s8102
+297c707f1fda,22 CFR 513.100,41 U.S.C. 701,41 U.S.C. 701,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t41/s8102
+9cd0f30584ce,22 CFR 519.100,41 U.S.C. 701,41 U.S.C. 701,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t41/s8102
+920642c289dd,22 CFR 92.70(a),5 U.S.C. 341,5 U.S.C. 341,no_such_section,stale_successor,GENUINE_DEFECT,UNKNOWN,A8,/us/usc/t28/s524
+23e85cd7c636,24 CFR 1000.46,41 U.S.C. 701,41 U.S.C. 701,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t41/s8102
+f360d3310d30,24 CFR 1006.375(b),41 U.S.C. 701,41 U.S.C. 701,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t41/s8102
+15d1a1cf6620,24 CFR 5.105(d),41 U.S.C. 701,41 U.S.C. 701,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t41/s8102
+24ca66f1796c,24 CFR 586.20(c)(1)(i),40 U.S.C. 471,40 U.S.C. 471,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t40/s101
+07cb830a38c5,24 CFR 586.20(c)(5),40 U.S.C. 471,40 U.S.C. 471,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t40/s101
+6c71a4a842f0,24 CFR 586.20(d),40 U.S.C. 471,40 U.S.C. 471,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t40/s101
+cca701403c2b,24 CFR 586.5(3),40 U.S.C. 471,40 U.S.C. 471,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t40/s101
+d46b9b70cb25,25 CFR 142.12(a),46 U.S.C. 746,46 U.S.C. 746,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t46/s30910
+b4f823ad1e7b,25 CFR 170.5(8),23 U.S.C. 101(13),23 U.S.C. 101(13),live_section_missing_subdiv,no_such_subdivision,GENUINE_DEFECT,UNKNOWN,A8,/us/usc/t49/s5323
+516275c55d11,25 CFR 900.216(a),41 U.S.C. 601,41 U.S.C. 601,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t41/s7101
+40b64a0487f7,26 CFR 1.103-8(e)(2)(ii)(b)(2),49 U.S.C. 2102,49 U.S.C. 2102,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t49/s47502
+ba46979da5f0,26 CFR 301.6331-1(a)(4)(iii),46 U.S.C. 601,46 U.S.C. 601,no_such_section,no_such_section_slip,GENUINE_DEFECT,UNKNOWN,A8,/us/usc/t46/s11108; /us/usc/t46/s11109
+5161f0a15085,26 CFR 301.7403-1(b),31 U.S.C. 195,31 U.S.C. 195,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t31/s3715
+d11510401dab,26 CFR 403.28,6 U.S.C. 6,6 U.S.C. 6,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t31/s9304
+64d768d4de1d,27 CFR 26.62a,"6 U.S.C. 6, 7",6 U.S.C. 7,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t31/s9306
+bfa85841454b,27 CFR 26.62a,"6 U.S.C. 6, 7",6 U.S.C. 6,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t31/s9304
+63f165b13aff,27 CFR 26.62b,"6 U.S.C. 6, 7",6 U.S.C. 7,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t31/s9306
+9a46c18d7933,27 CFR 26.62b,"6 U.S.C. 6, 7",6 U.S.C. 6,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t31/s9304
+73dc5636c07b,27 CFR 28.52a,"6 U.S.C. 6, 7",6 U.S.C. 7,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t31/s9306
+9869223bdcf9,27 CFR 28.52a,"6 U.S.C. 6, 7",6 U.S.C. 6,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t31/s9304
+3dfd50bd0825,27 CFR 28.52b,"6 U.S.C. 6, 7",6 U.S.C. 7,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t31/s9306
+ef2e57b801d7,27 CFR 28.52b,"6 U.S.C. 6, 7",6 U.S.C. 6,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t31/s9304
+affe9b70f6d8,27 CFR 46.1,49 U.S.C. 782,49 U.S.C. 782,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t49/s80303
+97c15e6a1a97,27 CFR 70.161(a)(4)(iii),46 U.S.C. 601,46 U.S.C. 601,no_such_section,no_such_section_slip,GENUINE_DEFECT,UNKNOWN,A8,/us/usc/t46/s11108; /us/usc/t46/s11109
+994f58dc743c,27 CFR 70.33,49 U.S.C. 782,49 U.S.C. 782,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t49/s80303
+1c7917e20ceb,"28 CFR part 0, Appendix to Subpart Y of Part 0, paragraph (i)",40 U.S.C. 258f,40 U.S.C. 258f,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t40/s3117
+65df822abcf7,28 CFR 0.140(b),"41 U.S.C. 10a, 10b",41 U.S.C. 10a,no_such_section,stale_successor,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t41/s8302
+7e39d5fe9e19,28 CFR 0.40(d),40 U.S.C. 488,40 U.S.C. 488,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t40/s559
+72c652202336,28 CFR 0.72(d)(1),49 U.S.C. 1523,49 U.S.C. 1523,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t49/s46307
+183b2e94396b,28 CFR 11.4(b)(3)(ii),41 U.S.C. 601,41 U.S.C. 601,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t41/s7101
+aeb9bf76a393,28 CFR 83.100,41 U.S.C. 701,41 U.S.C. 701,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t41/s8102
+df5a66da8b04,28 CFR 83.100,41 U.S.C. 701,41 U.S.C. 701,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t41/s8102
+d22b35299766,28 CFR 85.3(a)(13),41 U.S.C. 55(a)(1)(B),41 U.S.C. 55(a)(1)(B),no_such_section,no_such_section_slip,GENUINE_DEFECT,UNKNOWN,A8,/us/usc/t41/s8706
+cf7e059a2347,29 CFR 14.10(f),31 U.S.C. 483a,31 U.S.C. 483a,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t31/s9701
+fae245d48189,29 CFR 1471.800(c)(5),41 U.S.C. 701,41 U.S.C. 701,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t41/s8102
+4bacbefb154c,29 CFR 1472.100,41 U.S.C. 701,41 U.S.C. 701,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t41/s8102
+be1434c702a0,29 CFR 1472.100,41 U.S.C. 701,41 U.S.C. 701,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t41/s8102
+5a76c164da0d,29 CFR 1630.16(b)(3),41 U.S.C. 701,41 U.S.C. 701,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t41/s8102
+9a4ff92cef89,29 CFR 1911.1,"41 U.S.C. 35, 38",41 U.S.C. 38,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t41/s6506
+be3d49ce2e49,29 CFR 4.1,41 U.S.C. 38 and 39,41 U.S.C. 38,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t41/s6506
+95a5a357202f,29 CFR 4.10(c),"41 U.S.C. 38, 39",41 U.S.C. 38,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t41/s6506
+b02795aaac81,29 CFR 4.102,"41 U.S.C. 38, 39",41 U.S.C. 38,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t41/s6506
+b02f722e9ada,29 CFR 4.11(d),"41 U.S.C. 38, 39",41 U.S.C. 38,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t41/s6506
+f7c32c80c523,29 CFR 4.12(e),"41 U.S.C. 38, 39",41 U.S.C. 38,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t41/s6506
+835b626dff99,29 CFR 4.123(a),40 U.S.C. 331,40 U.S.C. 331,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t40/s3706
+14a888e49a28,29 CFR 515.1,41 U.S.C. 38,41 U.S.C. 38,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t41/s6506
+23ead67eb19b,29 CFR 7.1,"40 U.S.C. 330, 331",40 U.S.C. 331,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t40/s3706
+739bc087697d,29 CFR 782.1(b),49 U.S.C. 304(a)(1)(2),49 U.S.C. 304(a)(1)(2),live_section_missing_subdiv,no_such_subdivision,GENUINE_DEFECT,UNKNOWN,A8,/us/usc/t49/s31502; /us/usc/t49/s31503; /us/usc/t49/s31504; /us/usc/t49/s502
+5dd9a572c044,29 CFR 783.40,"46 U.S.C. 11, 193, 251-252, 258, 840",46 U.S.C. 193,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t46/s30703
+9ac190d52ac8,29 CFR 94.100,41 U.S.C. 701,41 U.S.C. 701,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t41/s8102
+e3461a9aaf96,29 CFR 94.100,41 U.S.C. 701,41 U.S.C. 701,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t41/s8102
+c7e022d52288,30 CFR 1201.100,40 U.S.C. 471,40 U.S.C. 471,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t40/s101
+032ff4d6efe1,30 CFR 1208.1,41 U.S.C. 601,41 U.S.C. 601,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t41/s7101
+9e768b8f3dfc,31 CFR 10.74,31 U.S.C. 483a,31 U.S.C. 483a,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t31/s9701
+cd75a059a571,31 CFR 100.18,31 U.S.C. 424,31 U.S.C. 424,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t31/s5153
+78f1f33eeb9f,31 CFR 15.737-23,31 U.S.C. 483a,31 U.S.C. 483a,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t31/s9701
+e7294d4a2287,31 CFR 19.800(c)(5),41 U.S.C. 701,41 U.S.C. 701,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t41/s8102
+58cb87efd040,31 CFR 20.100,41 U.S.C. 701,41 U.S.C. 701,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t41/s8102
+bc39166a97fe,31 CFR 20.100,41 U.S.C. 701,41 U.S.C. 701,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t41/s8102
+04f7367026ea,31 CFR 256.0,41 U.S.C. 612,41 U.S.C. 612,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t41/s7108
+f050cc696580,31 CFR 256.40,41 U.S.C. 612,41 U.S.C. 612,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t41/s7108
+0204fd6f1a07,31 CFR 328.1,"31 U.S.C. 738a, 739, 752, 752a, 753, 754, 754a and 754b",31 U.S.C. 754a,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t31/s3111
+b920c691c6d4,31 CFR 340.0,"31 U.S.C. 738a, 739, 752, 752a, 753, 754, 754a, 754b",31 U.S.C. 754a,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t31/s3111
+52c885cd6ee5,31 CFR 361.1,40 U.S.C. 721,40 U.S.C. 721,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t40/s17302
+1fc9384dcbdd,31 CFR 8.22,31 U.S.C. 483a,31 U.S.C. 483a,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t31/s9701
+49e5a81fc033,31 CFR 8.66,31 U.S.C. 483a,31 U.S.C. 483a,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t31/s9701
+e7bd92c971e3,32 CFR 176.20(c)(1)(i),40 U.S.C. 471,40 U.S.C. 471,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t40/s101
+c3ceb80337db,32 CFR 176.20(c)(5),40 U.S.C. 471,40 U.S.C. 471,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t40/s101
+d5d26f0640fe,32 CFR 176.20(d),40 U.S.C. 471,40 U.S.C. 471,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t40/s101
+f1b601163a78,32 CFR 176.5(3),40 U.S.C. 471,40 U.S.C. 471,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t40/s101
+3178d35f7da9,32 CFR 199.14(a)(6)(ii)(B),10 U.S.C. 1089(j)(2),10 U.S.C. 1089(j)(2),live_section_missing_subdiv,no_such_subdivision,GENUINE_DEFECT,UNKNOWN,A8,/us/usc/t10/s7431; /us/usc/t10/s7435; /us/usc/t10/s9431; /us/usc/t10/s9435
+36eaf79ac548,32 CFR 2400.21(j),31 U.S.C. 483a,31 U.S.C. 483a,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t31/s9701
+0a7e9dcc57dd,32 CFR 26.100,41 U.S.C. 701,41 U.S.C. 701,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t41/s8102
+0d6716e97538,32 CFR 273.8(d)(8)(v)(A),46 U.S.C. 2101(21)(B),46 U.S.C. 2101(21)(B),live_section_missing_subdiv,no_such_subdivision,GENUINE_DEFECT,UNKNOWN,A8,/us/usc/t46/s102; /us/usc/t46/s103; /us/usc/t46/s104; /us/usc/t46/s105
+f723546489ee,32 CFR 536.132(j),10 U.S.C. 4837,10 U.S.C. 4837,no_such_section,redesignation_deeming_scope_unclear,UNKNOWN,UNKNOWN,A8,/us/usc/t37/s1007
+f63c71dae9c3,32 CFR 719.112,"10 U.S.C. 815, 5013, 5148",10 U.S.C. 5148,no_such_section,redesignation_deeming_scope_unclear,UNKNOWN,UNKNOWN,A8,/us/usc/t37/s202
+7b7227fd5f04,32 CFR 720.1,10 U.S.C. 5031 and 5148,10 U.S.C. 5148,no_such_section,redesignation_deeming_scope_unclear,UNKNOWN,UNKNOWN,A8,/us/usc/t37/s202
+615445da58bf,32 CFR 750.1,"10 U.S.C. 5013, and 5148",10 U.S.C. 5148,no_such_section,redesignation_deeming_scope_unclear,UNKNOWN,UNKNOWN,A8,/us/usc/t37/s202
+884c89f6fb50,32 CFR 751.1,10 U.S.C. 5013 and 5148,10 U.S.C. 5148,no_such_section,redesignation_deeming_scope_unclear,UNKNOWN,UNKNOWN,A8,/us/usc/t37/s202
+5c9f342de036,32 CFR 752.1,"10 U.S.C. 5013, 5148 and 7621-7623",10 U.S.C. 5148,no_such_section,redesignation_deeming_scope_unclear,UNKNOWN,UNKNOWN,A8,/us/usc/t37/s202
+907b772f7146,32 CFR 756.1,10 U.S.C. 5013 and 5148,10 U.S.C. 5148,no_such_section,redesignation_deeming_scope_unclear,UNKNOWN,UNKNOWN,A8,/us/usc/t37/s202
+47b58ddb8ea2,32 CFR 757.1,"10 U.S.C. 939, 5013, and 5148",10 U.S.C. 5148,no_such_section,redesignation_deeming_scope_unclear,UNKNOWN,UNKNOWN,A8,/us/usc/t37/s202
+4960d69c4c97,33 CFR 1.25-1(b),31 U.S.C. 483a,31 U.S.C. 483a,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t31/s9701
+a7f932e57483,33 CFR 1.25-30,31 U.S.C. 483a,31 U.S.C. 483a,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t31/s9701
+9179819a1ced,33 CFR 1.25-40,31 U.S.C. 483a,31 U.S.C. 483a,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t31/s9701
+a32e8c4a3eee,33 CFR 1.25-45,31 U.S.C. 483a,31 U.S.C. 483a,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t31/s9701
+c0a8e1cfa7a7,33 CFR 1.25-48,31 U.S.C. 483a,31 U.S.C. 483a,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t31/s9701
+94ee0199d9e3,33 CFR 125.01,"46 U.S.C. 570-572, 2, 689, 70051 and 70105",46 U.S.C. 2,no_such_section,no_such_section_slip,GENUINE_DEFECT,UNKNOWN,A8,/us/usc/t46/s2103
+c78f8ee3539d,33 CFR 125.01,"46 U.S.C. 570-572, 2, 689, 70051 and 70105",46 U.S.C. 689,no_such_section,no_such_section_slip,GENUINE_DEFECT,UNKNOWN,A8,/us/usc/t46/s2103; /us/usc/t46/s2104
+250a8e005ac0,33 CFR 174.101,46 U.S.C. 1486,46 U.S.C. 1486,no_such_section,no_such_section_slip,GENUINE_DEFECT,UNKNOWN,A8,/us/usc/t46/s6101; /us/usc/t46/s6102
+c1e1818c97e7,33 CFR 174.103,46 U.S.C. 1486,46 U.S.C. 1486,no_such_section,no_such_section_slip,GENUINE_DEFECT,UNKNOWN,A8,/us/usc/t46/s6101; /us/usc/t46/s6102
+1bc2875430d0,33 CFR 174.105,"46 U.S.C. 1451, 1467, 1488",46 U.S.C. 1467,no_such_section,no_such_section_slip,GENUINE_DEFECT,UNKNOWN,A8,/us/usc/t46/s12302
+0cdd2dc319ab,33 CFR 174.106,"46 U.S.C. 1451, 1467, 1488",46 U.S.C. 1467,no_such_section,no_such_section_slip,GENUINE_DEFECT,UNKNOWN,A8,/us/usc/t46/s12302
+4bad982cac36,33 CFR 174.13,"46 U.S.C. 1451, 1467, 1488",46 U.S.C. 1467,no_such_section,no_such_section_slip,GENUINE_DEFECT,UNKNOWN,A8,/us/usc/t46/s12302
+76b3224ffff0,33 CFR 174.14,"46 U.S.C. 1451, 1467, 1488",46 U.S.C. 1467,no_such_section,no_such_section_slip,GENUINE_DEFECT,UNKNOWN,A8,/us/usc/t46/s12302
+ba8dffea2621,33 CFR 19.07(a),46 U.S.C. 643,46 U.S.C. 643,no_such_section,no_such_section_slip,GENUINE_DEFECT,UNKNOWN,A8,/us/usc/t46/s10103; /us/usc/t46/s10306; /us/usc/t46/s10311; /us/usc/t46/s10503
+8f47954a00bd,33 CFR 19.07(b),46 U.S.C. 643,46 U.S.C. 643,no_such_section,no_such_section_slip,GENUINE_DEFECT,UNKNOWN,A8,/us/usc/t46/s10103; /us/usc/t46/s10306; /us/usc/t46/s10311; /us/usc/t46/s10503
+6e4c2de079e9,33 CFR 19.15,46 U.S.C. 170,46 U.S.C. 170,no_such_section,no_such_section_slip,GENUINE_DEFECT,UNKNOWN,A8,/us/usc/t46/s2106
+05b899609b08,34 CFR 12.1,40 U.S.C. 471,40 U.S.C. 471,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t40/s101
+1ae6da3fd41c,34 CFR 12.2,40 U.S.C. 472,40 U.S.C. 472,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t40/s102
+0ddd3fdf418b,34 CFR 12.2(c),40 U.S.C. 471,40 U.S.C. 471,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t40/s101
+3cdae0f5d29e,34 CFR 35.9,31 U.S.C. 231,31 U.S.C. 231,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t31/s3729
+58e42ae736de,34 CFR 84.100,41 U.S.C. 701,41 U.S.C. 701,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t41/s8102
+c451264c441e,36 CFR 1201.4(b),41 U.S.C. 601,41 U.S.C. 601,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t41/s7101
+4b3f1d7368c3,36 CFR 1212.100,41 U.S.C. 701,41 U.S.C. 701,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t41/s8102
+ab9eafce2345,36 CFR 1212.100,41 U.S.C. 701,41 U.S.C. 701,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t41/s8102
+1c44e437a9ff,36 CFR 212.1,"40 U.S.C. 257, 258a",40 U.S.C. 257,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t40/s3113
+56727b4c4c55,36 CFR 212.10,"40 U.S.C. 257, 258a",40 U.S.C. 257,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t40/s3113
+9348f3c9b6ea,36 CFR 212.6,"40 U.S.C. 257, 258a",40 U.S.C. 257,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t40/s3113
+d8dcdd9a6770,36 CFR 212.7,"40 U.S.C. 257, 258a",40 U.S.C. 257,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t40/s3113
+f0caeb616e66,36 CFR 212.8,"40 U.S.C. 257, 258a",40 U.S.C. 257,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t40/s3113
+716f551ec499,36 CFR 212.9,"40 U.S.C. 257, 258a",40 U.S.C. 257,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t40/s3113
+8615e746858b,36 CFR 504.1,40 U.S.C. 193v(1),40 U.S.C. 193v(1),no_such_section,no_such_section_slip,GENUINE_DEFECT,UNKNOWN,A8,/us/usc/t40/s6301
+75ae00edb407,36 CFR 504.16,40 U.S.C. 193(s),40 U.S.C. 193(s),no_such_section,no_such_section_slip,GENUINE_DEFECT,UNKNOWN,A8,/us/usc/t40/s5107; /us/usc/t40/s6302
+03d7d489d2d0,36 CFR 51.3,41 U.S.C. 601,41 U.S.C. 601,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t41/s7101
+37b6be2f2420,36 CFR 52.3,41 U.S.C. 601,41 U.S.C. 601,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t41/s7101
+8e55b1e98706,36 CFR 520.1,40 U.S.C. 193v(1)(B),40 U.S.C. 193v(1)(B),no_such_section,no_such_section_slip,GENUINE_DEFECT,UNKNOWN,A8,/us/usc/t40/s6301
+35524f013f29,36 CFR 520.18,40 U.S.C. 193 (s),40 U.S.C. 193(s),no_such_section,no_such_section_slip,GENUINE_DEFECT,UNKNOWN,A8,/us/usc/t40/s5107; /us/usc/t40/s6302
+22c1d3c3ae63,36 CFR 701.3(c),40 U.S.C. 471,40 U.S.C. 471,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t40/s101
+1335c2824250,36 CFR 901.2(a),40 U.S.C. 871,40 U.S.C. 871,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t40/s6711
+855f3abead1b,36 CFR 902.03(c),40 U.S.C. 871,40 U.S.C. 871,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t40/s6711
+182a991d337f,36 CFR 905.735-103(e),40 U.S.C. 871,40 U.S.C. 871,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t40/s6711
+331d17f73168,36 CFR 907.3(b),40 U.S.C. 871,40 U.S.C. 871,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t40/s6711
+58b22f2947b0,36 CFR 908.1,40 U.S.C. 877(d),40 U.S.C. 877,no_such_section,no_such_section_slip,GENUINE_DEFECT,UNKNOWN,A8,/us/usc/t40/s6714
+17b356926368,36 CFR 910.1(a),40 U.S.C. 871,40 U.S.C. 871,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t40/s6711
+78ebcf0d0468,36 CFR 910.62,40 U.S.C. 871,40 U.S.C. 871,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t40/s6711
+342ac6b67e34,38 CFR 48.100,41 U.S.C. 701,41 U.S.C. 701,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t41/s8102
+e92e16206065,38 CFR 48.100,41 U.S.C. 701,41 U.S.C. 701,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t41/s8102
+e86d355db496,4 CFR 9.1(b)(4),31 U.S.C. 731(e)(2),31 U.S.C. 731(e)(2),live_section_missing_subdiv,no_such_subdivision,GENUINE_DEFECT,UNKNOWN,A8,/us/usc/t31/s3123
+796afd7d0be0,41 CFR 101-17.0,"40 U.S.C. 285, 304c, 601",40 U.S.C. 285,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t40/s3101
+d95d323a84b6,41 CFR 101-25.100,40 U.S.C. 472,40 U.S.C. 472,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t40/s102
+f57a1db5515c,41 CFR 101-25.114,40 U.S.C. 487,40 U.S.C. 487,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t40/s506
+ec8686219af3,41 CFR 101-30.103-1(a),40 U.S.C. 487,40 U.S.C. 487,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t40/s506
+dd9966b50333,41 CFR 101-39.106,40 U.S.C. 472,40 U.S.C. 472,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t40/s102
+4e94e7348a68,41 CFR 102-2.20(a),40 U.S.C. 472(a),40 U.S.C. 472(a),no_such_section,no_such_section_slip,GENUINE_DEFECT,UNKNOWN,A8,/us/usc/t40/s102
+c0997278ef3d,41 CFR 102-2.20(b),40 U.S.C. 472(b),40 U.S.C. 472(b),no_such_section,no_such_section_slip,GENUINE_DEFECT,UNKNOWN,A8,/us/usc/t40/s102
+8481ddac998e,41 CFR 105-68.800(c)(5),41 U.S.C. 701,41 U.S.C. 701,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t41/s8102
+3fc80efcb832,41 CFR 105-74.100,41 U.S.C. 701,41 U.S.C. 701,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t41/s8102
+915f593e6e41,41 CFR 105-74.100,41 U.S.C. 701,41 U.S.C. 701,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t41/s8102
+01d23ec4ce3a,41 CFR 300-1.1(ix)(10)(C),5 U.S.C. 53,5 U.S.C. 53,no_such_section,stale_successor,GENUINE_DEFECT,UNKNOWN,A8,/us/usc/t5/s3108
+6e9633b822c6,41 CFR 50-201.1,41 U.S.C. 38,41 U.S.C. 38,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t41/s6506
+45f6ee732573,41 CFR 50-202.1,"41 U.S.C. 35, 38",41 U.S.C. 38,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t41/s6506
+cda53226d21f,41 CFR 50-202.1,"41 U.S.C. 35, 38, 40",41 U.S.C. 38,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t41/s6506
+eee1e03bee13,41 CFR 50-203.1,41 U.S.C. 38,41 U.S.C. 38,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t41/s6506
+e0da453f113d,41 CFR 50-203.10(a),41 U.S.C. 37,41 U.S.C. 37,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t41/s6504
+cbb86054e026,41 CFR 50-203.11(f),41 U.S.C. 37,41 U.S.C. 37,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t41/s6504
+8b892ff6fe67,41 CFR 50-204.1,"41 U.S.C. 35, 38",41 U.S.C. 38,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t41/s6506
+951ad9bbe8c0,41 CFR 50-205.1,41 U.S.C. 38,41 U.S.C. 38,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t41/s6506
+968006d6c774,41 CFR 50-210.0,41 U.S.C. 38,41 U.S.C. 38,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t41/s6506
+17e9ecd37b6c,41 CFR 51-1.2(a),41 U.S.C. 48,41 U.S.C. 48,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t41/s8504
+cb789965bfae,41 CFR 60-300.24(a),41 U.S.C. 701,41 U.S.C. 701,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t41/s8102
+b322698c0a82,41 CFR 60-741.24(a)(3),41 U.S.C. 701,41 U.S.C. 701,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t41/s8102
+d1a810379bbe,42 CFR 51b.101,31 U.S.C. 1243,31 U.S.C. 1243,no_such_section,no_such_section_slip,GENUINE_DEFECT,UNKNOWN,A8,/us/usc/t31/s7301; /us/usc/t31/s7302; /us/usc/t31/s7303; /us/usc/t31/s7304
+b33c1293916e,43 CFR 2300.0-5(h),40 U.S.C. 472,40 U.S.C. 472,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t40/s102
+6cd41b676245,43 CFR 2370.0-1,40 U.S.C. 472,40 U.S.C. 472,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t40/s102
+c83d570e5a0c,43 CFR 2370.0-3,40 U.S.C. 472,40 U.S.C. 472,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t40/s102
+822b3d3b2110,43 CFR 3000.5,40 U.S.C. 471,40 U.S.C. 471,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t40/s101
+66358e7ec11d,43 CFR 3120.11,40 U.S.C. 471,40 U.S.C. 471,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t40/s101
+c268f094e78c,43 CFR 3150.0-3,31 U.S.C. 483a,31 U.S.C. 483a,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t31/s9701
+33d9b04ce3c0,43 CFR 3503.11(g),40 U.S.C. 471,40 U.S.C. 471,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t40/s101
+5d00d28ecc71,43 CFR 3800.5,40 U.S.C. 471,40 U.S.C. 471,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t40/s101
+927b59e62fbd,45 CFR 12.1(a),40 U.S.C. 471,40 U.S.C. 471,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t40/s101
+b77c86054ed3,45 CFR 2101.1,"40 U.S.C. 72, 104, 106, 121, 1001",40 U.S.C. 1001,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t40/s8901
+c286fa8f14d0,45 CFR 2102.10(d),40 U.S.C. 1001,40 U.S.C. 1001,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t40/s8901
+e5ee02cf3c3c,45 CFR 2506.4(b),41 U.S.C. 601,41 U.S.C. 601,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t41/s7101
+d566baca610b,45 CFR 35.9,31 U.S.C. 231,31 U.S.C. 231,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t31/s3729
+832dc0764a90,45 CFR 630.100,41 U.S.C. 701,41 U.S.C. 701,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t41/s8102
+f32797c49445,45 CFR 630.100,41 U.S.C. 701,41 U.S.C. 701,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t41/s8102
+772c451908fb,45 CFR 96.1,31 U.S.C. 1243,31 U.S.C. 1243,no_such_section,no_such_section_slip,GENUINE_DEFECT,UNKNOWN,A8,/us/usc/t31/s7301; /us/usc/t31/s7302; /us/usc/t31/s7303; /us/usc/t31/s7304
+342446d26778,45 CFR 96.91,31 U.S.C. 1243,31 U.S.C. 1243,no_such_section,no_such_section_slip,GENUINE_DEFECT,UNKNOWN,A8,/us/usc/t31/s7301; /us/usc/t31/s7302; /us/usc/t31/s7303; /us/usc/t31/s7304
+191e8c8339ac,"46 CFR part 68, Appendix A to Subpart B of Part 68",46 U.S.C. 12106(d),46 U.S.C. 12106(d),live_section_missing_subdiv,no_such_subdivision,GENUINE_DEFECT,UNKNOWN,A8,/us/usc/t46/s12102; /us/usc/t46/s12112; /us/usc/t46/s12116; /us/usc/t46/s12117
+5b31adbb29e1,"46 CFR part 68, Appendix B to Subpart B of Part 68",46 U.S.C. 12106(d),46 U.S.C. 12106(d),live_section_missing_subdiv,no_such_subdivision,GENUINE_DEFECT,UNKNOWN,A8,/us/usc/t46/s12102; /us/usc/t46/s12112; /us/usc/t46/s12116; /us/usc/t46/s12117
+3d8b8ee99bf4,46 CFR 277.1,46 U.S.C. 1223,46 U.S.C. 1223,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t46/s58101; /us/usc/t46/s58102; /us/usc/t46/s58103; /us/usc/t46/s58104
+d432c9843199,46 CFR 327.40(a),41 U.S.C. 601,41 U.S.C. 601,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t41/s7101
+5e9b921eda45,46 CFR 327.40(b),41 U.S.C. 601,41 U.S.C. 601,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t41/s7101
+67b60bc9e71e,46 CFR 387.1,40 U.S.C. 471,40 U.S.C. 471,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t40/s101
+b4b9bcb16df4,46 CFR 387.2(a),40 U.S.C. 471,40 U.S.C. 471,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t40/s101
+80db7b37057b,46 CFR 390.2(a)(2)(i),"46 U.S.C. 802, 803",46 U.S.C. 803,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t46/s50502
+bce0328dcdef,46 CFR 4.40-5(e),46 U.S.C. 363,46 U.S.C. 363,no_such_section,no_such_section_slip,GENUINE_DEFECT,UNKNOWN,A8,/us/usc/t46/s2109
+8244994ba4d9,46 CFR 501.1,41 U.S.C. 414 and 418,41 U.S.C. 418,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t41/s1705
+7f97319b64f3,46 CFR 68.100(b)(1),46 U.S.C. 12106(e),46 U.S.C. 12106(e),live_section_missing_subdiv,no_such_subdivision,GENUINE_DEFECT,UNKNOWN,A8,/us/usc/t46/s12102; /us/usc/t46/s12112; /us/usc/t46/s12116; /us/usc/t46/s12117
+b9078e1649d1,46 CFR 68.100(b)(2),46 U.S.C. 12106(e) and 12110(b),46 U.S.C. 12106(e),live_section_missing_subdiv,no_such_subdivision,GENUINE_DEFECT,UNKNOWN,A8,/us/usc/t46/s12102; /us/usc/t46/s12112; /us/usc/t46/s12116; /us/usc/t46/s12117
+aea3cdb24517,46 CFR 68.100(c),46 U.S.C. 12106(e),46 U.S.C. 12106(e),live_section_missing_subdiv,no_such_subdivision,GENUINE_DEFECT,UNKNOWN,A8,/us/usc/t46/s12102; /us/usc/t46/s12112; /us/usc/t46/s12116; /us/usc/t46/s12117
+09fcb58b3baa,46 CFR 68.105(a),46 U.S.C. 12106(e),46 U.S.C. 12106(e),live_section_missing_subdiv,no_such_subdivision,GENUINE_DEFECT,UNKNOWN,A8,/us/usc/t46/s12102; /us/usc/t46/s12112; /us/usc/t46/s12116; /us/usc/t46/s12117
+5b8867b4793a,46 CFR 68.105(a),46 U.S.C. 12106(e) and 12110(b),46 U.S.C. 12106(e),live_section_missing_subdiv,no_such_subdivision,GENUINE_DEFECT,UNKNOWN,A8,/us/usc/t46/s12102; /us/usc/t46/s12112; /us/usc/t46/s12116; /us/usc/t46/s12117
+9402552b737b,46 CFR 68.105(b),46 U.S.C. 12106(e),46 U.S.C. 12106(e),live_section_missing_subdiv,no_such_subdivision,GENUINE_DEFECT,UNKNOWN,A8,/us/usc/t46/s12102; /us/usc/t46/s12112; /us/usc/t46/s12116; /us/usc/t46/s12117
+8efa6c3dc517,46 CFR 68.105(c),46 U.S.C. 12106(e),46 U.S.C. 12106(e),live_section_missing_subdiv,no_such_subdivision,GENUINE_DEFECT,UNKNOWN,A8,/us/usc/t46/s12102; /us/usc/t46/s12112; /us/usc/t46/s12116; /us/usc/t46/s12117
+fa1e969aab9a,46 CFR 68.105(d),46 U.S.C. 12106(e) and 12110(b),46 U.S.C. 12106(e),live_section_missing_subdiv,no_such_subdivision,GENUINE_DEFECT,UNKNOWN,A8,/us/usc/t46/s12102; /us/usc/t46/s12112; /us/usc/t46/s12116; /us/usc/t46/s12117
+b3f00e47df61,46 CFR 68.105(e),46 U.S.C. 12106(e) and 12110(b),46 U.S.C. 12106(e),live_section_missing_subdiv,no_such_subdivision,GENUINE_DEFECT,UNKNOWN,A8,/us/usc/t46/s12102; /us/usc/t46/s12112; /us/usc/t46/s12116; /us/usc/t46/s12117
+282a2e092393,46 CFR 68.109(a),46 U.S.C. 12106(e),46 U.S.C. 12106(e),live_section_missing_subdiv,no_such_subdivision,GENUINE_DEFECT,UNKNOWN,A8,/us/usc/t46/s12102; /us/usc/t46/s12112; /us/usc/t46/s12116; /us/usc/t46/s12117
+b6e1bd239910,46 CFR 68.109(a)(1)(viii),46 U.S.C. 12102(e),46 U.S.C. 12102(e),live_section_missing_subdiv,no_such_subdivision,GENUINE_DEFECT,UNKNOWN,A8,/us/usc/t46/s12102; /us/usc/t46/s12103; /us/usc/t46/s12111; /us/usc/t46/s12113
+cfbe4d7f5421,46 CFR 68.60(a),46 U.S.C. 12106(e) and 12110(b),46 U.S.C. 12106(e),live_section_missing_subdiv,no_such_subdivision,GENUINE_DEFECT,UNKNOWN,A8,/us/usc/t46/s12102; /us/usc/t46/s12112; /us/usc/t46/s12116; /us/usc/t46/s12117
+f41dddca8282,46 CFR 68.60(a),46 U.S.C. 12106(e),46 U.S.C. 12106(e),live_section_missing_subdiv,no_such_subdivision,GENUINE_DEFECT,UNKNOWN,A8,/us/usc/t46/s12102; /us/usc/t46/s12112; /us/usc/t46/s12116; /us/usc/t46/s12117
+38ba4f539962,46 CFR 68.75(a)(2)(iii),46 U.S.C. 12102(e),46 U.S.C. 12102(e),live_section_missing_subdiv,no_such_subdivision,GENUINE_DEFECT,UNKNOWN,A8,/us/usc/t46/s12102; /us/usc/t46/s12103; /us/usc/t46/s12111; /us/usc/t46/s12113
+482b8c29708d,47 CFR 80.5(7),46 U.S.C. 764,46 U.S.C. 764,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t46/s30306
+b7c32c9aefda,48 CFR 1009.104,41 U.S.C. 418b,41 U.S.C. 418b,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t41/s1707
+7b44387512dd,48 CFR 1033.201,41 U.S.C. 418b,41 U.S.C. 418b,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t41/s1707
+a8c3c5233ae8,48 CFR 1036.602-5,41 U.S.C. 418b,41 U.S.C. 418b,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t41/s1707
+83b98e6c48c2,48 CFR 1301.103,41 U.S.C. 418b,41 U.S.C. 418b,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t41/s1707
+5f2c68537237,48 CFR 1352.239-70,41 U.S.C. Section 601,41 U.S.C. 601,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t41/s7101
+e0c89929124f,48 CFR 1501.000,41 U.S.C. 418b,41 U.S.C. 418b,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t41/s1707
+9163425e6231,48 CFR 1502.100,41 U.S.C. 418b,41 U.S.C. 418b,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t41/s1707
+d29717fe3adf,48 CFR 1504.670,41 U.S.C. 418b,41 U.S.C. 418b,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t41/s1707
+99b24d07ae38,48 CFR 1505.000,41 U.S.C. 418b,41 U.S.C. 418b,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t41/s1707
+c97d668b3566,48 CFR 1512.101,41 U.S.C. 418b,41 U.S.C. 418b,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t41/s1707
+64f1e13edca4,48 CFR 1515.000,41 U.S.C. 418b,41 U.S.C. 418b,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t41/s1707
+e3aab0f21acd,48 CFR 1516.301-70,41 U.S.C. 418b,41 U.S.C. 418b,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t41/s1707
+d8c42754c27b,48 CFR 1517.204,41 U.S.C. 418b,41 U.S.C. 418b,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t41/s1707
+a3c7bae0bc21,48 CFR 1528.301,41 U.S.C. 418b,41 U.S.C. 418b,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t41/s1707
+98c7a0e3dbbf,48 CFR 1529.303,41 U.S.C. 418b,41 U.S.C. 418b,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t41/s1707
+da6f351619ca,48 CFR 1532.003,41 U.S.C. 418b,41 U.S.C. 418b,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t41/s1707
+ab588a0cf088,48 CFR 1533.103,41 U.S.C. 418b,41 U.S.C. 418b,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t41/s1707
+fb73f109fa81,48 CFR 1539.2071,41 U.S.C. 418b,41 U.S.C. 418b,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t41/s1707
+83b11b197bfb,48 CFR 1546.704,41 U.S.C. 418b,41 U.S.C. 418b,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t41/s1707
+ac8826558cd3,48 CFR 1804.470-1,40 U.S.C. 1401,40 U.S.C. 1401,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t40/s11101
+822fbe4e1c96,48 CFR 2001.101,41 U.S.C. 418(b),41 U.S.C. 418,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t41/s1705
+2d60198d2094,48 CFR 2001.303,41 U.S.C. 418b,41 U.S.C. 418b,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t41/s1707
+9b17d851a8dd,48 CFR 2002.100,41 U.S.C. 418(b),41 U.S.C. 418,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t41/s1705
+716e5423cef9,48 CFR 2003.101-3,41 U.S.C. 418(b),41 U.S.C. 418,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t41/s1705
+ffd4aa8a7ff2,48 CFR 2004.404,41 U.S.C. 418(b),41 U.S.C. 418,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t41/s1705
+b1692dd9a186,48 CFR 2011.104-70,41 U.S.C. 418(b),41 U.S.C. 418,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t41/s1705
+142c032dea8d,48 CFR 2014.201,41 U.S.C. 418(b),41 U.S.C. 418,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t41/s1705
+036604782fa5,48 CFR 2015.209-70,41 U.S.C. 418(b),41 U.S.C. 418,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t41/s1705
+009222b9e4b1,48 CFR 2016.307-70,41 U.S.C. 418(b),41 U.S.C. 418,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t41/s1705
+f172dfa1d9ff,48 CFR 2019.705,41 U.S.C. 418(b),41 U.S.C. 418,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t41/s1705
+5c110c2d0238,48 CFR 2024.103,41 U.S.C. 418(b),41 U.S.C. 418,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t41/s1705
+1ac640f39062,48 CFR 2027.305-3,41 U.S.C. 418(b),41 U.S.C. 418,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t41/s1705
+11398ec0b5cb,48 CFR 2030.201-5,41 U.S.C. 418(b),41 U.S.C. 418,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t41/s1705
+40433084f7e8,48 CFR 2031.109-70,41 U.S.C. 418(b),41 U.S.C. 418,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t41/s1705
+60feb866677a,48 CFR 2032.402,41 U.S.C. 418(b),41 U.S.C. 418,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t41/s1705
+7179a527ba4e,48 CFR 2033.103,41 U.S.C. 418(b),41 U.S.C. 418,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t41/s1705
+8f07450731b6,48 CFR 2035.70,41 U.S.C. 418(b),41 U.S.C. 418,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t41/s1705
+df494069abf2,48 CFR 2042.570-1,41 U.S.C. 418(b),41 U.S.C. 418,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t41/s1705
+8045cd1b8bb1,48 CFR 2045.370,41 U.S.C. 418(b),41 U.S.C. 418,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t41/s1705
+029af5890ea7,48 CFR 2052.200,41 U.S.C. 418(b),41 U.S.C. 418,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t41/s1705
+e57b066df080,48 CFR 2419.800(f),5 U.S.C. 637(a),5 U.S.C. 637(a),no_such_section,stale_successor,GENUINE_DEFECT,UNKNOWN,A8,/us/usc/t18/s1917
+9a7d41bc8e05,48 CFR 3406.001,41 U.S.C. 418(a),41 U.S.C. 418,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t41/s1705
+7bfc72cb8d99,48 CFR 401.105-1(d),41 U.S.C. 418b,41 U.S.C. 418b,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t41/s1707
+86a5dd77a799,48 CFR 47.404(a),49 U.S.C. 1301(24)(c),49 U.S.C. 1301(24)(c),live_section_missing_subdiv,no_such_subdivision,GENUINE_DEFECT,UNKNOWN,A8,/us/usc/t49/s40102; /us/usc/t49/s40109; /us/usc/t49/s41101; /us/usc/t49/s46501
+5f640a5abf96,48 CFR 570.105-2,41 U.S.C. 253m,41 U.S.C. 253m,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t41/s3309
+f9095d20aa8f,48 CFR 9903.201-4(a)(2),41 U.S.C. 601,41 U.S.C. 601,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t41/s7101
+91e517567100,48 CFR 9903.201-4(c)(2),41 U.S.C. 601,41 U.S.C. 601,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t41/s7101
+6f3757b8813e,48 CFR 9903.201-4(e)(2),41 U.S.C. 601,41 U.S.C. 601,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t41/s7101
+0b0ae2e40bb9,48 CFR 9903.201-4(f)(2),41 U.S.C. 601,41 U.S.C. 601,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t41/s7101
+096e5d1a69f4,"49 CFR part 21, Appendix A to Part 21","49 U.S.C. 1346, 1352, and 1354(a)",49 U.S.C. 1346,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t49/s40104
+62c65dcd4055,"49 CFR part 372, Appendix A to Part 372, paragraph (d)",49 U.S.C. 303(b)(8),49 U.S.C. 303(b)(8),live_section_missing_subdiv,no_such_subdivision,GENUINE_DEFECT,UNKNOWN,A8,/us/usc/t49/s31501
+b6148510ab07,"49 CFR part 372, Appendix A to Part 372, paragraph (e)",49 U.S.C. 303(b)(8),49 U.S.C. 303(b)(8),live_section_missing_subdiv,no_such_subdivision,GENUINE_DEFECT,UNKNOWN,A8,/us/usc/t49/s31501
+7ad086bfc123,"49 CFR part 372, Appendix A to Part 372, paragraph (i)",49 U.S.C. 303(b)(8),49 U.S.C. 303(b)(8),live_section_missing_subdiv,no_such_subdivision,GENUINE_DEFECT,UNKNOWN,A8,/us/usc/t49/s31501
+ea3158a72e9c,49 CFR 1.41(l),40 U.S.C. 476,40 U.S.C. 476,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t40/s122
+ef9c2040c38f,49 CFR 32.100,41 U.S.C. 701,41 U.S.C. 701,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t41/s8102
+f434b6eaa476,49 CFR 32.100,41 U.S.C. 701,41 U.S.C. 701,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t41/s8102
+8f775eef2231,49 CFR 831.21(a),49 U.S.C. 1132(c) and 106(g)(1)(A),49 U.S.C. 106(g)(1)(A),live_section_missing_subdiv,no_such_subdivision,GENUINE_DEFECT,UNKNOWN,A8,/us/usc/t49/s80111
+252ae4390d57,49 CFR 850.5(f),46 U.S.C. 363,46 U.S.C. 363,no_such_section,no_such_section_slip,GENUINE_DEFECT,UNKNOWN,A8,/us/usc/t46/s2109
+459c9b13cf3a,5 CFR 1315.10(a)(5)(i),41 U.S.C. 601,41 U.S.C. 601,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t41/s7101
+4865622efb09,5 CFR 1315.10(c)(1),41 U.S.C. 601,41 U.S.C. 601,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t41/s7101
+2e367a6aee38,5 CFR 1315.13(c),41 U.S.C. 601,41 U.S.C. 601,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t41/s7101
+1d0a40bd32d2,5 CFR 294.109(a)(6),31 U.S.C. 483a,31 U.S.C. 483a,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t31/s9701
+85223f16fae0,5 CFR 919.800(c)(5),41 U.S.C. 701,41 U.S.C. 701,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t41/s8102
+54076f52b983,50 CFR 253.10,46 U.S.C. 2101(21a),46 U.S.C. 2101(21a),live_section_missing_subdiv,no_such_subdivision,GENUINE_DEFECT,UNKNOWN,A8,/us/usc/t46/s102; /us/usc/t46/s103; /us/usc/t46/s104; /us/usc/t46/s105
+f045d67a1cd9,50 CFR 600.1103(s)(3),46 U.S.C. 12108(d),46 U.S.C. 12108(d),live_section_missing_subdiv,no_such_subdivision,GENUINE_DEFECT,UNKNOWN,A8,/us/usc/t46/s12102; /us/usc/t46/s12113; /us/usc/t46/s12116
+8793582aabd0,7 CFR 1784.22(j),41 U.S.C. 701,41 U.S.C. 701,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t41/s8102
+e85893711d21,7 CFR 2.21(a)(1)(cxxx),40 U.S.C. 471,40 U.S.C. 471,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t40/s101
+e279d9d8fbe1,7 CFR 2.24(a)(6)(v),"41 U.S.C. 414, 418b, and 433",41 U.S.C. 418b,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t41/s1707
+f70b20573687,7 CFR 2.24(a)(6)(xvi),41 U.S.C. 418,41 U.S.C. 418,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t41/s1705
+0101fc51f9c1,7 CFR 2.31(a)(19)(iii),41 U.S.C. 601,41 U.S.C. 601,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t41/s7101
+9f1f6dda9eb4,7 CFR 2.31(a)(3),41 U.S.C. 601,41 U.S.C. 601,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t41/s7101
+bff43fc33728,7 CFR 2.60(b)(5),40 U.S.C. 257,40 U.S.C. 257,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t40/s3113
+ea351fbdfcdb,7 CFR 2.65(a)(57),40 U.S.C. 471,40 U.S.C. 471,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t40/s101
+bf1f913e0765,7 CFR 2.93(a)(12),41 U.S.C. 418,41 U.S.C. 418,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t41/s1705
+6b4d9b86f63a,7 CFR 46.5,6 U.S.C. 6 through 13,6 U.S.C. 6,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t31/s9304
+49af42cd3a8f,"FR Doc. E6-1513 (2006), heading 2, para. 2",41 U.S.C. 48,41 U.S.C. 48,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t41/s8504
+0107fe4f3bde,"FR Doc. E7-1066 (2007), heading 13, para. 5",41 U.S.C. 418(b),41 U.S.C. 418(b),no_such_section,no_such_section_slip,GENUINE_DEFECT,UNKNOWN,A8,/us/usc/t41/s1705
+e6e6e8d93760,"FR Doc. 2014-22365 (2014), heading 4, para. 1",41 U.S.C. 705,41 U.S.C. 705,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t41/s8106
+2c8b2ea443e7,"Pub. L. 100-496, § 11(c)",41 U.S.C. 418b,41 U.S.C. 418b,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t41/s1707
+9df84bd6211f,"Pub. L. 100-656, § 304(b)",41 U.S.C. 418b,41 U.S.C. 418b,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t41/s1707
+f26d99088d32,"Pub. L. 101-615, § 29",49 U.S.C. 1801,49 U.S.C. 1801,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t49/s5101
+07742cb5604f,/us/pl/103/111/tI,40 U.S.C. 68,40 U.S.C. 68,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t40/s8106
+97ab4e20c8d8,"Pub. L. 103-305, § 305(b)(1)",41 U.S.C. 10a,41 U.S.C. 10a,no_such_section,stale_successor,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t41/s8302
+6788ca43f277,"Pub. L. 103-355, § 2353(a)(2)",41 U.S.C. 601,41 U.S.C. 601,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t41/s7101
+e40907205ec4,"Pub. L. 103-355, § 2353(b)",41 U.S.C. 601,41 U.S.C. 601,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t41/s7101
+ed14749a8409,"Pub. L. 103-355, § 5063(f)(2)(B)(iv)",41 U.S.C. 253c,41 U.S.C. 253c,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t41/s3311
+2c0c76212991,/us/pl/103/50/b,40 U.S.C. 193a,40 U.S.C. 193a,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t40/s5102
+6ca2340ed647,"Pub. L. 104-333, div. I, § 514(c)(3)(A)",40 U.S.C. 193a,40 U.S.C. 193a,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t40/s5102
+089b76ec0afd,"Pub. L. 104-88, § 406(a)(1)",49 U.S.C. 1801,49 U.S.C. 1801,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t49/s5101
+e90a59010f5a,"Pub. L. 105-135, § 417(a)",41 U.S.C. 418b,41 U.S.C. 418b,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t41/s1707
+e1dacba2d4ce,"Pub. L. 107-171, § 6201(b)(2)",40 U.S.C. 471,40 U.S.C. 471,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t40/s101
+350b3ea257a3,"Pub. L. 109-163, div. A, § 1056(a)(6)(a)(1)",40 U.S.C. 471,40 U.S.C. 471,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t40/s101
+ae212c7a8c5a,"Pub. L. 109-163, div. A, § 848(b)",41 U.S.C. 48,41 U.S.C. 48,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t41/s8504
+7cf15058b71e,"Pub. L. 109-54, § 131",40 U.S.C. 303b,40 U.S.C. 303b,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t40/s1302
+00266866f7ac,"Pub. L. 110-28, § 8301",section 10a of Title 41,41 U.S.C. 10a,no_such_section,stale_successor,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t41/s8302
+235374bd0141,"Pub. L. 111-240, § 1332",41 U.S.C. 428,41 U.S.C. 428,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t41/s1902
+4baf808b31f1,"Pub. L. 111-259, § 366(b)(1)(A)",40 U.S.C. 34,40 U.S.C. 34,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t40/s8141
+e07df79b41a6,"Pub. L. 113-235, div. H, § 1301(b)(d)",41 U.S.C. 601,41 U.S.C. 601,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t41/s7101
+c510287e7704,"Pub. L. 115-232, div. A, § 836(g)(4)(c)(1)",41 U.S.C. 431(c),41 U.S.C. 431(c),no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t41/s104; /us/usc/t41/s1907
+5723911ec11c,/us/pl/116/283/dG/tLVXXXVI/3,Section 664 of title 46,46 U.S.C. 664,no_such_section,no_such_section_slip,GENUINE_DEFECT,UNKNOWN,A8,/us/usc/t46/s10907
+c3440158f6c3,"Pub. L. 117-328, div. G, § 104(b)",40 U.S.C. 303b,40 U.S.C. 303b,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t40/s1302
+97d446952292,"Pub. L. 119-60, div. A, § 507","section 612(b)(1) of title 10, United States Code",10 U.S.C. 612(b)(1),live_section_missing_subdiv,no_such_subdivision,GENUINE_DEFECT,UNKNOWN,A8,/us/usc/t10/s1522
+4d5dfd16d490,"Pub. L. 96-132, § 7(d)(2)(B)",31 U.S.C. 869(a),31 U.S.C. 869(a),no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t31/s9102
+6d88e24ee501,"Pub. L. 96-432, § 1",40 U.S.C. 193a,40 U.S.C. 193a,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t40/s5102
+c81040b93f14,/us/pl/97/379,40 U.S.C. 193a,40 U.S.C. 193a,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t40/s5102
+da25b21ea447,"Pub. L. 98-242, § 110(a)",41 U.S.C. 504,41 U.S.C. 504,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t31/s6304
+6b9660941283,"Pub. L. 98-523, § 2(d)",40 U.S.C. 472,40 U.S.C. 472,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t40/s102
+7d2307465c4a,"Pub. L. 99-145, § 911(b)(1)",41 U.S.C. 418b,41 U.S.C. 418b,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t41/s1707
+c1d29994ed3f,10 U.S.C. 8078(b),section 5133   of this title,10 U.S.C. 5133,no_such_section,stale_successor,GENUINE_DEFECT,UNKNOWN,A8,/us/usc/t37/s202
+e7328786c10e,24 U.S.C. 225h(d),41 U.S.C. 10a,41 U.S.C. 10a,no_such_section,stale_successor,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t41/s8302
+5b39e7873fc5,25 U.S.C. 1638b(d),41 U.S.C. 10a,41 U.S.C. 10a,no_such_section,stale_successor,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t41/s8302
+1a9e3d29500a,31 U.S.C. 5114(a)(3),41 U.S.C. 10a,41 U.S.C. 10a,no_such_section,stale_successor,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t41/s8302
+c07aaf3a898b,31 U.S.C. 719(b)(1)(B),"sections 717, 731(e)(2), 734, 1112, and 1113 of this title",31 U.S.C. 731(e)(2),live_section_missing_subdiv,no_such_subdivision,GENUINE_DEFECT,UNKNOWN,A8,/us/usc/t31/s3123
+0274c3225183,36 U.S.C. 40728B(e),section 3204(a),36 U.S.C. 3204(a),no_such_section,no_such_section_slip,GENUINE_DEFECT,UNKNOWN,A8,/us/usc/t36/s20504
+f3dc523125e3,37 U.S.C. 353(b)(2),subsection (g)(2),37 U.S.C. 353(g)(2),live_section_missing_subdiv,no_such_subdivision,GENUINE_DEFECT,UNKNOWN,A8,/us/usc/t37/s602; /us/usc/t37/s603
+535ea798e360,40 U.S.C. 3313(i),41 U.S.C. 10c,41 U.S.C. 10c,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t41/s8301
+e796dcf26906,43 U.S.C. 1702(j),40 U.S.C. 472,40 U.S.C. 472,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t40/s102
+3b33ff37a7cb,49 U.S.C. 106(c)(4),subsection (f)(3)(C)(ii),49 U.S.C. 106(f)(3)(C)(ii),live_section_missing_subdiv,no_such_subdivision,GENUINE_DEFECT,UNKNOWN,A8,/us/usc/t49/s80111
+a544e24a94b4,49 U.S.C. 114(t)(1)(A),subsection (s)(4)(E),49 U.S.C. 114(s)(4)(E),live_section_missing_subdiv,no_such_subdivision,GENUINE_DEFECT,UNKNOWN,A8,/us/usc/t49/s80107
+271a455e1460,49 U.S.C. 322(b),"sections 103(c)(1),  104(c)(1), and 106(g)(1)   of this title",49 U.S.C. 106(g)(1),live_section_missing_subdiv,no_such_subdivision,GENUINE_DEFECT,UNKNOWN,A8,/us/usc/t49/s80111
+8ab82ebb2b50,49 U.S.C. 322(b),"sections 103(c)(1),  104(c)(1), and 106(g)(1)   of this title",49 U.S.C. 103(c)(1),live_section_missing_subdiv,no_such_subdivision,GENUINE_DEFECT,UNKNOWN,A8,/us/usc/t49/s80115
+188e97da28a1,5 U.S.C. 5514(c),section 7837(d) or 9837(d) of title 10,10 U.S.C. 9837(d),live_section_missing_subdiv,no_such_subdivision,GENUINE_DEFECT,UNKNOWN,A8,/us/usc/t37/s1007
+7f4af32bb0fc,51 U.S.C. 20113(c)(4),41 U.S.C. 251,41 U.S.C. 251,no_such_section,no_such_section_slip,GENUINE_DEFECT,UNKNOWN,A8,/us/usc/t41/s3509; /us/usc/t41/s4711
+35d6c61423c5,51 U.S.C. 30704(2),41 U.S.C. 10a,41 U.S.C. 10a,no_such_section,stale_successor,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t41/s8302
+1e06271d40ac,13 CFR 400.109(b)(1)(ii)(B),10 U.S.C. 2304(g),10 U.S.C. 2304(g),repealed,stale_no_successor,GENUINE_DEFECT,UNKNOWN,A8,/us/usc/t10/s3344
+7c691960466e,13 CFR 500.109(b)(1)(ii)(B),10 U.S.C. 2304(g),10 U.S.C. 2304(g),repealed,stale_no_successor,GENUINE_DEFECT,UNKNOWN,A8,/us/usc/t10/s3344
+bf9cb11fb4ab,14 CFR 1207.101,42 U.S.C. 2473(c)(1),42 U.S.C. 2473,no_such_section,no_such_section_slip,GENUINE_DEFECT,UNKNOWN,A8,/us/usc/t51/s20112; /us/usc/t51/s20113
+72e38bed25ad,14 CFR 1207.102(c)(1)(ii),42 U.S.C. 2473(c)(2) and 2473(c)(10),42 U.S.C. 2473(c)(10),no_such_section,no_such_section_slip,GENUINE_DEFECT,UNKNOWN,A8,/us/usc/t51/s20112; /us/usc/t51/s20113
+93bfb68b23ec,14 CFR 1207.102(c)(1)(ii),42 U.S.C. 2473(c)(2) and 2473(c)(10),42 U.S.C. 2473(c)(2),no_such_section,no_such_section_slip,GENUINE_DEFECT,UNKNOWN,A8,/us/usc/t51/s20112; /us/usc/t51/s20113
+dd74ece2edb6,14 CFR 1213.100,42 U.S.C. 2473(a)(3),42 U.S.C. 2473,no_such_section,no_such_section_slip,GENUINE_DEFECT,UNKNOWN,A8,/us/usc/t51/s20112; /us/usc/t51/s20113
+490b17accc0c,14 CFR 1215.100,42 U.S.C. 2473,42 U.S.C. 2473,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t51/s20112; /us/usc/t51/s20113
+2a900c2194d9,14 CFR 1275.100,42 U.S.C. 2473,42 U.S.C. 2473,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t51/s20112; /us/usc/t51/s20113
+d013b6b232ff,18 CFR 1312.1,16 U.S.C. 469,16 U.S.C. 469,omitted,stale_no_successor,GENUINE_DEFECT,UNKNOWN,A8,/us/usc/t54/s308302; /us/usc/t54/s308303; /us/usc/t54/s308304; /us/usc/t54/s308901
+476c956d9fc3,2 CFR 1880.10,42 U.S.C. 2473(c)(1),42 U.S.C. 2473,no_such_section,no_such_section_slip,GENUINE_DEFECT,UNKNOWN,A8,/us/usc/t51/s20112; /us/usc/t51/s20113
+27a3cccd507d,22 CFR 1104.1,16 U.S.C. 469,16 U.S.C. 469,omitted,stale_no_successor,GENUINE_DEFECT,UNKNOWN,A8,/us/usc/t54/s308302; /us/usc/t54/s308303; /us/usc/t54/s308304; /us/usc/t54/s308901
+f3506fc57acc,22 CFR 3a.1,37 U.S.C. 801,37 U.S.C. 801,repealed,stale_no_successor,GENUINE_DEFECT,UNKNOWN,A8,/us/usc/t37/s908
+4aa8a5ef82f4,22 CFR 513.110(a)(1)(ii)(B),10 U.S.C. 2304(g),10 U.S.C. 2304(g),repealed,stale_no_successor,GENUINE_DEFECT,UNKNOWN,A8,/us/usc/t10/s3344
+f2397d4b2ad6,23 CFR 420.101,"23 U.S.C. 103(b)(6), 104(f), 115, 120, 133(b), 134(n), 303(g), 505, and 315",23 U.S.C. 303,repealed,stale_successor,GENUINE_DEFECT,UNKNOWN,A8,/us/usc/t49/s104
+9618c22076e1,23 CFR 420.103(3),23 U.S.C. 303,23 U.S.C. 303,repealed,stale_successor,GENUINE_DEFECT,UNKNOWN,A8,/us/usc/t49/s104
+5ada49366e3d,23 CFR 420.103(4),23 U.S.C. 303,23 U.S.C. 303,repealed,stale_successor,GENUINE_DEFECT,UNKNOWN,A8,/us/usc/t49/s104
+828d3fb6eec5,23 CFR 420.105(a),"23 U.S.C. 134, 135, 303, and 505",23 U.S.C. 303,repealed,stale_successor,GENUINE_DEFECT,UNKNOWN,A8,/us/usc/t49/s104
+c7c7b93cd463,24 CFR 50.4(a)(3),16 U.S.C. 469,16 U.S.C. 469,omitted,stale_no_successor,GENUINE_DEFECT,UNKNOWN,A8,/us/usc/t54/s308302; /us/usc/t54/s308303; /us/usc/t54/s308304; /us/usc/t54/s308901
+e57aed929092,24 CFR 58.5(a)(4),16 U.S.C. 469,16 U.S.C. 469,omitted,stale_no_successor,GENUINE_DEFECT,UNKNOWN,A8,/us/usc/t54/s308302; /us/usc/t54/s308303; /us/usc/t54/s308304; /us/usc/t54/s308901
+cfea75cdbd65,25 CFR 101.9(a),16 U.S.C. 469,16 U.S.C. 469,omitted,stale_no_successor,GENUINE_DEFECT,UNKNOWN,A8,/us/usc/t54/s308302; /us/usc/t54/s308303; /us/usc/t54/s308304; /us/usc/t54/s308901
+50ce5c2725ad,25 CFR 211.7(b),16 U.S.C. 469,16 U.S.C. 469,omitted,stale_no_successor,GENUINE_DEFECT,UNKNOWN,A8,/us/usc/t54/s308302; /us/usc/t54/s308303; /us/usc/t54/s308304; /us/usc/t54/s308901
+b88ee7102398,25 CFR 225.24(b),16 U.S.C. 469,16 U.S.C. 469,omitted,stale_no_successor,GENUINE_DEFECT,UNKNOWN,A8,/us/usc/t54/s308302; /us/usc/t54/s308303; /us/usc/t54/s308304; /us/usc/t54/s308901
+5302887e3e13,25 CFR 286.10,16 U.S.C. 469,16 U.S.C. 469,omitted,stale_no_successor,GENUINE_DEFECT,UNKNOWN,A8,/us/usc/t54/s308302; /us/usc/t54/s308303; /us/usc/t54/s308304; /us/usc/t54/s308901
+96ecb747c396,29 CFR 1926.12(b)(29),12 U.S.C. 1749a(f),12 U.S.C. 1749a(f),repealed,stale_successor,GENUINE_DEFECT,UNKNOWN,A8,/us/usc/t49/s5334
+cd5dcbf34635,"30 CFR part 948, Appendix A to Part 948",16 U.S.C. 469,16 U.S.C. 469,omitted,stale_no_successor,GENUINE_DEFECT,UNKNOWN,A8,/us/usc/t54/s308302; /us/usc/t54/s308303; /us/usc/t54/s308304; /us/usc/t54/s308901
+de95570da56a,30 CFR 773.1,16 U.S.C. 469,16 U.S.C. 469,omitted,stale_no_successor,GENUINE_DEFECT,UNKNOWN,A8,/us/usc/t54/s308302; /us/usc/t54/s308303; /us/usc/t54/s308304; /us/usc/t54/s308901
+e19941f238d1,30 CFR 773.5,16 U.S.C. 469,16 U.S.C. 469,omitted,stale_no_successor,GENUINE_DEFECT,UNKNOWN,A8,/us/usc/t54/s308302; /us/usc/t54/s308303; /us/usc/t54/s308304; /us/usc/t54/s308901
+86a685b8878c,30 CFR 901.30,16 U.S.C. 469,16 U.S.C. 469,omitted,stale_no_successor,GENUINE_DEFECT,UNKNOWN,A8,/us/usc/t54/s308302; /us/usc/t54/s308303; /us/usc/t54/s308304; /us/usc/t54/s308901
+f3cdcf200877,30 CFR 903.773(b)(5),16 U.S.C. 469,16 U.S.C. 469,omitted,stale_no_successor,GENUINE_DEFECT,UNKNOWN,A8,/us/usc/t54/s308302; /us/usc/t54/s308303; /us/usc/t54/s308304; /us/usc/t54/s308901
+c11cbe980c75,30 CFR 906.30,16 U.S.C. 469,16 U.S.C. 469,omitted,stale_no_successor,GENUINE_DEFECT,UNKNOWN,A8,/us/usc/t54/s308302; /us/usc/t54/s308303; /us/usc/t54/s308304; /us/usc/t54/s308901
+88dec578e548,30 CFR 917.30,16 U.S.C. 469,16 U.S.C. 469,omitted,stale_no_successor,GENUINE_DEFECT,UNKNOWN,A8,/us/usc/t54/s308302; /us/usc/t54/s308303; /us/usc/t54/s308304; /us/usc/t54/s308901
+194e239a91b7,30 CFR 926.30,16 U.S.C. 469,16 U.S.C. 469,omitted,stale_no_successor,GENUINE_DEFECT,UNKNOWN,A8,/us/usc/t54/s308302; /us/usc/t54/s308303; /us/usc/t54/s308304; /us/usc/t54/s308901
+aa4b82972e07,30 CFR 931.30,16 U.S.C. 469,16 U.S.C. 469,omitted,stale_no_successor,GENUINE_DEFECT,UNKNOWN,A8,/us/usc/t54/s308302; /us/usc/t54/s308303; /us/usc/t54/s308304; /us/usc/t54/s308901
+0bccf35f1fba,30 CFR 934.30,16 U.S.C. 469,16 U.S.C. 469,omitted,stale_no_successor,GENUINE_DEFECT,UNKNOWN,A8,/us/usc/t54/s308302; /us/usc/t54/s308303; /us/usc/t54/s308304; /us/usc/t54/s308901
+22e68148db3f,30 CFR 935.30,16 U.S.C. 469,16 U.S.C. 469,omitted,stale_no_successor,GENUINE_DEFECT,UNKNOWN,A8,/us/usc/t54/s308302; /us/usc/t54/s308303; /us/usc/t54/s308304; /us/usc/t54/s308901
+2984aed9cfb6,30 CFR 944.30,16 U.S.C. 469,16 U.S.C. 469,omitted,stale_no_successor,GENUINE_DEFECT,UNKNOWN,A8,/us/usc/t54/s308302; /us/usc/t54/s308303; /us/usc/t54/s308304; /us/usc/t54/s308901
+1137d45563db,30 CFR 946.30,16 U.S.C. 469,16 U.S.C. 469,omitted,stale_no_successor,GENUINE_DEFECT,UNKNOWN,A8,/us/usc/t54/s308302; /us/usc/t54/s308303; /us/usc/t54/s308304; /us/usc/t54/s308901
+7ed6f451b0ba,30 CFR 947.773(d)(5),16 U.S.C. 469,16 U.S.C. 469,omitted,stale_no_successor,GENUINE_DEFECT,UNKNOWN,A8,/us/usc/t54/s308302; /us/usc/t54/s308303; /us/usc/t54/s308304; /us/usc/t54/s308901
+6e08b9ef1c5a,30 CFR 950.20,16 U.S.C. 469,16 U.S.C. 469,omitted,stale_no_successor,GENUINE_DEFECT,UNKNOWN,A8,/us/usc/t54/s308302; /us/usc/t54/s308303; /us/usc/t54/s308304; /us/usc/t54/s308901
+e2989bf168f6,32 CFR 142.1,10 U.S.C. 133,10 U.S.C. 133,repealed,stale_successor,GENUINE_DEFECT,UNKNOWN,A8,/us/usc/t10/s113
+76d9ff126c81,32 CFR 229.1,16 U.S.C. 469,16 U.S.C. 469,omitted,stale_no_successor,GENUINE_DEFECT,UNKNOWN,A8,/us/usc/t54/s308302; /us/usc/t54/s308303; /us/usc/t54/s308304; /us/usc/t54/s308901
+05d8e426d78c,32 CFR 247.1,10 U.S.C. 121 and 133,10 U.S.C. 133,repealed,stale_successor,GENUINE_DEFECT,UNKNOWN,A8,/us/usc/t10/s113
+d4c3c8dbbd82,32 CFR 765.1-765.5,"10 U.S.C. 133, 956, 5031, 6011, 7881",10 U.S.C. 133,repealed,stale_successor,GENUINE_DEFECT,UNKNOWN,A8,/us/usc/t10/s113
+4c08fdc143e3,33 CFR 148.737,16 U.S.C. 469,16 U.S.C. 469,omitted,stale_no_successor,GENUINE_DEFECT,UNKNOWN,A8,/us/usc/t54/s308302; /us/usc/t54/s308303; /us/usc/t54/s308304; /us/usc/t54/s308901
+49288b5816f3,33 CFR 320.3(g),16 U.S.C. 469,16 U.S.C. 469,omitted,stale_no_successor,GENUINE_DEFECT,UNKNOWN,A8,/us/usc/t54/s308302; /us/usc/t54/s308303; /us/usc/t54/s308304; /us/usc/t54/s308901
+bc8e63111b2b,33 CFR 335.6(b),16 U.S.C. 469,16 U.S.C. 469,omitted,stale_no_successor,GENUINE_DEFECT,UNKNOWN,A8,/us/usc/t54/s308302; /us/usc/t54/s308303; /us/usc/t54/s308304; /us/usc/t54/s308901
+c4cda71a7c05,34 CFR 395.30(c),42 U.S.C. 2473,42 U.S.C. 2473,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t51/s20112; /us/usc/t51/s20113
+e98a216618e4,"36 CFR part 801, Appendix 2 to Part 801",16 U.S.C. 469,16 U.S.C. 469,omitted,stale_no_successor,GENUINE_DEFECT,UNKNOWN,A8,/us/usc/t54/s308302; /us/usc/t54/s308303; /us/usc/t54/s308304; /us/usc/t54/s308901
+0f16297ac150,36 CFR 10.1,"16 U.S.C. 1, 1b, 1c, 2, 3, 36, 36a, 141c",16 U.S.C. 1b,repealed,stale_successor,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t54/s100901; /us/usc/t54/s101901; /us/usc/t54/s102711
+b8f007dccb78,36 CFR 20.1,"16 U.S.C. 1, 1b, 1c, 2, 3, 408k",16 U.S.C. 1b,repealed,stale_successor,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t54/s100901; /us/usc/t54/s101901; /us/usc/t54/s102711
+96b76937260e,36 CFR 25.1,"16 U.S.C. 1, 1b, 1c, 2, 3, 9a",16 U.S.C. 1b,repealed,stale_successor,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t54/s100901; /us/usc/t54/s101901; /us/usc/t54/s102711
+be0e3efbf259,36 CFR 296.1,16 U.S.C. 469,16 U.S.C. 469,omitted,stale_no_successor,GENUINE_DEFECT,UNKNOWN,A8,/us/usc/t54/s308302; /us/usc/t54/s308303; /us/usc/t54/s308304; /us/usc/t54/s308901
+dcb9bf26f349,4 CFR 9.1(b)(3),31 U.S.C. 731(d),31 U.S.C. 731(d),subdiv_repealed,stale_successor,GENUINE_DEFECT,UNKNOWN,A8,/us/usc/t31/s3123
+6eb51b2e1dfd,40 CFR 610.10,15 U.S.C. 2011,15 U.S.C. 2011,repealed,stale_successor,GENUINE_DEFECT,UNKNOWN,A8,/us/usc/t49/s32918
+04b50aa47067,42 CFR 137.290(a)(1),16 U.S.C. 469,16 U.S.C. 469,omitted,stale_no_successor,GENUINE_DEFECT,UNKNOWN,A8,/us/usc/t54/s308302; /us/usc/t54/s308303; /us/usc/t54/s308304; /us/usc/t54/s308901
+15cfa73ca46b,42 CFR 52b.14(a),16 U.S.C. 469,16 U.S.C. 469,omitted,stale_no_successor,GENUINE_DEFECT,UNKNOWN,A8,/us/usc/t54/s308302; /us/usc/t54/s308303; /us/usc/t54/s308304; /us/usc/t54/s308901
+195dbd73ce2b,43 CFR 2920.5-2(b)(1),16 U.S.C. 469,16 U.S.C. 469,omitted,stale_no_successor,GENUINE_DEFECT,UNKNOWN,A8,/us/usc/t54/s308302; /us/usc/t54/s308303; /us/usc/t54/s308304; /us/usc/t54/s308901
+39de2c271fe1,43 CFR 3930.20(c)(5),16 U.S.C. 469,16 U.S.C. 469,omitted,stale_no_successor,GENUINE_DEFECT,UNKNOWN,A8,/us/usc/t54/s308302; /us/usc/t54/s308303; /us/usc/t54/s308304; /us/usc/t54/s308901
+136affb1de8b,43 CFR 7.1,16 U.S.C. 469,16 U.S.C. 469,omitted,stale_no_successor,GENUINE_DEFECT,UNKNOWN,A8,/us/usc/t54/s308302; /us/usc/t54/s308303; /us/usc/t54/s308304; /us/usc/t54/s308901
+76fb9a765f59,43 CFR 7.18(a)(1),16 U.S.C. 469 through 469c,16 U.S.C. 469,omitted,stale_no_successor,GENUINE_DEFECT,UNKNOWN,A8,/us/usc/t54/s308302; /us/usc/t54/s308303; /us/usc/t54/s308304; /us/usc/t54/s308901
+4569ebf83a27,48 CFR 1823.570,"42 U.S.C. 2473, 72",42 U.S.C. 2473,no_such_section,no_such_section_slip,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t51/s20112; /us/usc/t51/s20113
+e9e4502d3def,48 CFR 1837.104(b),42 U.S.C. 2473(c)(9),42 U.S.C. 2473(c)(9),no_such_section,no_such_section_slip,GENUINE_DEFECT,UNKNOWN,A8,/us/usc/t51/s20112; /us/usc/t51/s20113
+2f2991d801db,48 CFR 241.102(b)(A),10 U.S.C. 2394,10 U.S.C. 2394,renumbered,stale_successor,GENUINE_DEFECT,UNKNOWN,A8,/us/usc/t10/s3132
+d545750d9714,48 CFR 250.102-1(d),10 U.S.C. 133(b),10 U.S.C. 133(b),repealed,stale_successor,GENUINE_DEFECT,UNKNOWN,A8,/us/usc/t10/s113
+0e0a5d8e1051,48 CFR 31.205-18(e)(1)(ii),42 U.S.C. 2473(c),42 U.S.C. 2473(c),no_such_section,no_such_section_slip,GENUINE_DEFECT,UNKNOWN,A8,/us/usc/t51/s20112; /us/usc/t51/s20113
+d5f084b6b84c,48 CFR 619.811-1(d)(1),10 U.S.C. 2304(c)(5),10 U.S.C. 2304(c)(5),repealed,stale_no_successor,GENUINE_DEFECT,UNKNOWN,A8,/us/usc/t10/s3344
+7d1434a7d8dc,49 CFR 1.99(f),49 U.S.C. 112(d)(1)(E),49 U.S.C. 112(d)(1)(E),repealed,stale_successor,GENUINE_DEFECT,UNKNOWN,A8,/us/usc/t49/s80106
+7197633d8d1c,49 CFR 1.99(h),49 U.S.C. 111,49 U.S.C. 111,repealed,stale_successor,GENUINE_DEFECT,UNKNOWN,A8,/us/usc/t49/s80105
+234fd2a390f0,7 CFR 2.16(a)(2)(xii),"42 U.S.C. 2763-2768, 2841-2855, 2942, 2943(b), 2961",42 U.S.C. 2943(b),repealed,stale_successor,GENUINE_DEFECT,UNKNOWN,A8,/us/usc/t5/s8143
+7849f8d9a142,7 CFR 2.20(a)(2)(xxxi),42 U.S.C. 2716,42 U.S.C. 2716,repealed,stale_successor,GENUINE_DEFECT,UNKNOWN,A8,/us/usc/t5/s8143
+7a0884e39ebf,7 CFR 2.42(a)(39),"42 U.S.C. 2763-2768, 2841-2855, 2942, 2943(b), 2961",42 U.S.C. 2943(b),repealed,stale_successor,GENUINE_DEFECT,UNKNOWN,A8,/us/usc/t5/s8143
+9e1069f7d02b,7 CFR 2.60(a)(31),42 U.S.C. 2716,42 U.S.C. 2716,repealed,stale_successor,GENUINE_DEFECT,UNKNOWN,A8,/us/usc/t5/s8143
+eddc51edb518,7 CFR 656.1,16 U.S.C. 469,16 U.S.C. 469,omitted,stale_no_successor,GENUINE_DEFECT,UNKNOWN,A8,/us/usc/t54/s308302; /us/usc/t54/s308303; /us/usc/t54/s308304; /us/usc/t54/s308901
+02d124437c37,7 CFR 656.2(a),16 U.S.C. 469,16 U.S.C. 469,omitted,stale_no_successor,GENUINE_DEFECT,UNKNOWN,A8,/us/usc/t54/s308302; /us/usc/t54/s308303; /us/usc/t54/s308304; /us/usc/t54/s308901
+b84ace9754e2,"FR Doc. E6-11898 (2006), heading 7, para. 4",16 U.S.C. 469-469c,16 U.S.C. 469,omitted,stale_no_successor,GENUINE_DEFECT,UNKNOWN,A8,/us/usc/t54/s308302; /us/usc/t54/s308303; /us/usc/t54/s308304; /us/usc/t54/s308901
+7cb4e2991b4d,"Pub. L. 106-291, § 150(b)(2)(C)",16 U.S.C. 469,16 U.S.C. 469,omitted,stale_no_successor,GENUINE_DEFECT,UNKNOWN,A8,/us/usc/t54/s308302; /us/usc/t54/s308303; /us/usc/t54/s308304; /us/usc/t54/s308901
+ac758309d274,"Pub. L. 108-375, div. A, § 854(a)",section 2304(g) of title 10,10 U.S.C. 2304(g),repealed,stale_no_successor,GENUINE_DEFECT,UNKNOWN,A8,/us/usc/t10/s3344
+6be58c3397c4,"Pub. L. 110-69, § 7024(a)(3)(21)",Section 2304(c)(7) of title 10,10 U.S.C. 2304(c)(7),repealed,stale_no_successor,GENUINE_DEFECT,UNKNOWN,A8,/us/usc/t10/s3344
+8231d83fbc8a,"Pub. L. 112-81, div. A, § 822(a)(2)(B)",section 2304 of title 10,10 U.S.C. 2304,repealed,stale_no_successor,GENUINE_DEFECT,UNKNOWN,A8,/us/usc/t10/s3344
+e6fd78de2f95,"Pub. L. 113-291, div. A, § 1078(a)(1)",10 U.S.C. 2304,10 U.S.C. 2304,repealed,stale_no_successor,GENUINE_DEFECT,UNKNOWN,A8,/us/usc/t10/s3344
+b53bcfadbdde,"Pub. L. 113-66, div. A, § 1615",10 U.S.C. 2304,10 U.S.C. 2304,repealed,stale_no_successor,GENUINE_DEFECT,UNKNOWN,A8,/us/usc/t10/s3344
+106ceba634da,"Pub. L. 115-282, § 305(c)(4)",section 2304 of title 10,10 U.S.C. 2304,repealed,stale_no_successor,GENUINE_DEFECT,UNKNOWN,A8,/us/usc/t10/s3344
+154c1313d8ce,"Pub. L. 115-73, § 106",section 2307 of title 5,5 U.S.C. 2307,repealed,stale_successor,GENUINE_DEFECT,UNKNOWN,A8,/us/usc/t5/s4104
+ffc30ae1c379,"Pub. L. 115-91, div. A, § 807(b)(7)",10 U.S.C. 2304,10 U.S.C. 2304,repealed,stale_no_successor,GENUINE_DEFECT,UNKNOWN,A8,/us/usc/t10/s3344
+7061cdccf5fc,"Pub. L. 116-283, div. A, § 1081(d)(2)(d)",section 2304 of title 10,10 U.S.C. 2304,repealed,stale_no_successor,GENUINE_DEFECT,UNKNOWN,A8,/us/usc/t10/s3344
+b3c9e97a7d23,"Pub. L. 116-92, div. A, § 823(a)(2)",section 2304(f)(1)(B)(ii) of title 10,10 U.S.C. 2304(f)(1)(B)(ii),repealed,stale_no_successor,GENUINE_DEFECT,UNKNOWN,A8,/us/usc/t10/s3344
+cc428a3e39ca,"Pub. L. 116-92, div. A, § 902(46)(a)",section 2304(f) of title 10,10 U.S.C. 2304(f),repealed,stale_no_successor,GENUINE_DEFECT,UNKNOWN,A8,/us/usc/t10/s3344
+02c994ef7c8d,"Pub. L. 118-31, div. A, § 334(e)",section 2304 of title 10,10 U.S.C. 2304,repealed,stale_no_successor,GENUINE_DEFECT,UNKNOWN,A8,/us/usc/t10/s3344
+82904f55044c,"Pub. L. 118-31, div. A, § 872(b)(2)",section 2304 of title 10,10 U.S.C. 2304,repealed,stale_no_successor,GENUINE_DEFECT,UNKNOWN,A8,/us/usc/t10/s3344
+9e0c63bdc56a,"Pub. L. 98-620, § 403",section 2304 of Title 10,10 U.S.C. 2304,repealed,stale_no_successor,GENUINE_DEFECT,UNKNOWN,A8,/us/usc/t10/s3344
+68685d309e26,"Executive Order 13944, sec. 2(a)","section 2304(c) of title 10, United States Code",10 U.S.C. 2304(c),repealed,stale_no_successor,GENUINE_DEFECT,UNKNOWN,A8,/us/usc/t10/s3344
+8ecd2cc388b6,10 U.S.C. 1091(c)(2),section 2304   of this title,10 U.S.C. 2304,repealed,stale_no_successor,GENUINE_DEFECT,UNKNOWN,A8,/us/usc/t10/s3344
+29e9a1eb59e3,10 U.S.C. 2113(g)(1)(G),"sections 2304,  4141, and 4024 of this title",10 U.S.C. 2304,repealed,stale_no_successor,GENUINE_DEFECT,UNKNOWN,A8,/us/usc/t10/s3344
+6bcd4f01958f,10 U.S.C. 2350b(c)(1),section 2304   of this title,10 U.S.C. 2304,repealed,stale_no_successor,GENUINE_DEFECT,UNKNOWN,A8,/us/usc/t10/s3344
+099f88839203,10 U.S.C. 4502(c)(2),10 U.S.C. 2304,10 U.S.C. 2304,repealed,stale_no_successor,GENUINE_DEFECT,UNKNOWN,A8,/us/usc/t10/s3344
+6367b876193d,10 U.S.C. 4505(e)(3),section 235   of this title,10 U.S.C. 235,repealed,stale_no_successor,GENUINE_DEFECT,UNKNOWN,A8,/us/usc/t10/s7231; /us/usc/t10/s9231
+89892e873418,14 U.S.C. 1107(a),section 2304   of title 10,10 U.S.C. 2304,repealed,stale_no_successor,GENUINE_DEFECT,UNKNOWN,A8,/us/usc/t10/s3344
+19a44dd6c631,38 U.S.C. 3015(d)(2),section 308a or 308f   of title 37,37 U.S.C. 308a,repealed,stale_successor,GENUINE_DEFECT,UNKNOWN,A8,/us/usc/t37/s204
+17724b82fd2e,40 U.S.C. 591(b)(2)(A),section 2394   of title 10,10 U.S.C. 2394,renumbered,stale_successor,GENUINE_DEFECT,UNKNOWN,A8,/us/usc/t10/s3132
+83d9b400a7ab,42 U.S.C. 3105(a),section 1749a   of title 12,12 U.S.C. 1749a,repealed,stale_successor,GENUINE_DEFECT,UNKNOWN,A8,/us/usc/t49/s5334
+533a0b625e97,42 U.S.C. 4527(1),section 1749a,12 U.S.C. 1749a,repealed,stale_successor,GENUINE_DEFECT,UNKNOWN,A8,/us/usc/t49/s5334
+8b39bc87438c,43 U.S.C. 421c,sections 79   and 524 of title 16,16 U.S.C. 79,omitted,stale_successor,GENUINE_DEFECT,RESOLVED_BY_RULE,R5,/us/usc/t31/s6905; /us/usc/t54/s100902
+65c3b17dc12c,50 U.S.C. 1432(e),section 2304(a)(15)   of title 10,10 U.S.C. 2304(a)(15),repealed,stale_no_successor,GENUINE_DEFECT,UNKNOWN,A8,/us/usc/t10/s3344
+8f7b5740099b,6 U.S.C. 393(d)(3),10 U.S.C. 2304,10 U.S.C. 2304,repealed,stale_no_successor,GENUINE_DEFECT,UNKNOWN,A8,/us/usc/t10/s3344
+8ec3da5b8d20,6 U.S.C. 425(c),10 U.S.C. 2304,10 U.S.C. 2304,repealed,stale_no_successor,GENUINE_DEFECT,UNKNOWN,A8,/us/usc/t10/s3344
+5d3efc8626c7,6 U.S.C. 1137a(d)(1),section 114(t)(1)(c)   of title 49,49 U.S.C. 114(t)(1)(c),live_section_missing_subdiv,no_such_subdivision,GENUINE_DEFECT,UNKNOWN,A8,/us/usc/t49/s80107

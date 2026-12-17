@@ -1,0 +1,44 @@
+source_id,verdict,rule_code,subtype,materiality,reason
+f4430633502e,RESOLVED_BY_RULE,R1,,,Second look: the Note to (b)(1)(ii) directs that an investment that could be either highly or moderately liquid because of the day convention be classified as highly liquid
+06382dda1d1e,MISREAD,,,,Second look: (b)(2)(i) exempts only eligible borrowers; the IDR measure in (ii)(B) governs other borrowers changing to an IDR plan
+129936cc0e03,MISREAD,,,,Second look: the opposite conclusion is the opposite of the denial; manifest injustice requires that it be clearly evident; the definition coheres
+b4e764abe6e8,MISREAD,,,,Second look: (a)(2) also covers materiel disposed of by any means so purchased materiel later disposed of falls under (a)(2)(i) and the exception has cases
+506320821983,OPEN_TERM,,,,Second look: the landlord's count of eligible rental properties is as determined by the relevant implementing organization (42 U.S.C. 19502(a)(4)(A)); that organization decides
+8e9041903b0b,OPEN_TERM,,,,Second look: the count of eligible rental properties is as determined by the relevant implementing organization; that organization decides
+24eff28a7002,MISREAD,,,,Second look (USLM XML title 12): (13)(D) ends bridge status only at the election of the Corporation; (14)(D) covers the Corporation's other choice
+adc25d57bdf4,MISREAD,,,,Second look: item (6) is a complete sentence with its own subject and verb (the recipient shall take affirmative action) and does not continue the shall-not lead-in
+a27494362a50,OPEN_TERM,,,,Second look: both dates give way to a date the Regional Administrator specifies; the Regional Administrator decides the counting date
+b106397673b1,OPEN_TERM,,,,Second look: whether an interview is necessary is for the director having jurisdiction over the application to decide case by case
+d44b34473014,OPEN_TERM,,,,Second look: under (C) the Secretary of Energy may adjust the price by rule and so can match (B); the Secretary decides; spent 1980 program
+ec3e45abf579,OPEN_TERM,,,,Second look: (d)(3) gives the Head of the Contracting Activity sole discretion to approve an award request; whether a Contracting Officer denial is final is for the HCA
+1f94de8af98c,OPEN_TERM,,,,Second look: the list is made by the State official designated under 25F(g)(1)(B); that official's listing breaks the loop
+8789a0693b75,SATISFIABLE,,,,Second look: both paragraphs allow electronic submission at the same site; submitting there complies with both
+d9036132fffa,SATISFIABLE,,,,Second look: both paragraphs require the same area to be included; one vehicle complies with both; the wording slip changes no outcome
+8e146e992aeb,SATISFIABLE,,,,Second look: monthly reports as of the most recent June or December date comply with both instructions
+19b5660c48b4,SATISFIABLE,,,,Second look: a narrative on white paper can be scanned and uploaded through grants.gov; both rules are met
+06341aa3ff6e,SATISFIABLE,,,,Second look: posting the non-EEO basis last is after disability and after every other basis; both are met
+c92d46fc8e01,SATISFIABLE,,,,Second look: converting at the higher of the two baselines never reduces a rate either sentence protects
+e395bddaa597,SATISFIABLE,,,,Second look: surveying fiscal year 2026 movers meets (b)(1) and the analysis can add fiscal year 2025 data; untidy but both can be met
+ee578a846a6a,SATISFIABLE,,,,Second look: an agency that appeals within 10 working days meets both periods; a late appeal is a gap rather than a conflict
+3f2026bf6993,SATISFIABLE,,,,Second look: (g)(4) says CBP may rescind; CBP can meet (b)(3) by not using that power for notifications already issued
+395a02c1c444,SATISFIABLE,,,,Second look: (C) is a permission and (A) a requirement; firing only inside the LIAs complies with both
+44a2d73b8ebf,RESOLVED_BY_RULE,R6,,,Second look: the applicability date in (d) places the pre-2017 fee outside the period the section governs; no live conflict
+61c0b13a37a3,RESOLVED_BY_RULE,R6,,,Second look: the applicability provision in (e) places the pre-2020 rule outside the period the section governs; no live conflict
+688040a9078f,RESOLVED_BY_RULE,R2,,,Second look: the table says it summarizes the section; the body text in (c) governs over the summary; now spent
+7257a353b25a,RESOLVED_BY_RULE,R2,,,Second look: (c) and (d) speak specifically to design-build and ID/IQ projects and govern over the general mandate in (a)
+acec99b16c99,RESOLVED_BY_RULE,R2,,,Second look: (b) is specific to changes of $500000 or less and states its own 30-day period which governs over the general fill-in period
+2bb9198414aa,RESOLVED_BY_RULE,R1,,,Second look: (j) opens with except as provided in paragraph (i); the 10-business-day stay period in (i) governs
+e9755f363d5f,MISREAD,,,,Second look: the 30-day and 45-day figures in (g)(5) are conditions for requesting reinstatement after cancellation and set no payment deadline
+905a6029e283,SATISFIABLE,,,,Second look: setting the date at six months complies with both powers; the unused conditional power is surplus
+80f5a27de2d5,SATISFIABLE,,,,Second look: (d) sets a deadline for replies not a right to have the judge wait; a party can reply early and the judge can rule seven days before the hearing
+8ca038637ec5,SATISFIABLE,,,,Second look: notice at least 90 days before return also satisfies the 60-day minimum; both waits are minimums
+24f38503adda,SATISFIABLE,,,,Second look: reporting within 30 days meets both the 30-day and 45-day periods; the section has also been suspended since January 14 2017
+e355d9941910,MISREAD,,,,Second look: (l)(2) gives a sufficient test (if) and does not exclude the broader definition in (f)(2)(v)(B)
+d58bb3eda930,SATISFIABLE,,,,Second look: the 4-day withdrawal binds and also satisfies the zero-day statement; same pattern as the brief's 21 CFR 520.441 example
+da7b5fedab88,SATISFIABLE,,,,Second look: care documented within 24 hours of the rescue also meets the 72-hour test; the stricter rule binds and narrows who qualifies
+c26d54a60f28,SATISFIABLE,,,,Second look: a request received within 10 days meets both; the 15-day statement in the notice is misleading but both rules can be obeyed
+269110827b8b,SATISFIABLE,,,,Second look: notice within 1 business day after preliminary selection also meets the later deadline; both are outer limits
+f96a74304fb0,SATISFIABLE,,,,Second look: an encounter before the start of services meets both (f)(1) and the documentation rule in (f)(5)(i); the stricter rule binds
+6c4960795fa9,SATISFIABLE,,,,Second look: in the 1243-1250 ft band applying the smaller permitted explosive weight meets both tables
+0c96062ead26,GENUINE_DEFECT,,D1,cosmetic,Second look: the lead-in requires each of (G) (H) and (I); the stray or at the end of (H) yields to that structure (punctuation yielding to structure)
+a51c0db23b80,GENUINE_DEFECT,,D1,cosmetic,Second look: the $100000 figure in (A) is a missed threshold update ($102280 elsewhere); a court would read it as intended (scrivener's error)

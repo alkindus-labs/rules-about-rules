@@ -1,0 +1,31 @@
+source_id,verdict,rule_code,subtype,materiality,reason
+02ff09e63fbb,GENUINE_DEFECT,,D1,cosmetic,The firefighter definition joins (I) CSRS firefighter and (II) FERS firefighter and the rest with and; no employee is under both systems; or is meant
+e6aa3915895d,GENUINE_DEFECT,,D1,cosmetic,No segregation except that the materials may be carried together under 176.144 inverts the condition; the next sentence (in all other instances separated) shows the intent
+97f8d8fa9932,RESOLVED_BY_RULE,R2,,,Damage over $1000000 is a subset of damage over $100000; the specific higher tier in (4)(B) governs
+f0fa450c970a,OPEN_TERM,,,,Accrual where circumstances prevented filing is the time that should be construed as the date of accrual; no criterion; the claims official decides
+3745617ce3bc,GENUINE_DEFECT,,D1,cosmetic,(e) has the notice go to the neutral while the waiver speaks of the neutral's refusal; 5 U.S.C. 574(e) has the demand made on the neutral and the neutral notify the parties
+da7b5fedab88,GENUINE_DEFECT,,D2,material,The disability test accepts treatment within 72 hours of the rescue while the documentation rule asks for care within 24 hours of the rescue; a claimant treated 24-72 hours after rescue meets one and fails the other (medium)
+45388bdfd2ce,MISREAD,,,,The two definitions of oily mixture say the same thing (a mixture with any oil content); the longer one adds an inclusive list
+ee578a846a6a,GENUINE_DEFECT,,D2,cosmetic,Redesignation takes effect 10 working days after notice unless appealed while the agency has 20 days to appeal; an appeal on day 15 comes after the effective date (medium)
+9d2c75e80c24,GENUINE_DEFECT,,D1,cosmetic,Grants may be awarded through September 30 2026 but later spending is allowed for grants awarded prior to that date; a one-day gap
+73f0e57b06c1,SATISFIABLE,,,,The list says how many megaphones larger airplanes need and is silent below 61 seats; carrying one megaphone obeys the general requirement and the list
+e736100b1467,RESOLVED_BY_RULE,R2,,,(D) sets the base for section 6050V returns; the specific subparagraph governs over the general (A)
+4bf8594481a6,GENUINE_DEFECT,,D3,cosmetic,(c)(3)(iii) ends temporary registration on termination under (c)(5) but (c)(5) exempts every applicant who requested it; the clause never operates; spent 2013-2015 regime
+1a4f2818563d,NO_OVERLAP,,,,Each basic model definition is confined to its own equipment (water heaters; HVAC equipment); a product is one or the other
+4ea1ec218286,RESOLVED_BY_RULE,R5,,,The postmark is made conclusive as to timeliness; the deeming rule decides whether the 45-day receipt requirement is met (medium)
+a3629394af39,SATISFIABLE,,,,At a boundary weight the stricter row (fewer animals more floor space higher box) satisfies both rows
+b4e764abe6e8,GENUINE_DEFECT,,D1,cosmetic,(a)(1) excepts purchased materiel covered by (a)(2)(i) but (a)(2) covers only materiel not purchased; the exception points to nothing (medium)
+adc25d57bdf4,GENUINE_DEFECT,,D1,cosmetic,(6) imposes a duty to take affirmative action but sits under the lead-in a recipient shall not; drafting slip with clear intent
+1148ec73bff1,GENUINE_DEFECT,,D1,cosmetic,A May 2022 determination requires a SIP providing attainment no later than April 5 2022; impossible date; CAA 179(d)(3) itself sets the deadline (medium)
+71443ba6fe0c,GENUINE_DEFECT,,D1,cosmetic,OLRC: so in original; Commission should be Bureau after Dodd-Frank; the regulations were issued in 2004
+e395bddaa597,GENUINE_DEFECT,,D1,cosmetic,The survey covers moves in fiscal years 2026 or 2027 but the analysis must use survey data from fiscal years 2025 and 2026
+396015029e15,GENUINE_DEFECT,,D1,cosmetic,Item (4) Occupational illness stands alone after (3) sets the conditions for illnesses; a stray item (medium)
+24eb773a1c08,SATISFIABLE,,,,At most 25 of the 75 instrument hours can come from a simulator because 50 must be in flight; the 50-hour simulator credit is a cap that never binds; obeying both is possible
+178ca8282cef,RESOLVED_BY_RULE,R2,,,(i) sets the rule for Cellular and PCS applications; the specific rule governs over the general hold rules (medium)
+3051ba5fe9a2,GENUINE_DEFECT,,D1,cosmetic,A petition must show the criteria for addition and deletion are met; the criteria exclude each other; or is meant
+7d2c36416eae,MISREAD,,,,After the suspension ends refers to the end of the title 11 prohibition described in the same paragraph; not circular (medium)
+700b78d6b8ea,GENUINE_DEFECT,,D1,cosmetic,The rule requires more than 50 percent of working time on Federal property; the example counts at least 50 percent
+d5ae367364a1,NO_OVERLAP,,,,Each definition of vessel is tied to the statute it names (CERCLA 101(28); CWA 311(a)(3)); each governs where that statute is applied
+4011ac0d8d55,RESOLVED_BY_RULE,R2,,,(ii) specifically allows a mailed response postmarked by the date; it governs over the general receipt rule (medium)
+0113e2059f41,GENUINE_DEFECT,,D1,cosmetic,Board is defined twice (the Patent Trial and Appeal Board; a panel member or employee acting for it); reconcilable but duplicated (medium)
+643c704e172d,GENUINE_DEFECT,,D1,cosmetic,The 2024 amendment moved the policy deadline to October 1 2025 but left the report due October 1 2021

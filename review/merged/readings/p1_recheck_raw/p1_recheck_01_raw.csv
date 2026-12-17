@@ -1,0 +1,31 @@
+source_id,verdict,rule_code,subtype,materiality,reason
+9a92d67741dc,RESOLVED_BY_RULE,R5,,,Old 40 U.S.C. 484(k) was restated in title 40 (now 550) by Pub. L. 107-217; s5(c) deems references in regulations to refer to the corresponding new provision
+3b989cb83c45,TEXT_MISMATCH,,,,The citing section 45 CFR 1302.102 is not in the eCFR of 2026-12-11 (Head Start part 1302 removed effective Dec. 11 2026)
+915d0d4f15d4,RESOLVED_BY_RULE,R5,,,WIOA (29 U.S.C. 3361(a)) deems references to a provision of the Workforce Investment Act of 1998 to refer to the corresponding WIOA provision
+0ee85cb64f34,UNKNOWN,,,,1997 Federal Register document; whether 21 CFR 211.1(d) existed when it was published needs the 1997 CFR
+435c18a9d9c8,RESOLVED_BY_RULE,R6,,,Reg implements the pre-1986 small-issue IDB exemption of old 103(b)(6) for bonds issued under that regime
+276b32ac81a1,RESOLVED_BY_RULE,R5,,,Names the Act of July 30 1947 (old 6 U.S.C. 6-13); restated in 31 U.S.C. 9304-9308 by Pub. L. 97-258 whose s4(b) deems references in regulations to refer to the new provisions
+093ea34e6712,MISREAD,,,,1999 Federal Register document; 21 CFR 820.40 was in force when it was published (reserved only by the 2024 QMSR rule); a dated publication is not a standing provision
+63315a93bc5a,GENUINE_DEFECT,,D1,cosmetic,Reinstatement rule still cites FAA s233(d) (22 U.S.C. 2193) repealed by the BUILD Act 2018; no references clause found for section addresses
+848833806fb5,GENUINE_DEFECT,,D1,cosmetic,33 U.S.C. 854a-1 (live) still cites sections 854-858 which are no longer in the Code; no redirect found in the packet
+c4f822522451,RESOLVED_BY_RULE,R5,,,29 U.S.C. 3361(a) deems references to WIA provisions to refer to the corresponding WIOA provisions
+4a65c0a4e3be,GENUINE_DEFECT,,D1,cosmetic,Current regulation (2001) cites 1221(2) redesignated 1221(a)(2) in 1999 with no references clause; content unchanged at the new address (see open question on statutory redesignation)
+4ddae021d641,RESOLVED_BY_RULE,R6,,,Old 46(f) normalization rules continue for pre-1991 property under 50(d)(2) (rules of 46(f) as in effect on the day before the 1990 Act)
+1c5d71c23f71,GENUINE_DEFECT,,D1,cosmetic,Authority note cites 46 U.S.C. 5115 repealed in 1990; nothing repairs it
+013da6a1553e,GENUINE_DEFECT,,D1,cosmetic,Same as 848833806fb5 (33 U.S.C. 854a-1 cites repealed 854)
+110d9d88a7f5,GENUINE_DEFECT,,D1,cosmetic,Marking option still points to 172.316 which is reserved; the consumer-commodity option it offers no longer exists
+50dc957658b2,GENUINE_DEFECT,,D1,cosmetic,Uncodified 2009 provision (10 U.S.C. 1580 note) defines a workforce by reference to 10 U.S.C. 115b(f) repealed in 2016
+2d25aad71d22,TEXT_MISMATCH,,,,Pub. L. 118-31 s1222 has only subsections (a) and (b); the quoted words are not in the cited provision
+f3a56d30cdba,RESOLVED_BY_RULE,R6,,,Rule confines itself to grants awarded under FSRIA s9004 as it then stood; repeal in 2018 does not reach grants already awarded
+d2dc3764f922,MISREAD,,,,2006 Federal Register document citing 41 U.S.C. 46 when it was in force (restated in 2011); dated publication
+2ba35f5300fd,GENUINE_DEFECT,,D1,cosmetic,74.4 has only paragraphs (a) and (b); cross-reference to (c) is a slip
+2bf806b0132a,GENUINE_DEFECT,,D1,cosmetic,List names the United States Housing Act of 1937 with an outdated Code parenthetical (42 U.S.C. 1416 no longer in the Code); the Act itself is named correctly
+95899980a123,MISREAD,,,,2006 Federal Register document citing E.O. 11246 while in force (revoked 2025); dated publication
+94d5565f4b27,MISREAD,,,,A range 1.9001 through 1.9080 still points to live sections 1.9003-1.9080; the reserved first number does not break the range
+33644c2347c6,GENUINE_DEFECT,,D1,cosmetic,Audit rule cites 7 CFR part 3052 which USDA removed when it adopted 2 CFR part 200; no redirect clause in the packet
+3dd378b88822,GENUINE_DEFECT,,D1,cosmetic,2024 Federal Register document cites 6314(a)(1)(i) which did not exist when published (should be (a)(1)(A)(i)); slip in the publication
+b6904908a4fb,RESOLVED_BY_RULE,R5,,,2358a renumbered 4091 by Pub. L. 116-283 title XVIII; s1883(b)(1) deems references in other law to refer to the redesignated section
+7867f0ec17e5,RESOLVED_BY_RULE,R6,,,1971 temporary public-utility election rules for the old investment credit; govern property under the pre-1990 credit
+bce811f73178,GENUINE_DEFECT,,D1,cosmetic,52.1147 still sets 1974 compliance schedules for sources under 52.1144(c)(1) which was removed; nothing repairs it
+9b586fb38d5b,RESOLVED_BY_RULE,R6,,,Same as 4ddae021d641 (50(d)(2) keeps 46(f) as in effect before 1990)
+81a17a8cc35a,RESOLVED_BY_RULE,R6,,,Same as 4ddae021d641

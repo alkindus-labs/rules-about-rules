@@ -1,0 +1,8 @@
+a_class,stratum_size,read,no_local_text,agree,readable,rate,ci95_low,ci95_high,final_agree,final_rate,final_ci95_low,final_ci95_high,blind_agree_first pass (small model),blind_agree_reviewer reading,blind_agree_second pass (small model),blind_to_TEXT_MISMATCH,blind_to_MISREAD,blind_to_NO_OVERLAP,blind_to_SATISFIABLE,blind_to_RESOLVED_BY_RULE,blind_to_OPEN_TERM,blind_to_GENUINE_DEFECT,blind_to_UNKNOWN,same_rule_code
+GENUINE_DEFECT,700,20,1,15,19,0.789,0.567,0.915,15/19,0.789,0.567,0.915,11/14,3/3,1/2,0.0,1.0,0.0,1.0,2.0,0.0,15.0,0.0,
+MISREAD,52,20,1,9,19,0.474,0.273,0.683,14/20,0.7,0.481,0.855,,9/19,,0.0,9.0,0.0,1.0,2.0,0.0,7.0,0.0,
+NO_OVERLAP,3,3,0,0,3,0.0,0.0,0.562,0/3,0.0,0.0,0.562,,0/3,,0.0,0.0,0.0,1.0,1.0,0.0,1.0,0.0,
+OPEN_TERM,12,12,0,2,12,0.167,0.047,0.448,9/12,0.75,0.468,0.911,,2/12,,0.0,0.0,0.0,3.0,0.0,2.0,7.0,0.0,
+RESOLVED_BY_RULE,306,20,0,10,20,0.5,0.299,0.701,14/20,0.7,0.481,0.855,7/14,3/3,0/3,0.0,0.0,1.0,1.0,10.0,1.0,7.0,0.0,11/14
+SATISFIABLE,226,20,0,5,20,0.25,0.112,0.469,15/20,0.75,0.531,0.888,5/16,0/2,0/2,0.0,0.0,0.0,5.0,4.0,0.0,11.0,0.0,
+ALL (unweighted),1299,95,2,41,93,0.441,0.344,0.542,,,,,,,,,,,,,,,,

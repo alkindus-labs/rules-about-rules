@@ -1,0 +1,31 @@
+source_id,verdict,rule_code,subtype,materiality,reason
+d391b2f99900,RESOLVED_BY_RULE,R5,,,2358a renumbered 4091 by Pub. L. 116-283; s1883(b)(1) covers references in other law
+19e201a25849,RESOLVED_BY_RULE,R5,,,14 U.S.C. 286a redesignated 2147 by Pub. L. 115-282; s123(b)(1) covers it (OLRC note names it)
+ee953ec31d6f,RESOLVED_BY_RULE,R5,,,The rule's own words or any successor regulations implementing NEPA redirect to USDA's 7 CFR part 1b (medium)
+7315f5041fe8,MISREAD,,,,Parts for sections is a label slip; 136.4 and 136.5 exist and the reference resolves (medium; no local text)
+8e823506e189,UNKNOWN,,,,2006 Federal Register document; 5309 was restructured after 2006 and there is no local text
+c33df24d6c69,GENUINE_DEFECT,,D1,cosmetic,Exclusion names 6307a(b) which does not exist; harmless because there is nothing to exclude
+10e5e27b2e86,MISREAD,,,,DRA s5007(c)(1) (42 U.S.C. 1395ww note) does describe the condition that payments be made under and in accordance with a demonstration; the cross-reference is readable (medium)
+610822e76b9b,GENUINE_DEFECT,,D4,cosmetic,Vehicle curb weight is used as defined in 40 CFR 85.002 which was removed; borrowed definition gone
+bf25bb8eb5ae,RESOLVED_BY_RULE,R6,,,Grandfathers barges built under the cargo rules in parts 36-40 and 98 at the time of their construction or conversion
+d44d79e98cb9,GENUINE_DEFECT,,D1,cosmetic,Definition cites 42 U.S.C. 10606(b) repealed in 2004; the catch-all other federal victims' rights legislation still covers the CVRA
+7a76197c832b,GENUINE_DEFECT,,D1,cosmetic,Example cites NSA s103(c)(6) (old 50 U.S.C. 403-3(c)(6)); IRTPA 2004 moved sources-and-methods protection to s102A(i); stale example
+d02020d15ebe,UNKNOWN,,,,2008 Federal Register document; whether 52.27(c) existed then needs the 2008 CFR
+3bf7e6c28ee6,GENUINE_DEFECT,,D1,cosmetic,5 U.S.C. 5703 has no subsection (b); cross-reference slip
+b1cf13689147,RESOLVED_BY_RULE,R6,,,Foreign life insurance company rules under the 1959-Act regime (old 802) for pre-1984 years (medium)
+9a3f4cbe8f77,GENUINE_DEFECT,,D1,cosmetic,Troubled status with respect to the program under 1437l (modernization) which was repealed in 1998 and replaced by the Capital Fund; OLRC flags it
+4c5b491de897,GENUINE_DEFECT,,D1,material,Validated license required for goods covered under EAA s6(j) which ECRA repealed in 2018; no references clause found (medium)
+c6c02efb0fce,GENUINE_DEFECT,,D1,cosmetic,OLRC: so in original (subsecton); typo
+acf565d50c93,GENUINE_DEFECT,,D1,cosmetic,Authority cites Noise Control Act s7 (42 U.S.C. 4906) a completed study omitted from the Code
+d14ccabd5d53,RESOLVED_BY_RULE,R6,,,46(f) normalization rules continue for pre-1991 property under 50(d)(2)
+8b87249f7a2f,RESOLVED_BY_RULE,R6,,,Refers to the provisions codified at 50 U.S.C. 191-195 on the date of enactment of the paragraph; express date anchor
+60cbc1cda797,GENUINE_DEFECT,,D1,cosmetic,OLRC: so in original; paragraph (3) intended
+8ff81317e0ba,RESOLVED_BY_RULE,R8,,,Names the Puyallup Tribe of Indians Settlement Act of 1989; findings section omitted but the Act stands
+64778c10d377,GENUINE_DEFECT,,D1,cosmetic,Part authority cites 22 U.S.C. 2251 et seq. which is not in the Code
+c6619750a0e4,RESOLVED_BY_RULE,R6,,,The -08 model-type sections apply to model years 2008-2011; the paragraph's own data years cover them (medium)
+001621f40da9,RESOLVED_BY_RULE,R5,,,2361 renumbered 4141 by Pub. L. 116-283; s1883(b)(1) covers references in other law
+3120cfa60173,MISREAD,,,,2001 Federal Register guidance; E.O. 13166 was in force until 2025
+7588245bf083,RESOLVED_BY_RULE,R8,,,Reindeer Act s3 omitted from the Code as special; still law
+5d9e6b4845be,RESOLVED_BY_RULE,R9,,,Names s1286(c)(8) of the FY2019 NDAA (Pub. L. 115-232); only the note location moved
+2a352e03665f,GENUINE_DEFECT,,D1,cosmetic,Regulation cites 1221(1) redesignated 1221(a)(1) in 1999 with no references clause (see open question)
+a1035ea6e8f3,GENUINE_DEFECT,,D1,cosmetic,Regulation cites 1221(4) redesignated 1221(a)(4) in 1999 with no references clause (see open question)

@@ -1,0 +1,31 @@
+source_id,verdict,rule_code,subtype,materiality,reason
+e6d64586e99c,RESOLVED_BY_RULE,R9,,,50 U.S.C. 191 (Magnuson Act s1) editorially moved to 46 U.S.C. 70051; the powers it confers are unchanged (medium)
+f14a6f8c684a,RESOLVED_BY_RULE,R6,,,Rule governs gain on property held on Dec. 31 1958 under the 1959 life-insurance regime of old 817(b); confined to that regime
+b9d4a916a48a,GENUINE_DEFECT,,D1,cosmetic,Dates the 213.3402(c) reference to the 2025 edition but not the 315.713(a)(3) reference which no longer exists; slip (medium)
+0b72cd82ac84,GENUINE_DEFECT,,D1,cosmetic,List of applicable regulations includes 7 CFR part 3407 which has no sections
+5844ba35ac68,GENUINE_DEFECT,,D4,material,Routine defense sensitive support has the meaning given elsewhere in the FY2025 NDAA but the Act defines it nowhere; the term controls the quarterly-notice option
+f9970259b898,RESOLVED_BY_RULE,R5,,,2446a renumbered 4401 by Pub. L. 116-283; s1883(b)(1) covers references in other law
+c2451b81eee3,TEXT_MISMATCH,,,,Citing section 42 CFR 136a.12 is not in the eCFR of 2026-12-11
+c0435c321e13,GENUINE_DEFECT,,D1,cosmetic,Factor list cites the Victims Rights Act 42 U.S.C. 10606(b) repealed in 2004 (rights now in 18 U.S.C. 3771)
+32ea61b6d67e,GENUINE_DEFECT,,D1,cosmetic,HOEPA s103(aa) redesignated (bb) by Dodd-Frank with no references clause; definition still cites (aa)(1)(A)
+f031aa64945f,GENUINE_DEFECT,,D1,cosmetic,OLRC: so in original; 10 U.S.C. 3204(a) intended
+e010e6f9c5f8,RESOLVED_BY_RULE,R5,,,R.S. 4450 (old 46 U.S.C. 239) restated in 46 U.S.C. ch. 77 by Pub. L. 98-89 whose references clause covers regulations
+f5014b7c7c0d,MISREAD,,,,The cited provision is the 2015 repeal of s845 (10 U.S.C. 2371 note); an executed repeal speaks as of its enactment (medium; no local text)
+32722a0f96e6,GENUINE_DEFECT,,D1,cosmetic,41 U.S.C. 2014 is a transposition typo for 2104
+8615e746858b,RESOLVED_BY_RULE,R5,,,Smithsonian definition (old 40 U.S.C. 193v) restated as 40 U.S.C. 6301 by Pub. L. 107-217 whose s5(c) covers regulations
+b23ed9fc7238,GENUINE_DEFECT,,D3,cosmetic,Translation rule for references to 240.15b1-2 which is reserved; nothing left to translate
+9a3aa03ac107,GENUINE_DEFECT,,D1,cosmetic,OLRC: so in original; subparagraph (A) intended
+3e85366bccda,UNKNOWN,,,,No local text for the cited provision
+98cd50b4ec35,GENUINE_DEFECT,,D1,cosmetic,Regulation cites 1221(1) redesignated 1221(a)(1) in 1999 with no references clause (see open question)
+6fe8eaddc1fd,GENUINE_DEFECT,,D1,cosmetic,PWSA (33 U.S.C. 1221 et seq.) restated in 46 U.S.C. ch. 700 in 2018; no references clause found; other listed bases still resolve (medium)
+c4599f3eac31,MISREAD,,,,E.O. 13823 s2 is itself the revocation of s3 of E.O. 13492; it does not rely on the revoked order (medium; no local text)
+35524f013f29,RESOLVED_BY_RULE,R5,,,Smithsonian Special Policing Statute s6 (old 40 U.S.C. 193s) restated as 40 U.S.C. 6307 by Pub. L. 107-217 whose s5(c) covers regulations
+47dcec921dab,RESOLVED_BY_RULE,R8,,,Pub. L. 93-531 s1 omitted from the Code as special; still law
+1a7125c1ef8c,GENUINE_DEFECT,,D1,material,Preapplication requires environmental review documentation under 7 CFR part 1970 which has no sections
+9dbd2174c3bf,MISREAD,,,,The bracket designates part B of title IV SSA (42 U.S.C. 620 et seq.) which still exists from 621
+7b7227fd5f04,RESOLVED_BY_RULE,R5,,,5148 renumbered 8088 by Pub. L. 115-232 title VIII subtitle A; s809(t) deems references to refer to redesignated sections (medium)
+6b3e0c2fe46f,GENUINE_DEFECT,,D1,cosmetic,Related conditions of use list includes 526.1696c which no longer exists
+0f704aaa531e,RESOLVED_BY_RULE,R6,,,167(l) normalization rules govern pre-1981 public utility property; 1990 repeal saved for property and items before Nov. 5 1990 (medium)
+b5c66cd0f107,RESOLVED_BY_RULE,R5,,,2371b renumbered 4022 by Pub. L. 116-283; s1883(b)(1) covers references in other law
+649e2b27d9c5,RESOLVED_BY_RULE,R5,,,29 U.S.C. 3361(a) (WIA to WIOA references) (medium: reach to regulations)
+85b5e6e488b6,GENUINE_DEFECT,,D1,cosmetic,Omits of section 1396a; 1396w-3 has no (a)(10)(A)(ii)(VI); OLRC flags it

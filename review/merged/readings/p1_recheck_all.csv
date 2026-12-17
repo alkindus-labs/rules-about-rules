@@ -1,0 +1,436 @@
+source_id,stratum,stratum_size,branch_verdict,branch_code,verdict,rule_code,subtype,materiality,reason,agrees,code_agrees,open_question
+9a92d67741dc,A:deeming_clause,388,RESOLVED_BY_RULE,R5,RESOLVED_BY_RULE,R5,,,Old 40 U.S.C. 484(k) was restated in title 40 (now 550) by Pub. L. 107-217; s5(c) deems references in regulations to refer to the corresponding new provision,yes,yes,False
+3b989cb83c45,B:edition change,15,TEXT_MISMATCH,,TEXT_MISMATCH,,,,The citing section 45 CFR 1302.102 is not in the eCFR of 2026-12-11 (Head Start part 1302 removed effective Dec. 11 2026),yes,,False
+915d0d4f15d4,A:deeming_clause_statute,60,RESOLVED_BY_RULE,R5,RESOLVED_BY_RULE,R5,,,WIOA (29 U.S.C. 3361(a)) deems references to a provision of the Workforce Investment Act of 1998 to refer to the corresponding WIOA provision,yes,yes,False
+0ee85cb64f34,A:no_such_paragraph_cfr,1215,GENUINE_DEFECT,,UNKNOWN,,,,1997 Federal Register document; whether 21 CFR 211.1(d) existed when it was published needs the 1997 CFR,n/a,,False
+435c18a9d9c8,A:temporal_applicability_reg_dated,328,RESOLVED_BY_RULE,R6,RESOLVED_BY_RULE,R6,,,Reg implements the pre-1986 small-issue IDB exemption of old 103(b)(6) for bonds issued under that regime,yes,yes,False
+276b32ac81a1,A:no_such_section_slip,1632,GENUINE_DEFECT,,RESOLVED_BY_RULE,R5,,,Names the Act of July 30 1947 (old 6 U.S.C. 6-13); restated in 31 U.S.C. 9304-9308 by Pub. L. 97-258 whose s4(b) deems references in regulations to refer to the new provisions,no,,False
+093ea34e6712,A:stale_reserved_cfr,562,GENUINE_DEFECT,,MISREAD,,,,1999 Federal Register document; 21 CFR 820.40 was in force when it was published (reserved only by the 2024 QMSR rule); a dated publication is not a standing provision,no,,False
+63315a93bc5a,A:stale_no_successor,2131,GENUINE_DEFECT,,GENUINE_DEFECT,,D1,cosmetic,Reinstatement rule still cites FAA s233(d) (22 U.S.C. 2193) repealed by the BUILD Act 2018; no references clause found for section addresses,yes,,False
+848833806fb5,A:stale_successor,445,GENUINE_DEFECT,,GENUINE_DEFECT,,D1,cosmetic,33 U.S.C. 854a-1 (live) still cites sections 854-858 which are no longer in the Code; no redirect found in the packet,yes,,False
+c4f822522451,A:deeming_clause_statute,60,RESOLVED_BY_RULE,R5,RESOLVED_BY_RULE,R5,,,29 U.S.C. 3361(a) deems references to WIA provisions to refer to the corresponding WIOA provisions,yes,yes,False
+4a65c0a4e3be,B:capital asset renumbering,39,RESOLVED_BY_RULE,R10,GENUINE_DEFECT,,D1,cosmetic,Current regulation (2001) cites 1221(2) redesignated 1221(a)(2) in 1999 with no references clause; content unchanged at the new address (see open question on statutory redesignation),no,,True
+4ddae021d641,B:historical tax version,95,RESOLVED_BY_RULE,R6,RESOLVED_BY_RULE,R6,,,Old 46(f) normalization rules continue for pre-1991 property under 50(d)(2) (rules of 46(f) as in effect on the day before the 1990 Act),yes,yes,False
+1c5d71c23f71,A:stale_no_successor,2131,GENUINE_DEFECT,,GENUINE_DEFECT,,D1,cosmetic,Authority note cites 46 U.S.C. 5115 repealed in 1990; nothing repairs it,yes,,False
+013da6a1553e,A:stale_successor,445,GENUINE_DEFECT,,GENUINE_DEFECT,,D1,cosmetic,Same as 848833806fb5 (33 U.S.C. 854a-1 cites repealed 854),yes,,False
+110d9d88a7f5,A:stale_reserved_cfr,562,GENUINE_DEFECT,,GENUINE_DEFECT,,D1,cosmetic,Marking option still points to 172.316 which is reserved; the consumer-commodity option it offers no longer exists,yes,,False
+50dc957658b2,A:stale_successor,445,GENUINE_DEFECT,,GENUINE_DEFECT,,D1,cosmetic,Uncodified 2009 provision (10 U.S.C. 1580 note) defines a workforce by reference to 10 U.S.C. 115b(f) repealed in 2016,yes,,False
+2d25aad71d22,B:amendment cited as parent,11,TEXT_MISMATCH,,TEXT_MISMATCH,,,,Pub. L. 118-31 s1222 has only subsections (a) and (b); the quoted words are not in the cited provision,yes,,False
+f3a56d30cdba,A:stale_successor,445,GENUINE_DEFECT,,RESOLVED_BY_RULE,R6,,,Rule confines itself to grants awarded under FSRIA s9004 as it then stood; repeal in 2018 does not reach grants already awarded,no,,False
+d2dc3764f922,A:deeming_clause,388,RESOLVED_BY_RULE,R5,MISREAD,,,,2006 Federal Register document citing 41 U.S.C. 46 when it was in force (restated in 2011); dated publication,no,,False
+2ba35f5300fd,A:no_such_paragraph_cfr,1215,GENUINE_DEFECT,,GENUINE_DEFECT,,D1,cosmetic,74.4 has only paragraphs (a) and (b); cross-reference to (c) is a slip,yes,,False
+2bf806b0132a,A:stale_successor,445,GENUINE_DEFECT,,GENUINE_DEFECT,,D1,cosmetic,List names the United States Housing Act of 1937 with an outdated Code parenthetical (42 U.S.C. 1416 no longer in the Code); the Act itself is named correctly,yes,,False
+95899980a123,A:stale_presidential_or_pl,522,GENUINE_DEFECT,,MISREAD,,,,2006 Federal Register document citing E.O. 11246 while in force (revoked 2025); dated publication,no,,False
+94d5565f4b27,A:stale_reserved_cfr,562,GENUINE_DEFECT,,MISREAD,,,,A range 1.9001 through 1.9080 still points to live sections 1.9003-1.9080; the reserved first number does not break the range,no,,False
+33644c2347c6,A:stale_or_slip_cfr,6275,GENUINE_DEFECT,,GENUINE_DEFECT,,D1,cosmetic,Audit rule cites 7 CFR part 3052 which USDA removed when it adopted 2 CFR part 200; no redirect clause in the packet,yes,,False
+3dd378b88822,A:no_such_subdivision,2407,GENUINE_DEFECT,,GENUINE_DEFECT,,D1,cosmetic,2024 Federal Register document cites 6314(a)(1)(i) which did not exist when published (should be (a)(1)(A)(i)); slip in the publication,yes,,False
+b6904908a4fb,merge:bugfix: title 10 redesignation keyed to amending law,34,RESOLVED_BY_RULE,R5,RESOLVED_BY_RULE,R5,,,2358a renumbered 4091 by Pub. L. 116-283 title XVIII; s1883(b)(1) deems references in other law to refer to the redesignated section,yes,yes,False
+7867f0ec17e5,B:historical tax version,95,RESOLVED_BY_RULE,R6,RESOLVED_BY_RULE,R6,,,1971 temporary public-utility election rules for the old investment credit; govern property under the pre-1990 credit,yes,yes,False
+bce811f73178,A:stale_or_slip_cfr,6275,GENUINE_DEFECT,,GENUINE_DEFECT,,D1,cosmetic,52.1147 still sets 1974 compliance schedules for sources under 52.1144(c)(1) which was removed; nothing repairs it,yes,,False
+9b586fb38d5b,B:historical tax version,95,RESOLVED_BY_RULE,R6,RESOLVED_BY_RULE,R6,,,Same as 4ddae021d641 (50(d)(2) keeps 46(f) as in effect before 1990),yes,yes,False
+81a17a8cc35a,B:historical tax version,95,RESOLVED_BY_RULE,R6,RESOLVED_BY_RULE,R6,,,Same as 4ddae021d641,yes,yes,False
+feabf3ad6167,B:historical tax version,95,RESOLVED_BY_RULE,R6,RESOLVED_BY_RULE,R6,,,TRASOP additional-credit rules of the pre-1990 investment credit; 1975-76 example; reg governs that regime,yes,yes,False
+63e2e3250cc8,A:deeming_clause_redesignation,72,RESOLVED_BY_RULE,R5,RESOLVED_BY_RULE,R5,,,10 U.S.C. 5983 renumbered 8183 by Pub. L. 115-232; s809(t) deems references in a provision of law to refer to the redesignated section,yes,yes,False
+a47821d3fd7d,B:historical tax version,95,RESOLVED_BY_RULE,R6,RESOLVED_BY_RULE,R6,,,Defines the additional one-percent credit of pre-1990 46(a)(2)(B); reg governs that regime,yes,yes,False
+d06cd36c0bbe,merge:bugfix: title 10 redesignation keyed to amending law,34,RESOLVED_BY_RULE,R5,RESOLVED_BY_RULE,R5,,,2358 renumbered 4001 by Pub. L. 116-283 title XVIII; s1883(b)(1) deems references in other law to refer to the redesignated section,yes,yes,False
+710f5fe35d04,A:stale_reserved_part,319,GENUINE_DEFECT,,GENUINE_DEFECT,,D1,material,Applicants must follow the requirements in 7 CFR part 1970 which now has no sections; no redirect in the packet,yes,,False
+22a7d92e4c73,A:no_such_subdivision,2407,GENUINE_DEFECT,,UNKNOWN,,,,36B(e)(2) shows no subparagraphs in release point 119-154; whether an amendment defining eligible alien is pending or the citation is a slip needs the amending Act,n/a,,False
+79cfdcf7189b,A:stale_presidential_or_pl,522,GENUINE_DEFECT,,MISREAD,,,,2007 Federal Register document citing E.O. 11423 while in force; dated publication,no,,False
+0a43559addd3,A:deeming_clause,388,RESOLVED_BY_RULE,R5,GENUINE_DEFECT,,D1,cosmetic,Live 50 U.S.C. 221 still cites 218 repealed in 1966; no restatement found,no,,False
+0abeaf9d190e,A:deeming_clause_statute,60,RESOLVED_BY_RULE,R5,RESOLVED_BY_RULE,R5,,,29 U.S.C. 3361(a) deems a reference in a Federal law to a WIA provision to refer to the corresponding WIOA provision (read here to reach regulations; medium),yes,yes,False
+8be0d40c65b1,A:no_such_subdivision,2407,GENUINE_DEFECT,,GENUINE_DEFECT,,D1,cosmetic,1752(a)(2) has no subparagraph (B); the eligibility verification rule is at (b)(2)(B); slip,yes,,False
+779be0ffab60,A:omitted_but_law_stands,53,RESOLVED_BY_RULE,R8,RESOLVED_BY_RULE,R8,,,Pub. L. 96-305 s30(h) omitted from the Code as special and not general; the Statutes at Large are the law and the rule names the Pub. L.,yes,yes,False
+f230bd30e847,A:stale_successor,445,GENUINE_DEFECT,,GENUINE_DEFECT,,D1,cosmetic,Advisory duties still cite 300aa-4 repealed in 1998,yes,,False
+1a16556df477,A:no_such_subdivision,2407,GENUINE_DEFECT,,GENUINE_DEFECT,,D1,cosmetic,1786(m)(6) has no subparagraph (G); internal cross-reference slip,yes,,False
+0e1f464807a6,A:deeming_clause_redesignation,72,RESOLVED_BY_RULE,R5,RESOLVED_BY_RULE,R5,,,14 U.S.C. 92/93/633 redesignated in 2018 by Pub. L. 115-282 whose references clause deems references in other law to refer to the redesignated sections,yes,yes,False
+e79f8776c81d,A:deeming_clause_statute,60,RESOLVED_BY_RULE,R5,MISREAD,,,,2009 Federal Register document citing WIA while in force; dated publication,no,,False
+0bce7ba0983c,A:editorial_move,295,RESOLVED_BY_RULE,R9,RESOLVED_BY_RULE,R9,,,Names the Act of March 2 1931; 7 U.S.C. 426 editorially reclassified as 8351 (OLRC note),yes,yes,False
+e42a54dd5b06,A:stale_or_slip_cfr,6275,GENUINE_DEFECT,,GENUINE_DEFECT,,D1,cosmetic,Alaska exemption still points to 80.29 removed in the 2020 fuels rule; nothing in the packet redirects it,yes,,False
+6c67584a0a87,A:omitted_but_law_stands,53,RESOLVED_BY_RULE,R8,RESOLVED_BY_RULE,R8,,,Pub. L. 95-433 s2 omitted as special and not general; law stands and the rule names the Pub. L.,yes,yes,False
+791058f7021f,A:deeming_clause_statute,60,RESOLVED_BY_RULE,R5,RESOLVED_BY_RULE,R6,,,WIOA transition provision (29 U.S.C. 3343) deliberately names the Act it replaces; it operates on the changeover from WIA,yes,no,False
+c4aedf2802b4,A:deeming_clause,388,RESOLVED_BY_RULE,R5,RESOLVED_BY_RULE,R5,,,Old 49 U.S.C. 1655 restated in title 49 (103/104/106) by the 1983 codification Pub. L. 97-449 whose references clause covers regulations,yes,yes,False
+71ac0ffbfbed,A:no_such_subdivision,2407,GENUINE_DEFECT,,RESOLVED_BY_RULE,R9,,,Names TWEA s5(b) (formerly 50 U.S.C. App. 5(b)) which OLRC editorially reclassified as 50 U.S.C. 4305(b),no,,False
+30937c50927e,A:no_such_paragraph_cfr,1215,GENUINE_DEFECT,,GENUINE_DEFECT,,D1,cosmetic,141.62 has no paragraph (h); 142.62(h) intended; typo,yes,,False
+1d647e235741,A:omitted_but_law_stands,53,RESOLVED_BY_RULE,R8,RESOLVED_BY_RULE,R8,,,Navajo Community College Act named; omitted from the Code as special and not general; Statutes at Large control,yes,yes,False
+99f6308e0dd5,B:capital asset renumbering,39,RESOLVED_BY_RULE,R10,GENUINE_DEFECT,,D1,cosmetic,Current regulation cites 1221(4) redesignated 1221(a)(4) in 1999 with no references clause (see open question),no,,True
+0274c3225183,merge:bugfix: revision-notes map,55,RESOLVED_BY_RULE,R5,GENUINE_DEFECT,,D1,cosmetic,Omits of title 10; 10 U.S.C. 3204(a) intended; scrivener's error,no,,False
+6aa8562ff382,merge:bugfix: revision-notes map,55,RESOLVED_BY_RULE,R5,RESOLVED_BY_RULE,R5,,,Names Federal Boat Safety Act s9 (old 46 U.S.C. 1458) restated as 46 U.S.C. 4305 by Pub. L. 98-89 whose references clause covers regulations,yes,yes,False
+f805667f872e,A:stale_successor,445,GENUINE_DEFECT,,GENUINE_DEFECT,,D1,cosmetic,Live 42 U.S.C. 11903 still cites 21 U.S.C. 1504 which is no longer in the Code; no redirect found,yes,,False
+f633e91e38e1,A:editorial_move,295,RESOLVED_BY_RULE,R9,GENUINE_DEFECT,,D1,cosmetic,Authority note cites 50 U.S.C. 404 (moved to 3042 then repealed 2019),no,,False
+5a6a9ffa45dc,A:stale_reserved_cfr,562,GENUINE_DEFECT,,GENUINE_DEFECT,,D1,cosmetic,Definition points to reserved 286.130,yes,,False
+d641223356ee,A:no_such_paragraph_cfr,1215,GENUINE_DEFECT,,GENUINE_DEFECT,,D1,cosmetic,PMF appointment authority cited at 213.3402(c) which no longer exists,yes,,False
+0a6f4f06d252,A:stale_reserved_part,319,GENUINE_DEFECT,,GENUINE_DEFECT,,D1,cosmetic,Parenthetical cites 10 CFR part 600 which DOE removed when it moved to 2 CFR part 910; no redirect in the packet,yes,,False
+920642c289dd,merge:bugfix: revision-notes map,55,RESOLVED_BY_RULE,R5,RESOLVED_BY_RULE,R5,,,Old 5 U.S.C. 341 restated in title 28 (s524) by Pub. L. 89-554 whose references clause covers regulations,yes,yes,False
+f52df5ab8e0a,A:deeming_clause_statute,60,RESOLVED_BY_RULE,R5,RESOLVED_BY_RULE,R5,,,29 U.S.C. 3361(a) deems references in Federal law to WIA provisions to refer to the corresponding WIOA provisions,yes,yes,False
+b53790a279cb,A:deeming_clause,388,RESOLVED_BY_RULE,R5,RESOLVED_BY_RULE,R5,,,Great Lakes Pilotage Act (old 46 U.S.C. 216-216i) restated in 46 U.S.C. ch. 93 by Pub. L. 98-89 whose references clause covers regulations,yes,yes,False
+c08cf4275413,A:editorial_move,295,RESOLVED_BY_RULE,R9,RESOLVED_BY_RULE,R9,,,25 U.S.C. 443a editorially reclassified as a note under 43 U.S.C. 1457 (OLRC note),yes,yes,False
+32862c356b77,A:stale_reserved_cfr,562,GENUINE_DEFECT,,GENUINE_DEFECT,,D1,material,Label violation is defined by nonconformity with 4270.10 which is reserved; the requirement it points to is gone,yes,,False
+4a257ac11dbd,A:deeming_clause_statute,60,RESOLVED_BY_RULE,R5,RESOLVED_BY_RULE,R5,,,29 U.S.C. 3361(a) deems references in Federal law to WIA to refer to WIOA,yes,yes,False
+ffac439bc94b,A:stale_no_successor,2131,GENUINE_DEFECT,,RESOLVED_BY_RULE,R5,,,Pub. L. 87-849 s2 deems statutory exemptions from 18 U.S.C. 281/283/284/1914 to be exemptions from the new sections 203/205/207/209,no,,False
+fd6b14d188fa,A:no_such_subdivision,2407,GENUINE_DEFECT,,GENUINE_DEFECT,,D1,cosmetic,4044 has no subsection (b); paragraph (6) intended; slip,yes,,False
+954efeeefa6b,A:omitted_but_law_stands,53,RESOLVED_BY_RULE,R8,RESOLVED_BY_RULE,R8,,,Pub. L. 93-531 provisions omitted from the Code as special and not general; Statutes at Large control and the rule names the Pub. L.,yes,yes,False
+815005202576,A:no_such_subdivision,2407,GENUINE_DEFECT,,GENUINE_DEFECT,,D1,cosmetic,EISA s526 has no subsections; the statute's own 526(a) is a slip (OLRC: so in original),yes,,False
+48824c4112dd,A:deeming_clause_redesignation,72,RESOLVED_BY_RULE,R5,RESOLVED_BY_RULE,R5,,,14 U.S.C. 88 redesignated in 2018 by Pub. L. 115-282 whose references clause covers regulations,yes,yes,False
+28b7aafb16fb,A:no_such_section_slip,1632,GENUINE_DEFECT,,GENUINE_DEFECT,,D1,cosmetic,Names FDCA s522 correctly; Code parenthetical 369l is a typo for 360l; scrivener's error,yes,,False
+1bfbd8656c65,A:stale_presidential_or_pl,522,GENUINE_DEFECT,,UNKNOWN,,,,No local text of E.O. 14118 sec. 1; whether it still relies on revoked E.O. 13288 needs the order,n/a,,False
+ceec273bd12a,A:stale_no_successor,2131,GENUINE_DEFECT,,GENUINE_DEFECT,,D3,cosmetic,NTIA duty to ensure compliance with Communications Satellite Act policies whose declaration ceased to be effective in 2005,yes,,False
+2214f179c792,A:stale_reserved_part,319,GENUINE_DEFECT,,GENUINE_DEFECT,,D1,material,Loan actions must comply with environmental review requirements in 7 CFR part 1970 which now has no sections,yes,,False
+c2be13c433f0,A:stale_no_successor,2131,GENUINE_DEFECT,,GENUINE_DEFECT,,D1,cosmetic,Applies sections including 6726 repealed in 1977 (OLRC flags it),yes,,False
+6bf922ee0dda,A:temporal_applicability_reg_dated,328,RESOLVED_BY_RULE,R6,RESOLVED_BY_RULE,R6,,,Temporary safe harbor confined to installments due before July 1 1987 under 6655(d)(3) as then in effect,yes,yes,False
+ba8dffea2621,merge:bugfix: revision-notes map,55,RESOLVED_BY_RULE,R5,RESOLVED_BY_RULE,R5,,,R.S. 4551 (old 46 U.S.C. 643) restated in title 46 by Pub. L. 98-89 whose references clause covers regulations,yes,yes,False
+be02f17e0329,A:stale_presidential_or_pl,522,GENUINE_DEFECT,,MISREAD,,,,2020 Federal Register document; E.O. 13891 was in force when published,no,,False
+e34db818d41f,A:words_not_in_current_text,2,TEXT_MISMATCH,,GENUINE_DEFECT,,D1,cosmetic,204.2 has paragraphs (a)-(h); cross-reference to (j) no longer resolves,no,,False
+261d970bb64d,A:deeming_clause_statute,60,RESOLVED_BY_RULE,R5,RESOLVED_BY_RULE,R5,,,29 U.S.C. 3361(a) (WIA to WIOA references) for the Job Corps tort-claims provision (medium: reach to regulations),yes,yes,False
+74b6dd2f1473,A:editorial_move,295,RESOLVED_BY_RULE,R9,GENUINE_DEFECT,,D1,cosmetic,List of consular statutes cites 22 U.S.C. 1189 no longer in the Code; no redirect found,no,,False
+72e38bed25ad,merge:bugfix: revision-notes map,55,RESOLVED_BY_RULE,R5,RESOLVED_BY_RULE,R5,,,Space Act s203(c) (42 U.S.C. 2473(c)) restated in 51 U.S.C. 20113 by Pub. L. 111-314 whose references clause covers regulations,yes,yes,False
+40840cf45b94,A:stale_no_successor,2131,GENUINE_DEFECT,,GENUINE_DEFECT,,D1,cosmetic,Authority cites 22 U.S.C. 2658 repealed in 1994,yes,,False
+5723911ec11c,merge:bugfix: revision-notes map,55,RESOLVED_BY_RULE,R5,GENUINE_DEFECT,,D1,cosmetic,Cites section 664 of title 46 where title 14 is meant (claim); low confidence without local text,no,,False
+1fe726aefe90,A:stale_no_successor,2131,GENUINE_DEFECT,,GENUINE_DEFECT,,D1,cosmetic,Authority cites 16 U.S.C. 5801 which is not in the Code,yes,,False
+3d5fc9d03d56,B:edition change,15,TEXT_MISMATCH,,TEXT_MISMATCH,,,,Citing section 42 CFR 136a.12 is not in the eCFR of 2026-12-11 (part 136a removed Dec. 7 2026),yes,,False
+6d2ee0a68a8f,B:edition change,15,TEXT_MISMATCH,,TEXT_MISMATCH,,,,Citing section 42 CFR 136a.33 is not in the eCFR of 2026-12-11,yes,,False
+6288ed80a362,A:stale_no_successor,2131,GENUINE_DEFECT,,GENUINE_DEFECT,,D1,cosmetic,Uncodified sanctions note cites EAA s4(b) repealed by ECRA 2018; no references clause found,yes,,False
+63bb47df6d10,A:stale_or_slip_cfr,6275,GENUINE_DEFECT,,GENUINE_DEFECT,,D1,cosmetic,List of governing parts includes part 3530 which has no sections; the other parts still apply,yes,,False
+84113ca0a512,B:capital asset renumbering,39,RESOLVED_BY_RULE,R10,GENUINE_DEFECT,,D1,cosmetic,Current regulation cites 1221(1) redesignated 1221(a)(1) in 1999 with no references clause (see open question),no,,True
+7f4fdc9a6e80,A:stale_reserved_cfr,562,GENUINE_DEFECT,,GENUINE_DEFECT,,D1,cosmetic,Explosion-proof option points to reserved 111.105-9; the intrinsically-safe option still resolves,yes,,False
+28e0a02f05fc,A:deeming_clause_statute,60,RESOLVED_BY_RULE,R5,RESOLVED_BY_RULE,R5,,,29 U.S.C. 3361(a) deems references in Federal law to WIA provisions to refer to WIOA,yes,yes,False
+08fbd3da3ffd,A:no_such_section_slip,1632,GENUINE_DEFECT,,GENUINE_DEFECT,,D1,cosmetic,Section authority note (1980) cites the Airport and Airway Development Act repealed in 1982; no references clause reaches it,yes,,False
+28e1d04339ff,A:stale_reserved_part,319,GENUINE_DEFECT,,GENUINE_DEFECT,,D1,material,Innovation-center projects are subject to the environmental requirements of 7 CFR part 1970 which now has no sections,yes,,False
+2f2991d801db,A:stale_successor,445,GENUINE_DEFECT,,GENUINE_DEFECT,,D1,cosmetic,DFARS cites 10 U.S.C. 2394 renumbered 2922a by Pub. L. 109-364 in 2006; no references clause found (medium),yes,,False
+d04e4508998a,A:no_such_paragraph_cfr,1215,GENUINE_DEFECT,,GENUINE_DEFECT,,D1,cosmetic,1724.70 has (a) and (b); (bc) is a typo,yes,,False
+f56995ddd6bb,B:capital asset renumbering,39,RESOLVED_BY_RULE,R10,GENUINE_DEFECT,,D1,cosmetic,Regulation cites 1221(1) redesignated 1221(a)(1) in 1999 with no references clause (see open question),no,,True
+91181cfbd863,A:editorial_move,295,RESOLVED_BY_RULE,R9,GENUINE_DEFECT,,D1,cosmetic,Names FIFRA correctly but the Code cite 136b (old s4) moved to 136i when Pub. L. 100-532 renumbered the Act; no references clause (medium),no,,False
+ed2ad6fb815f,A:editorial_move,295,RESOLVED_BY_RULE,R9,RESOLVED_BY_RULE,R5,,,10 U.S.C. 2401 transferred by Pub. L. 116-283 title XVIII; s1883(b)(1) deems references in other law to refer to the redesignated section,yes,no,False
+52d65e8645a4,B:amendment cited as parent,11,TEXT_MISMATCH,,GENUINE_DEFECT,,D1,cosmetic,Section 546(f)(2) of Pub. L. 113-291 (as amended) refers to committees specified in subsection (d) but (d) is Authorities; the committees are in (e),no,,False
+dcb6eb5b5b08,A:official_compiler_so_in_original,1167,GENUINE_DEFECT,,GENUINE_DEFECT,,D1,cosmetic,OLRC: so in original; subsec. (a)(1) has no subparagraph (B); cross-reference slip,yes,,False
+05911c9243c4,A:stale_or_slip_cfr,6275,GENUINE_DEFECT,,GENUINE_DEFECT,,D1,cosmetic,FAR describes guarantees under Regulation V (12 CFR part 245) which has no sections now,yes,,False
+0745f80cc70c,A:stale_reserved_cfr,562,GENUINE_DEFECT,,GENUINE_DEFECT,,D1,cosmetic,Definition points to 103.1(j); 103.1 is reserved (definition now in 8 CFR 1.2),yes,,False
+c1bd66ab80e7,B:amendment cited as parent,11,TEXT_MISMATCH,,GENUINE_DEFECT,,D1,cosmetic,The Act's own parenthetical has 15 U.S.C. 6537 for 637; OLRC bracket correction; typo,no,,False
+46c916627de1,A:official_compiler_so_in_original,1167,GENUINE_DEFECT,,GENUINE_DEFECT,,D1,cosmetic,OLRC: so in original; should refer to section 3(a) of the 1934 Act; the intent is clear,yes,,False
+6f607a69c4e8,A:deeming_clause_statute,60,RESOLVED_BY_RULE,R5,RESOLVED_BY_RULE,R5,,,29 U.S.C. 3361(a) (WIA to WIOA references) (medium: reach to a regulation appendix),yes,yes,False
+743679faa518,B:capital asset renumbering,39,RESOLVED_BY_RULE,R10,GENUINE_DEFECT,,D1,cosmetic,Regulation cites 1221(1) redesignated 1221(a)(1) in 1999 with no references clause (see open question),no,,True
+b3ffed51e7dd,A:deeming_clause_statute,60,RESOLVED_BY_RULE,R5,RESOLVED_BY_RULE,R5,,,29 U.S.C. 3361(a) (WIA to WIOA references) (medium),yes,yes,False
+527688d103ac,A:official_compiler_so_in_original,1167,GENUINE_DEFECT,,GENUINE_DEFECT,,D1,cosmetic,OLRC: so in original (sections for section); both targets 1371(a)(5) and 1416 resolve; wording slip only,yes,,False
+4142dc7b18ed,merge:bugfix: title 10 redesignation keyed to amending law,34,RESOLVED_BY_RULE,R5,RESOLVED_BY_RULE,R5,,,2536 renumbered 4874 by Pub. L. 116-283 s1870(d)(2); s1883(b)(1) deems references in regulations to refer to the redesignated section,yes,yes,False
+905daab5fd55,A:stale_presidential_or_pl,522,GENUINE_DEFECT,,UNKNOWN,,,,No local text of E.O. 13312 sec. 4,n/a,,False
+8010cc8c757e,merge:bugfix: revision-notes map,55,RESOLVED_BY_RULE,R5,RESOLVED_BY_RULE,R5,,,Federal Boat Safety Act sections named; restated in 46 U.S.C. ch. 43 by Pub. L. 98-89 whose references clause covers regulations,yes,yes,False
+9d2e89bc1816,merge:bugfix: title 10 redesignation keyed to amending law,34,RESOLVED_BY_RULE,R5,RESOLVED_BY_RULE,R5,,,Same as 4142dc7b18ed,yes,yes,False
+cbaa4d805399,A:no_such_subdivision,2407,GENUINE_DEFECT,,GENUINE_DEFECT,,D1,cosmetic,3002(6) has no subparagraph (A); cross-reference slip,yes,,False
+4ab9b5c94aac,A:official_compiler_so_in_original,1167,GENUINE_DEFECT,,GENUINE_DEFECT,,D1,cosmetic,OLRC: so in original; cl. (ii) of par. (2)(A) has no subclauses; probably (3)(C)(ii)(IV),yes,,False
+26744c711c31,A:deeming_clause_redesignation,72,RESOLVED_BY_RULE,R5,RESOLVED_BY_RULE,R5,,,14 U.S.C. 186 redesignated 1941 by Pub. L. 115-282; s123(b)(1) deems references to refer to the redesignated section,yes,yes,False
+c89add2443b6,A:official_compiler_so_in_original,1167,GENUINE_DEFECT,,GENUINE_DEFECT,,D1,cosmetic,OLRC: so in original; clauses (i)/(ii) should be (A)/(B); designation slip with no effect on meaning,yes,,False
+02ee6cc3b59b,A:deeming_clause_statute,60,RESOLVED_BY_RULE,R5,MISREAD,,,,2003 Federal Register document citing WIA while in force; dated publication,no,,False
+573905c7678f,A:no_such_paragraph_cfr,1215,GENUINE_DEFECT,,UNKNOWN,,,,No local text of the appendix paragraph; 36.605 has no numbered paragraphs now and the appendix's date decides whether it was ever right,n/a,,False
+35e930f07d2b,A:stale_no_successor,2131,GENUINE_DEFECT,,GENUINE_DEFECT,,D1,cosmetic,Definitions borrow from 20 U.S.C. 8801 which left the Code when NCLB reorganized ESEA (now 7801); no references clause found,yes,,False
+9772f7e6cf05,A:stale_no_successor,2131,GENUINE_DEFECT,,RESOLVED_BY_RULE,R6,,,Rule governs pass-through of new jobs and targeted jobs credits earned under 44B before its 1984 repeal,no,,False
+9f706cb35edd,A:deeming_clause,388,RESOLVED_BY_RULE,R5,RESOLVED_BY_RULE,R5,,,15 U.S.C. 2005 restated as 49 U.S.C. 32910 by Pub. L. 103-272 whose s6(b) deems references in regulations to refer to the restated provision,yes,yes,False
+17d3f8c84d58,A:stale_no_successor,2131,GENUINE_DEFECT,,GENUINE_DEFECT,,D1,cosmetic,454(c)(4) folds its report into the report required in section 470 which was omitted when the reporting duty ended (OLRC flags it),yes,,False
+2c95aba40a9c,A:no_such_subdivision,2407,GENUINE_DEFECT,,GENUINE_DEFECT,,D1,cosmetic,Audiologist definition moved from 1395x(ll)(3)(B) to (ll)(4)(B); conforming amendment missed this cross-reference,yes,,False
+e5de8b8830de,A:no_such_paragraph_cfr,1215,GENUINE_DEFECT,,GENUINE_DEFECT,,D1,cosmetic,63.772(e)(2) has no (xii); periodic report content is in 63.775; slip,yes,,False
+65058c85c2c7,A:deeming_clause,388,RESOLVED_BY_RULE,R5,RESOLVED_BY_RULE,R5,,,49 U.S.C. 1657 restated in title 49 by Pub. L. 97-449 whose s6(b) covers references in regulations,yes,yes,False
+0aa8ed60bff6,A:deeming_clause_redesignation,72,RESOLVED_BY_RULE,R5,RESOLVED_BY_RULE,R5,,,14 U.S.C. 89 redesignated 522 by Pub. L. 115-282; s123(b)(1) deems references to refer to the redesignated section,yes,yes,False
+743dfd58d5c7,A:official_compiler_so_in_original,1167,GENUINE_DEFECT,,GENUINE_DEFECT,,D1,cosmetic,OLRC: so in original; subsection (a) with no (b); designation slip with no effect on meaning,yes,,False
+a2870f260a5d,A:deeming_clause_redesignation,72,RESOLVED_BY_RULE,R5,RESOLVED_BY_RULE,R5,,,14 U.S.C. 286a redesignated 2147 by Pub. L. 115-282; s123(b)(1) covers it (OLRC note names it),yes,yes,False
+a95c58f9d4ac,A:deeming_clause_statute,60,RESOLVED_BY_RULE,R5,RESOLVED_BY_RULE,R5,,,29 U.S.C. 3361(a) deems references in Federal law to WIA to refer to WIOA,yes,yes,False
+43caa124144e,A:stale_presidential_or_pl,522,GENUINE_DEFECT,,UNKNOWN,,,,No local text of E.O. 13921 sec. 6(a),n/a,,False
+df83c114b970,A:deeming_clause,388,RESOLVED_BY_RULE,R5,RESOLVED_BY_RULE,R5,,,15 U.S.C. 1407 restated in 49 U.S.C. ch. 301 by Pub. L. 103-272 whose s6(b) covers references in regulations,yes,yes,False
+37b082db87e2,B:amendment cited as parent,11,TEXT_MISMATCH,,GENUINE_DEFECT,,D1,cosmetic,The words are in SAFETEA-LU s1807(g) (23 U.S.C. 217 note) as amended by Pub. L. 110-244 s106: projects assisted under this subsection where only the section provides assistance; slip with clear intent,no,,False
+5cafb8a749d7,A:temporal_applicability_reg_dated,328,RESOLVED_BY_RULE,R6,RESOLVED_BY_RULE,R6,,,Example expressly applies 1222(9)(B) of the 1954 Code as it existed prior to the Revenue Act of 1964,yes,yes,False
+1aa6c86ffbf3,A:deeming_clause_statute,60,RESOLVED_BY_RULE,R5,RESOLVED_BY_RULE,R5,,,29 U.S.C. 3361(a) (WIA to WIOA references) (medium: reach to regulations),yes,yes,False
+bfdd914c05d6,A:no_such_subdivision,2407,GENUINE_DEFECT,,GENUINE_DEFECT,,D1,cosmetic,PHSA 2721(b)(1)(B) restructured and redesignated by the ACA; church-plan rule still cites the old paragraph (medium),yes,,False
+b529407518ec,A:stale_presidential_or_pl,522,GENUINE_DEFECT,,UNKNOWN,,,,No local text of E.O. 13608 or of the 2025 revocation order,n/a,,False
+4ccdb4160e6b,A:official_compiler_so_in_original,1167,GENUINE_DEFECT,,GENUINE_DEFECT,,D1,cosmetic,OLRC: so in original (subsection for subsections); wording slip; targets resolve,yes,,False
+559f54563d84,A:omitted_but_law_stands,53,RESOLVED_BY_RULE,R8,RESOLVED_BY_RULE,R8,,,Pub. L. 86-339 s4 omitted from the Code as special and not general; still law in the Statutes at Large,yes,yes,False
+e9825babfed8,merge:bugfix: title 10 redesignation keyed to amending law,34,RESOLVED_BY_RULE,R5,RESOLVED_BY_RULE,R5,,,10 U.S.C. 2371 renumbered 4021 by Pub. L. 116-283 title XVIII; s1883(b)(1) deems references in other law to refer to the redesignated section,yes,yes,False
+767c9a14d428,A:stale_reserved_cfr,562,GENUINE_DEFECT,,GENUINE_DEFECT,,D1,cosmetic,Introduction says Russian industry sector sanctions are set forth in 746.5 which is reserved (moved to 746.8),yes,,False
+27c2d414308c,A:omitted_but_law_stands,53,RESOLVED_BY_RULE,R8,RESOLVED_BY_RULE,R8,,,Navajo Community College Act omitted from the Code as special and not general; law stands,yes,yes,False
+83b95c31cd4d,B:historical tax version,95,RESOLVED_BY_RULE,R6,RESOLVED_BY_RULE,R6,,,46(f) normalization rules continue for pre-1991 property under 50(d)(2) as in effect before the 1990 Act,yes,yes,False
+1b0bd5ab76d0,A:official_compiler_so_in_original,1167,GENUINE_DEFECT,,GENUINE_DEFECT,,D1,cosmetic,OLRC: so in original; this subsection where the section is meant; slip with clear intent,yes,,False
+5f60bf950eac,B:historical tax version,95,RESOLVED_BY_RULE,R6,RESOLVED_BY_RULE,R6,,,Same as 83b95c31cd4d,yes,yes,False
+afbba366b626,A:official_compiler_so_in_original,1167,GENUINE_DEFECT,,GENUINE_DEFECT,,D1,cosmetic,OLRC: so in original; refers to subparagraph (A) which does not exist,yes,,False
+da73e46c55d0,A:stale_or_slip_cfr,6275,GENUINE_DEFECT,,GENUINE_DEFECT,,D1,cosmetic,Definition points to 10 CFR 1045.21 which DOE removed when it reorganized part 1045 in 2019,yes,,False
+5b63f6b5ed83,B:capital asset renumbering,39,RESOLVED_BY_RULE,R10,GENUINE_DEFECT,,D1,cosmetic,Regulation cites 1221(1) redesignated 1221(a)(1) in 1999 with no references clause (see open question),no,,True
+42dd0b4815a1,B:capital asset renumbering,39,RESOLVED_BY_RULE,R10,GENUINE_DEFECT,,D1,cosmetic,Current regulation (amended after 2017) cites 1221(1) redesignated 1221(a)(1) in 1999 with no references clause (see open question),no,,True
+73240faf03e6,A:stale_reserved_part,319,GENUINE_DEFECT,,RESOLVED_BY_RULE,R5,,,The rule's own words or successor regulation redirect the reference; USDA's NEPA rules now sit in 7 CFR part 1b (medium),no,,False
+641016c3e0a7,B:capital asset renumbering,39,RESOLVED_BY_RULE,R10,GENUINE_DEFECT,,D1,cosmetic,Regulation cites 1221(1) redesignated 1221(a)(1) in 1999 with no references clause (see open question),no,,True
+9c84f80846d0,A:stale_reserved_part,319,GENUINE_DEFECT,,GENUINE_DEFECT,,D1,cosmetic,Appendix list of references names 23 CFR part 633 Required Contract Provisions which has no sections now,yes,,False
+a4d836df90b4,B:capital asset renumbering,39,RESOLVED_BY_RULE,R10,GENUINE_DEFECT,,D1,cosmetic,Regulation cites 1221(1) redesignated 1221(a)(1) in 1999 with no references clause (see open question),no,,True
+2fd297bbec56,A:no_such_paragraph_cfr,1215,GENUINE_DEFECT,,GENUINE_DEFECT,,D1,cosmetic,303.6(b) has no paragraph (4); good cause cross-reference slip,yes,,False
+8ba27ae09883,A:editorial_move,295,RESOLVED_BY_RULE,R9,GENUINE_DEFECT,,D1,cosmetic,Cargo Preference Act (Pub. L. 664) was 46 U.S.C. App. 1241(b) not 43 U.S.C. (now 46 U.S.C. 55305); wrong-title slip; the Pub. L. lets a reader find it,no,,False
+7bd4b0caa509,A:stale_reserved_cfr,562,GENUINE_DEFECT,,GENUINE_DEFECT,,D1,cosmetic,Sample-assembly rule points to reserved 205.55-5(a),yes,,False
+54ef31b5a67a,B:edition change,15,TEXT_MISMATCH,,TEXT_MISMATCH,,,,Citing section 42 CFR 136a.12 is not in the eCFR of 2026-12-11,yes,,False
+97e9ee30229d,A:deeming_clause_redesignation,72,RESOLVED_BY_RULE,R5,RESOLVED_BY_RULE,R5,,,14 U.S.C. 89 redesignated 522 by Pub. L. 115-282; s123(b)(1) covers references in other law,yes,yes,False
+85ba2bc7fc7c,A:stale_reserved_cfr,562,GENUINE_DEFECT,,GENUINE_DEFECT,,D1,cosmetic,FAR clause exception points to 29 CFR 5.16 reserved in 2023; the main rule still operates,yes,,False
+7e267812b866,A:stale_successor,445,GENUINE_DEFECT,,MISREAD,,,,The authority note reads 15 U.S.C. 2064 then 86 Stat. 1221; 86 is a Statutes at Large volume not 15 U.S.C. 86,no,,False
+36a31e2ffe32,A:no_such_section_slip,1632,GENUINE_DEFECT,,GENUINE_DEFECT,,D1,cosmetic,Loan table cites 10 U.S.C. 2544 renumbered 2554 by Pub. L. 106-398 in 2000; no references clause found,yes,,False
+a2968c4878bb,A:no_such_subdivision,2407,GENUINE_DEFECT,,GENUINE_DEFECT,,D1,cosmetic,247d-7e(c)(5)(B) has no clause (v); cross-reference slip,yes,,False
+a5a0dc9fc7fe,A:stale_or_slip_cfr,6275,GENUINE_DEFECT,,GENUINE_DEFECT,,D1,material,Award rule conditions rejection and forfeiture on 3120.62(b)/(c) which do not exist after the 2024 renumbering (payment rules now 3120.52),yes,,False
+b5575ed8fcee,A:deeming_clause_redesignation,72,RESOLVED_BY_RULE,R5,RESOLVED_BY_RULE,R5,,,14 U.S.C. 148 redesignated by Pub. L. 115-282; s123(b)(1) deems references in regulations to refer to the redesignated section,yes,yes,False
+68f57fd16588,A:deeming_clause,388,RESOLVED_BY_RULE,R5,RESOLVED_BY_RULE,R5,,,Old 31 U.S.C. 665 restated in 31 U.S.C. 1341 etc. by Pub. L. 97-258 whose s4(b) covers references in regulations,yes,yes,False
+8f47954a00bd,merge:bugfix: revision-notes map,55,RESOLVED_BY_RULE,R5,RESOLVED_BY_RULE,R5,,,R.S. 4551 (old 46 U.S.C. 643) restated in title 46 by Pub. L. 98-89 whose references clause covers regulations,yes,yes,False
+3718c0dd346e,A:stale_or_slip_cfr,6275,GENUINE_DEFECT,,GENUINE_DEFECT,,D1,cosmetic,No 1.663-1; separate share rules are at 1.663(c)-1 et seq.; slip,yes,,False
+f62dd892e502,B:featured drafting slip,2,GENUINE_DEFECT,,GENUINE_DEFECT,,D1,cosmetic,Appendix L (b)(3) defines Loan Period 3 by the life expectancy figure in Loan Period 3; (b)(4) shows Loan Period 2 is meant,yes,,False
+547d1682056c,A:stale_presidential_or_pl,522,GENUINE_DEFECT,,UNKNOWN,,,,No local text of the 2020 memorandum,n/a,,False
+04cc8ff90bb0,A:stale_reserved_part,319,GENUINE_DEFECT,,GENUINE_DEFECT,,D1,material,Loans must comply with environmental review requirements in 7 CFR part 1970 which has no sections; no successor wording here,yes,,False
+f044f05f1ec2,A:stale_successor,445,GENUINE_DEFECT,,MISREAD,,,,42 U.S.C. 620 et seq. designates part B of title IV SSA which still exists from 621; the first section's repeal does not break the range (medium; no local citing text),no,,False
+a617f3437fb2,A:stale_reserved_part,319,GENUINE_DEFECT,,GENUINE_DEFECT,,D1,cosmetic,Application completeness rule cites 10 CFR part 600 removed when DOE moved to 2 CFR part 910,yes,,False
+1bc2875430d0,merge:bugfix: revision-notes map,55,RESOLVED_BY_RULE,R5,RESOLVED_BY_RULE,R5,,,Federal Boat Safety Act provisions (old 46 U.S.C. 1467) restated by Pub. L. 98-89 whose references clause covers regulations,yes,yes,False
+c57bc504055e,merge:bugfix: title 10 redesignation keyed to amending law,34,RESOLVED_BY_RULE,R5,RESOLVED_BY_RULE,R5,,,2358 renumbered 4001 by Pub. L. 116-283; s1883(b)(1) covers references in other law,yes,yes,False
+c010656ea2a0,A:stale_reserved_part,319,GENUINE_DEFECT,,RESOLVED_BY_RULE,R5,,,The rule's own words or its successor regulation redirect the reference to USDA's 7 CFR part 1b (medium),no,,False
+99dc6ad137d5,A:omitted_but_law_stands,53,RESOLVED_BY_RULE,R8,RESOLVED_BY_RULE,R8,,,Names Pub. L. 96-420 s9 (94 Stat. 1795); omitted from the Code as special; law stands,yes,yes,False
+e57b066df080,merge:bugfix: revision-notes map,55,RESOLVED_BY_RULE,R5,GENUINE_DEFECT,,D1,cosmetic,Small Business Act 8(a) is 15 U.S.C. 637(a) not 5 U.S.C.; typo with the Act named,no,,False
+00b215b1ac0f,A:stale_reserved_part,319,GENUINE_DEFECT,,GENUINE_DEFECT,,D1,cosmetic,Exception points to subpart A of part 1943 which has no sections; other listed exceptions still resolve,yes,,False
+f29c58546e42,A:stale_no_successor,2131,GENUINE_DEFECT,,GENUINE_DEFECT,,D1,cosmetic,4224 applies sections 1196 (repealed 1955) and 4223; OLRC flags it,yes,,False
+364ca17121a2,A:stale_or_slip_cfr,6275,GENUINE_DEFECT,,GENUINE_DEFECT,,D1,cosmetic,1 CFR part 5l is a typo for part 51,yes,,False
+2956712804e1,A:deeming_clause,388,RESOLVED_BY_RULE,R5,RESOLVED_BY_RULE,R5,,,41 U.S.C. 405 restated in title 41 (1122) by Pub. L. 111-350 whose references clause covers references in other law,yes,yes,False
+5e9e9e4afcc0,A:no_such_subdivision,2407,GENUINE_DEFECT,,GENUINE_DEFECT,,D1,cosmetic,Crime Victims Fund still cites 18 U.S.C. 3671(c)(2); that special-forfeiture section was renumbered 3681 and 3671 is now a different section; no references clause,yes,,False
+2f9fc024ea5c,A:editorial_move,295,RESOLVED_BY_RULE,R9,GENUINE_DEFECT,,D1,cosmetic,One-stop partner list includes Second Chance Act s212 programs; s212 (later 34 U.S.C. 60532) repealed by Pub. L. 115-391 in 2018; the statute's own list has the same stale entry,no,,False
+e02978bc2a0c,A:no_such_section_slip,1632,GENUINE_DEFECT,,GENUINE_DEFECT,,D4,cosmetic,Health systems agency is defined by designation under 300l-4 which was repealed in 1986; the definition no longer picks out anything,yes,,False
+5ce7a51f9fff,A:no_such_section_slip,1632,GENUINE_DEFECT,,UNKNOWN,,,,No local text of Pub. L. 102-375 s212(g),n/a,,False
+16c521afedcc,A:omitted_but_law_stands,53,RESOLVED_BY_RULE,R8,RESOLVED_BY_RULE,R8,,,Pub. L. 93-531 s11 omitted from the Code as special and not general; still law,yes,yes,False
+2ad07e1490ba,A:editorial_move,295,RESOLVED_BY_RULE,R9,RESOLVED_BY_RULE,R9,,,7 U.S.C. 4a editorially reclassified into 7 U.S.C. 2(a)(2)-(11) (OLRC codification note),yes,yes,False
+9f6a54a19a12,B:historical tax version,95,RESOLVED_BY_RULE,R6,RESOLVED_BY_RULE,R6,,,46(f) normalization rules continue for pre-1991 property under 50(d)(2),yes,yes,False
+dc0f55fe5b4c,A:editorial_move,295,RESOLVED_BY_RULE,R9,RESOLVED_BY_RULE,R9,,,7 U.S.C. 4a editorially reclassified into 7 U.S.C. 2(a) (OLRC codification note),yes,yes,False
+a1c3ce815ace,A:no_such_paragraph_cfr,1215,GENUINE_DEFECT,,RESOLVED_BY_RULE,R6,,,Records a 2012 clean-data determination made under 51.1004(c) as then in force; the relocation to 51.1015 in 2016 does not undo it (medium),no,,False
+5582cfe45542,A:stale_reserved_cfr,562,GENUINE_DEFECT,,GENUINE_DEFECT,,D1,material,The Authority's review must follow 2423.29(a) which is reserved; the procedure it borrows is gone,yes,,False
+9387182e80ff,A:editorial_move,295,RESOLVED_BY_RULE,R9,RESOLVED_BY_RULE,R5,,,NHPA named; restated in title 54 by Pub. L. 113-287 whose references clause covers references in regulations,yes,no,False
+ba46979da5f0,merge:bugfix: revision-notes map,55,RESOLVED_BY_RULE,R5,RESOLVED_BY_RULE,R5,,,Seamen's Act s12 (old 46 U.S.C. 601) restated in title 46 by Pub. L. 98-89 whose references clause covers regulations,yes,yes,False
+05d8e426d78c,A:stale_successor,445,GENUINE_DEFECT,,GENUINE_DEFECT,,D1,cosmetic,Authority cites 10 U.S.C. 133 repealed effective 2018,yes,,False
+0f096d06905a,A:no_such_section_slip,1632,GENUINE_DEFECT,,RESOLVED_BY_RULE,R5,,,Old 31 U.S.C. 483a (cited as 483(a)) restated as 31 U.S.C. 9701 by Pub. L. 97-258 whose s4(b) covers references in regulations,no,,False
+930f02b12344,B:edition change,15,TEXT_MISMATCH,,TEXT_MISMATCH,,,,Citing section 42 CFR 136a.56 is not in the eCFR of 2026-12-11,yes,,False
+0d21e20cf57f,B:partnership transition,2,RESOLVED_BY_RULE,R6,RESOLVED_BY_RULE,R6,,,Applies only to technical terminations in taxable years beginning before 2018 when 708(b)(1)(B) was in force,yes,yes,False
+38b817b77db9,A:deeming_clause_redesignation,72,RESOLVED_BY_RULE,R5,RESOLVED_BY_RULE,R5,,,14 U.S.C. 641 redesignated by Pub. L. 115-282; s123(b)(1) covers references in regulations,yes,yes,False
+8bf89b18c627,A:stale_reserved_part,319,GENUINE_DEFECT,,GENUINE_DEFECT,,D1,material,Exhibit J says 7 CFR part 1970 applies to manufactured-home sites; part 1970 has no sections and no successor wording here,yes,,False
+092c6a62879e,B:capital asset renumbering,39,RESOLVED_BY_RULE,R10,GENUINE_DEFECT,,D1,cosmetic,Regulation cites 1221(3) redesignated 1221(a)(3) in 1999 with no references clause (see open question),no,,True
+4a2016197378,A:no_such_section_slip,1632,GENUINE_DEFECT,,RESOLVED_BY_RULE,R6,,,Section is confined to fiscal year 1994 funding,no,,False
+714ad8fe87d9,B:historical tax version,95,RESOLVED_BY_RULE,R6,RESOLVED_BY_RULE,R6,,,1975 public-utility elections under 46(f) for the Tax Reduction Act of 1975 credit,yes,yes,False
+4f75c64588bb,A:no_such_section_slip,1632,GENUINE_DEFECT,,UNKNOWN,,,,No local text of the 2013 Federal Register paragraph,n/a,,False
+3b17e3613efd,A:deeming_clause,388,RESOLVED_BY_RULE,R5,GENUINE_DEFECT,,D1,cosmetic,Single Audit Act is 31 U.S.C. chapter 75 not section 75; the Act is named,no,,False
+8a8f96e11ecf,A:deeming_clause_redesignation,72,RESOLVED_BY_RULE,R5,RESOLVED_BY_RULE,R5,,,14 U.S.C. 360 redesignated by Pub. L. 115-282; s123(b)(1) covers references in regulations,yes,yes,False
+5dd59c8ffc9e,A:stale_presidential_or_pl,522,GENUINE_DEFECT,,UNKNOWN,,,,No local text of the 2022 Federal Register paragraph; whether it relies on revoked E.O. 13892 or mentions it historically is unknown,n/a,,False
+6101e40efdf8,A:no_such_paragraph_cfr,1215,GENUINE_DEFECT,,UNKNOWN,,,,2003 Federal Register document; whether 903.2(d)(1) existed then needs the 2003 CFR,n/a,,False
+85ba8f709ada,A:editorial_move,295,RESOLVED_BY_RULE,R9,RESOLVED_BY_RULE,R8,,,Act of March 3 1891 s15 (Annette Islands Reserve) omitted from the Code but still law (medium),yes,no,False
+9dedbdd25e6c,A:stale_presidential_or_pl,522,GENUINE_DEFECT,,MISREAD,,,,2020 Federal Register document; E.O. 13891 was in force until 2021,no,,False
+c69c9b7c11a3,A:editorial_move,295,RESOLVED_BY_RULE,R9,MISREAD,,,,2013 Federal Register document; FECA was classified at 2 U.S.C. 437f until the 2014 editorial move to title 52,no,,False
+027e94a9866f,merge:bugfix: title 10 redesignation keyed to amending law,34,RESOLVED_BY_RULE,R5,RESOLVED_BY_RULE,R5,,,2361 renumbered 4141 by Pub. L. 116-283; s1883(b)(1) covers references in other law,yes,yes,False
+96289a567071,A:omitted_but_law_stands,53,RESOLVED_BY_RULE,R8,RESOLVED_BY_RULE,R8,,,Pub. L. 93-531 ss13-14 omitted from the Code as special; still law,yes,yes,False
+bd4921e4c5ef,A:deeming_clause_redesignation,72,RESOLVED_BY_RULE,R5,RESOLVED_BY_RULE,R5,,,14 U.S.C. 491 redesignated by Pub. L. 115-282; s123(b)(1) covers references in other law,yes,yes,False
+fdbcdd5156aa,A:stale_presidential_or_pl,522,GENUINE_DEFECT,,UNKNOWN,,,,No local text of E.O. 13677 sec. 4(a),n/a,,False
+10e3a84448be,A:official_compiler_so_in_original,1167,GENUINE_DEFECT,,GENUINE_DEFECT,,D1,cosmetic,OLRC: so in original; subparagraph (A) with no (B); designation slip,yes,,False
+e9e4502d3def,merge:bugfix: revision-notes map,55,RESOLVED_BY_RULE,R5,RESOLVED_BY_RULE,R5,,,Space Act s203(c)(9) named; restated in 51 U.S.C. 20113 by Pub. L. 111-314 whose references clause covers regulations,yes,yes,False
+8c7d48b472f9,B:historical tax version,95,RESOLVED_BY_RULE,R6,RESOLVED_BY_RULE,R6,,,Worked example for 1975-76 under the pre-1990 credit; reg governs the additional one-percent credit regime,yes,yes,False
+44d102cffd52,A:editorial_move,295,RESOLVED_BY_RULE,R9,RESOLVED_BY_RULE,R9,,,Names part C of title IV of the Higher Education Act correctly; only the Code parenthetical moved (now 20 U.S.C. 1087-51) per OLRC note,yes,yes,False
+e572bc3eb513,A:official_compiler_so_in_original,1167,GENUINE_DEFECT,,GENUINE_DEFECT,,D1,cosmetic,OLRC: so in original; clause (i) of subparagraph (B) says notwithstanding subparagraphs (A) and (B) i.e. itself,yes,,False
+6d515a27eb2e,A:omitted_but_law_stands,53,RESOLVED_BY_RULE,R8,RESOLVED_BY_RULE,R8,,,Names s30 of the Settlement Act; omitted from the Code as special; still law,yes,yes,False
+44f86f5423de,A:stale_or_slip_cfr,6275,GENUINE_DEFECT,,GENUINE_DEFECT,,D1,cosmetic,Applies section 501 procedures as established in 29 CFR part 1613 which EEOC replaced with part 1614 in 1992,yes,,False
+205e9ac8d5b4,A:words_not_in_current_text,2,TEXT_MISMATCH,,GENUINE_DEFECT,,D1,cosmetic,Introduction lists 742.10 which is now reserved,no,,False
+b2836ec941da,A:no_such_paragraph_cfr,1215,GENUINE_DEFECT,,GENUINE_DEFECT,,D1,cosmetic,Election list cites 1.732-2(d)(3)(iv); 1.732-2 has no paragraph (d),yes,,False
+8d4e83c30e2d,merge:bugfix: title 10 redesignation keyed to amending law,34,RESOLVED_BY_RULE,R5,RESOLVED_BY_RULE,R5,,,2371b renumbered 4022 by Pub. L. 116-283; s1883(b)(1) covers references in other law,yes,yes,False
+79acb3b6a4a9,A:deeming_clause,388,RESOLVED_BY_RULE,R5,RESOLVED_BY_RULE,R5,,,Old 40 U.S.C. 486(b) restated as 40 U.S.C. 121(b) by Pub. L. 107-217 whose s5(c) covers references in other law (medium: the citing law post-dates the restatement),yes,yes,False
+3d5c09b264c2,B:featured drafting slip,2,GENUINE_DEFECT,,GENUINE_DEFECT,,D1,material,Paragraph (d) applies to a child to whom paragraph (d) does not apply; the scope of the pediatrician rule is circular,yes,,False
+7adda0b2795f,A:official_compiler_so_in_original,1167,GENUINE_DEFECT,,GENUINE_DEFECT,,D1,cosmetic,OLRC: so in original; title 28 intended,yes,,False
+af48b90257bc,A:stale_or_slip_cfr,6275,GENUINE_DEFECT,,GENUINE_DEFECT,,D1,cosmetic,Cites IRS part 275 (26 CFR part 275) which moved to ATF and then to 27 CFR part 41; no redirect,yes,,False
+a65b54f93d95,A:no_such_subdivision,2407,GENUINE_DEFECT,,MISREAD,,,,Lower-case (b) is a case typo for Exemption 7(B) which the same sentence names; the reference resolves,no,,False
+5d21be47bd10,B:historical tax version,95,RESOLVED_BY_RULE,R6,RESOLVED_BY_RULE,R6,,,Section expressly reflects 46(f) as of the 1975 Act; 50(d)(2) keeps 46(f) for pre-1991 property,yes,yes,False
+8101b4334435,A:deeming_clause_redesignation,72,RESOLVED_BY_RULE,R5,RESOLVED_BY_RULE,R5,,,14 U.S.C. 367 redesignated by Pub. L. 115-282; s123(b)(1) covers references in regulations,yes,yes,False
+01d23ec4ce3a,merge:bugfix: revision-notes map,55,RESOLVED_BY_RULE,R5,GENUINE_DEFECT,,D1,cosmetic,5 U.S.C. 53 subchapter II means chapter 53; formatting slip with clear intent,no,,False
+2b5c82e010e0,A:no_such_section_slip,1632,GENUINE_DEFECT,,RESOLVED_BY_RULE,R5,,,Names the Act of August 25 1916; restated in title 54 by Pub. L. 113-287 whose references clause covers references in other law,no,,False
+3e477fe80291,B:historical tax version,95,RESOLVED_BY_RULE,R6,RESOLVED_BY_RULE,R6,,,1972 flow-through elections under 46(f)(3) for the 1975 Act credit,yes,yes,False
+c2e600611d2c,A:official_compiler_so_in_original,1167,GENUINE_DEFECT,,GENUINE_DEFECT,,D1,cosmetic,OLRC: so in original; (II) intended,yes,,False
+956813ad3710,A:no_such_section_slip,1632,GENUINE_DEFECT,,RESOLVED_BY_RULE,R6,,,Transitional rule for shipments in transit when the statute became effective; confined to that period (medium),no,,False
+1c131a4785fb,B:edition change,15,TEXT_MISMATCH,,TEXT_MISMATCH,,,,Citing section 42 CFR 136a.53 is not in the eCFR of 2026-12-11,yes,,False
+3fe75f685bdb,A:no_such_paragraph_cfr,1215,GENUINE_DEFECT,,GENUINE_DEFECT,,D1,cosmetic,Routine use definition cited at 2.46(j) moved to 2.221; 2.46 is now the fee-waiver section,yes,,False
+42f9285c7ac5,A:deeming_clause_redesignation,72,RESOLVED_BY_RULE,R5,RESOLVED_BY_RULE,R5,,,14 U.S.C. 491 redesignated by Pub. L. 115-282; s123(b)(1) covers references in regulations,yes,yes,False
+3feffa404a63,A:stale_reserved_cfr,562,GENUINE_DEFECT,,GENUINE_DEFECT,,D4,cosmetic,Control is defined by the meaning in 48 CFR 19.101 which is reserved; the borrowed definition no longer exists there (the listed means of control remain),yes,,False
+24b32552a673,A:stale_reserved_cfr,562,GENUINE_DEFECT,,GENUINE_DEFECT,,D1,material,Financial-responsibility standards for servicers are borrowed from 668.15(b) which is reserved,yes,,False
+ca602155cb92,A:stale_successor,445,GENUINE_DEFECT,,GENUINE_DEFECT,,D1,cosmetic,Delegation cites 16 U.S.C. 2005b repealed in 2002 (successor program at 3839bb),yes,,False
+5d915709935c,A:stale_reserved_cfr,562,GENUINE_DEFECT,,RESOLVED_BY_RULE,R6,,,Effective-date rule for the 1979 TTHM standard; operates only for the dates it names,no,,False
+219d2a1e5460,merge:bugfix: revision-notes map,55,RESOLVED_BY_RULE,R5,RESOLVED_BY_RULE,R5,,,Old 46 U.S.C. 683 restated in title 46 by Pub. L. 98-89 whose references clause covers regulations,yes,yes,False
+63d21e6f5299,A:stale_presidential_or_pl,522,GENUINE_DEFECT,,MISREAD,,,,2020 Federal Register document; E.O. 13891 was in force until 2021,no,,False
+dbd2305eb163,B:capital asset renumbering,39,RESOLVED_BY_RULE,R10,GENUINE_DEFECT,,D1,cosmetic,Regulation cites 1221(1) redesignated 1221(a)(1) in 1999 with no references clause (see open question),no,,True
+f039f90f00c2,A:official_compiler_so_in_original,1167,GENUINE_DEFECT,,GENUINE_DEFECT,,D1,cosmetic,OLRC: so in original; wording slip,yes,,False
+c1b1b7e4a2ec,A:deeming_clause,388,RESOLVED_BY_RULE,R5,RESOLVED_BY_RULE,R5,,,49 U.S.C. 1655 restated in title 49 by Pub. L. 97-449 whose s6(b) covers references in regulations,yes,yes,False
+0ecf78ab1330,A:deeming_clause_redesignation,72,RESOLVED_BY_RULE,R5,RESOLVED_BY_RULE,R5,,,14 U.S.C. 89 redesignated 522 by Pub. L. 115-282; s123(b)(1) covers references in other law,yes,yes,False
+630e705a4658,A:deeming_clause_redesignation,72,RESOLVED_BY_RULE,R5,RESOLVED_BY_RULE,R5,,,2377 renumbered 3453 by Pub. L. 116-283; s1883(b)(1) covers references in other law,yes,yes,False
+c85cb157f8e6,A:omitted_but_law_stands,53,RESOLVED_BY_RULE,R8,RESOLVED_BY_RULE,R8,,,Names Pub. L. 93-531 s15(c); omitted from the Code as special; still law,yes,yes,False
+4bb1868dd793,A:stale_no_successor,2131,GENUINE_DEFECT,,RESOLVED_BY_RULE,R6,,,Refers to housing materials that have been made available under 1572 when it was in force; describes past acts (medium),no,,False
+6be800802740,A:read_genuine_slip,1,GENUINE_DEFECT,,UNKNOWN,,,,No local text of the 2016 Federal Register paragraph (current 232.5 has the provision at (b)(2)(i)(B)),n/a,,False
+f22df04d870b,B:capital asset renumbering,39,RESOLVED_BY_RULE,R10,GENUINE_DEFECT,,D1,cosmetic,Regulation cites 1221(1) redesignated 1221(a)(1) in 1999 with no references clause (see open question),no,,True
+4dba45f148e9,A:stale_no_successor,2131,GENUINE_DEFECT,,GENUINE_DEFECT,,D3,cosmetic,Trust fund amounts are available to carry out 44510 which was repealed in 2024; nothing left to fund,yes,,False
+effe14b32dc9,A:omitted_but_law_stands,53,RESOLVED_BY_RULE,R8,RESOLVED_BY_RULE,R8,,,Names the Puyallup Tribe of Indians Settlement Act of 1989; its findings section is omitted from the Code but the Act stands,yes,yes,False
+31160ad8107f,B:capital asset renumbering,39,RESOLVED_BY_RULE,R10,GENUINE_DEFECT,,D1,cosmetic,Regulation cites 1221(2) redesignated 1221(a)(2) in 1999 with no references clause (see open question),no,,True
+46751f059cd0,A:read_genuine_definition_ref,1,GENUINE_DEFECT,,GENUINE_DEFECT,,D4,cosmetic,Section 5103 does not define major acquisition program; the definition is in 14 U.S.C. 1171(7),yes,,False
+97b18659a7ec,A:no_such_section_slip,1632,GENUINE_DEFECT,,UNKNOWN,,,,No local text of the 2010 Federal Register paragraph,n/a,,False
+f0d06de89297,A:stale_or_slip_cfr,6275,GENUINE_DEFECT,,GENUINE_DEFECT,,D1,cosmetic,Exemption from red-dye rules in 80.520(b)(2) which was removed in 2020; the exemption now points to nothing,yes,,False
+efa29e2b040d,A:no_such_section_slip,1632,GENUINE_DEFECT,,GENUINE_DEFECT,,D1,cosmetic,Authority cites ESEA sections (7938 8801) that left the Code in the 2002 and 2015 reorganizations,yes,,False
+018b93be0e77,A:stale_presidential_or_pl,522,GENUINE_DEFECT,,MISREAD,,,,2022 Federal Register document; E.O. 14009 was in force until 2025,no,,False
+4e0fef41c55c,A:no_such_section_slip,1632,GENUINE_DEFECT,,RESOLVED_BY_RULE,R5,,,Merchant Marine Act 1936 s805(a) named; restated in title 46 by Pub. L. 109-304 whose references clause covers regulations (medium),no,,False
+38e07badbe6b,B:amendment cited as parent,11,TEXT_MISMATCH,,GENUINE_DEFECT,,D1,cosmetic,Inserted subsection (e) says section (c)(1) for subsection (c)(1); slip with clear intent,no,,False
+f06abb478c50,B:edition change,15,TEXT_MISMATCH,,TEXT_MISMATCH,,,,Citing section 42 CFR 136a.15 is not in the eCFR of 2026-12-11,yes,,False
+6c1d363693dc,A:stale_reserved_cfr,562,GENUINE_DEFECT,,MISREAD,,,,Range 22.201 through 22.227 still covers live sections; a reserved endpoint does not break it,no,,False
+18c848c9c52e,A:editorial_move,295,RESOLVED_BY_RULE,R9,RESOLVED_BY_RULE,R9,,,Names part C of title IV of the Higher Education Act correctly; only the Code parenthetical moved (20 U.S.C. 1087-51),yes,yes,False
+f35604bc9ff0,A:no_such_section_slip,1632,GENUINE_DEFECT,,RESOLVED_BY_RULE,R9,,,Names Pub. L. 104-52; the Act's note moved with the 2002 restatement of 40 U.S.C. 486 (editorial placement of a note),no,,False
+641a76d52210,B:capital asset renumbering,39,RESOLVED_BY_RULE,R10,RESOLVED_BY_RULE,R6,,,Expressly refers to property to which 1221(3) applied before its amendment by the Tax Reform Act of 1969,yes,no,False
+ce42006824d8,B:amendment cited as parent,11,TEXT_MISMATCH,,GENUINE_DEFECT,,D1,cosmetic,PTFA s702(a)(2)(B) as amended (12 U.S.C. 5220 note) says 90 day notice under subsection (1) where (2)(A) says paragraph (1); slip with clear intent,no,,False
+7386451f8242,merge:bugfix: title 10 redesignation keyed to amending law,34,RESOLVED_BY_RULE,R5,RESOLVED_BY_RULE,R5,,,2374 renumbered 4024 by Pub. L. 116-283; s1883(b)(1) covers references in regulations,yes,yes,False
+ac4e87afc4a8,A:no_such_paragraph_cfr,1215,GENUINE_DEFECT,,GENUINE_DEFECT,,D1,material,Entitlement to reemployment rights and benefits provided in 349.3(e) which does not exist; 349.3 has (a)-(c),yes,,False
+68b49ebe774a,B:edition change,15,TEXT_MISMATCH,,TEXT_MISMATCH,,,,Citing section 42 CFR 136a.42 is not in the eCFR of 2026-12-11,yes,,False
+59bebe6d0b3b,A:deeming_clause_statute,60,RESOLVED_BY_RULE,R5,RESOLVED_BY_RULE,R5,,,29 U.S.C. 3361(a) deems references in Federal law to WIA provisions to refer to WIOA,yes,yes,False
+0062646c955e,A:no_such_paragraph_cfr,1215,GENUINE_DEFECT,,GENUINE_DEFECT,,D1,cosmetic,416.1160(a)(3) has no (ii)(C); deeming exception moved; slip,yes,,False
+b7e3445dafa3,B:capital asset renumbering,39,RESOLVED_BY_RULE,R10,GENUINE_DEFECT,,D1,cosmetic,Regulation cites 1221(1) redesignated 1221(a)(1) in 1999 with no references clause (see open question),no,,True
+458c097f7a2b,A:editorial_move,295,RESOLVED_BY_RULE,R9,RESOLVED_BY_RULE,R9,,,Names HEA s441(c) correctly; only the Code parenthetical moved (20 U.S.C. 1087-51(c)),yes,yes,False
+32a72eaf1234,B:edition change,15,TEXT_MISMATCH,,TEXT_MISMATCH,,,,Citing section 42 CFR 136a.34 is not in the eCFR of 2026-12-11,yes,,False
+b8b7ef099735,A:omitted_but_law_stands,53,RESOLVED_BY_RULE,R8,RESOLVED_BY_RULE,R8,,,Names Pub. L. 96-420 s9(c); omitted from the Code as special; still law,yes,yes,False
+3fdba58f4a78,A:stale_reserved_cfr,562,GENUINE_DEFECT,,GENUINE_DEFECT,,D1,cosmetic,Purpose-specific restrictions list includes reserved 216.42; the other sections still resolve,yes,,False
+bb9e9eed8c4b,A:omitted_but_law_stands,53,RESOLVED_BY_RULE,R8,RESOLVED_BY_RULE,R8,,,Names the Reindeer Act of 1937 (50 Stat. 900); its purpose section is omitted from the Code but the Act stands,yes,yes,False
+eecdde44d206,B:capital asset renumbering,39,RESOLVED_BY_RULE,R10,GENUINE_DEFECT,,D1,cosmetic,Regulation cites 1221(1) redesignated 1221(a)(1) in 1999 with no references clause (see open question),no,,True
+a5fdad55ee40,B:edition change,15,TEXT_MISMATCH,,TEXT_MISMATCH,,,,Citing section 42 CFR 136a.33 is not in the eCFR of 2026-12-11,yes,,False
+ce5e48481409,A:deeming_clause,388,RESOLVED_BY_RULE,R5,RESOLVED_BY_RULE,R5,,,49 U.S.C. 1655 restated by Pub. L. 97-449 whose s6(b) covers references in regulations,yes,yes,False
+9a40ee89ef40,A:official_compiler_so_in_original,1167,GENUINE_DEFECT,,GENUINE_DEFECT,,D1,cosmetic,OLRC: so in original; subsection intended,yes,,False
+7173d070b470,A:official_compiler_so_in_original,1167,GENUINE_DEFECT,,GENUINE_DEFECT,,D1,cosmetic,OLRC: so in original; paragraph intended,yes,,False
+1cf18f89992a,A:stale_or_slip_cfr,6275,GENUINE_DEFECT,,RESOLVED_BY_RULE,R5,,,8 CFR 3.0 redirects: EOIR regulations formerly in part 3 are located in part 1003 (3.14 is now 1003.14) (medium),no,,False
+846b69bc160a,A:deeming_clause_statute,60,RESOLVED_BY_RULE,R5,RESOLVED_BY_RULE,R5,,,29 U.S.C. 3361(a) (WIA to WIOA references) (medium: reach to regulations),yes,yes,False
+b81409592324,A:omitted_but_law_stands,53,RESOLVED_BY_RULE,R8,RESOLVED_BY_RULE,R8,,,Navajo Community College Act named; omitted from the Code as special; still law,yes,yes,False
+cdeb60a67d47,A:stale_presidential_or_pl,522,GENUINE_DEFECT,,MISREAD,,,,2002 Federal Register guidance; E.O. 13166 was in force until 2025,no,,False
+af00e8580e7f,A:no_such_paragraph_cfr,1215,GENUINE_DEFECT,,RESOLVED_BY_RULE,R6,,,Records a 2010 clean-data determination made under 51.1004(c) as then in force (medium),no,,False
+93f3b59c1330,A:stale_successor,445,GENUINE_DEFECT,,RESOLVED_BY_RULE,R6,,,Demonstration provision with an 18-month report; abatement qualified for 1437l modernization assistance during the demonstration when 1437l was in force (medium),no,,False
+1ee1ed2fdeac,B:historical tax version,95,RESOLVED_BY_RULE,R6,RESOLVED_BY_RULE,R6,,,1975 public-utility elections under 46(f) for the Tax Reduction Act credit,yes,yes,False
+6e5aba965cf9,A:no_such_subdivision,2407,GENUINE_DEFECT,,RESOLVED_BY_RULE,R6,,,Coordination rule for the 2010 payroll-tax forgiveness of 3111(d); operates only for wages in that window (medium),no,,False
+e2fe337b31f5,merge:bugfix: title 10 redesignation keyed to amending law,34,RESOLVED_BY_RULE,R5,GENUINE_DEFECT,,D1,material,Borrows the requirements for prototype projects under s845 of the FY1994 NDAA which Pub. L. 114-92 repealed in 2015 (OLRC note); only an adoption-by-reference reading would save it,no,,False
+1210281e803f,A:stale_successor,445,GENUINE_DEFECT,,RESOLVED_BY_RULE,R6,,,Transfer provision describes the Capitol Guide Service as established under 2166 at the 2008 transfer date; same Act repealed 2166,no,,False
+826f6180e187,merge:bugfix: title 10 redesignation keyed to amending law,34,RESOLVED_BY_RULE,R5,RESOLVED_BY_RULE,R5,,,2367 renumbered 4126 by Pub. L. 116-283; s1883(b)(1) covers references in other law,yes,yes,False
+4658b53f7613,A:no_such_section_slip,1632,GENUINE_DEFECT,,UNKNOWN,,,,No local text of the 2009 Federal Register paragraph,n/a,,False
+e6d64586e99c,A:editorial_move,295,RESOLVED_BY_RULE,R9,RESOLVED_BY_RULE,R9,,,50 U.S.C. 191 (Magnuson Act s1) editorially moved to 46 U.S.C. 70051; the powers it confers are unchanged (medium),yes,yes,False
+f14a6f8c684a,B:capital asset renumbering,39,RESOLVED_BY_RULE,R10,RESOLVED_BY_RULE,R6,,,Rule governs gain on property held on Dec. 31 1958 under the 1959 life-insurance regime of old 817(b); confined to that regime,yes,no,False
+b9d4a916a48a,A:no_such_paragraph_cfr,1215,GENUINE_DEFECT,,GENUINE_DEFECT,,D1,cosmetic,Dates the 213.3402(c) reference to the 2025 edition but not the 315.713(a)(3) reference which no longer exists; slip (medium),yes,,False
+0b72cd82ac84,A:stale_reserved_part,319,GENUINE_DEFECT,,GENUINE_DEFECT,,D1,cosmetic,List of applicable regulations includes 7 CFR part 3407 which has no sections,yes,,False
+5844ba35ac68,B:amendment cited as parent,11,TEXT_MISMATCH,,GENUINE_DEFECT,,D4,material,Routine defense sensitive support has the meaning given elsewhere in the FY2025 NDAA but the Act defines it nowhere; the term controls the quarterly-notice option,no,,False
+f9970259b898,A:deeming_clause_redesignation,72,RESOLVED_BY_RULE,R5,RESOLVED_BY_RULE,R5,,,2446a renumbered 4401 by Pub. L. 116-283; s1883(b)(1) covers references in other law,yes,yes,False
+c2451b81eee3,B:edition change,15,TEXT_MISMATCH,,TEXT_MISMATCH,,,,Citing section 42 CFR 136a.12 is not in the eCFR of 2026-12-11,yes,,False
+c0435c321e13,A:stale_successor,445,GENUINE_DEFECT,,GENUINE_DEFECT,,D1,cosmetic,Factor list cites the Victims Rights Act 42 U.S.C. 10606(b) repealed in 2004 (rights now in 18 U.S.C. 3771),yes,,False
+32ea61b6d67e,A:no_such_subdivision,2407,GENUINE_DEFECT,,GENUINE_DEFECT,,D1,cosmetic,HOEPA s103(aa) redesignated (bb) by Dodd-Frank with no references clause; definition still cites (aa)(1)(A),yes,,False
+f031aa64945f,A:official_compiler_so_in_original,1167,GENUINE_DEFECT,,GENUINE_DEFECT,,D1,cosmetic,OLRC: so in original; 10 U.S.C. 3204(a) intended,yes,,False
+e010e6f9c5f8,A:deeming_clause,388,RESOLVED_BY_RULE,R5,RESOLVED_BY_RULE,R5,,,R.S. 4450 (old 46 U.S.C. 239) restated in 46 U.S.C. ch. 77 by Pub. L. 98-89 whose references clause covers regulations,yes,yes,False
+f5014b7c7c0d,merge:bugfix: title 10 redesignation keyed to amending law,34,RESOLVED_BY_RULE,R5,MISREAD,,,,The cited provision is the 2015 repeal of s845 (10 U.S.C. 2371 note); an executed repeal speaks as of its enactment (medium; no local text),no,,False
+32722a0f96e6,A:no_such_section_slip,1632,GENUINE_DEFECT,,GENUINE_DEFECT,,D1,cosmetic,41 U.S.C. 2014 is a transposition typo for 2104,yes,,False
+8615e746858b,merge:bugfix: revision-notes map,55,RESOLVED_BY_RULE,R5,RESOLVED_BY_RULE,R5,,,Smithsonian definition (old 40 U.S.C. 193v) restated as 40 U.S.C. 6301 by Pub. L. 107-217 whose s5(c) covers regulations,yes,yes,False
+b23ed9fc7238,A:stale_reserved_cfr,562,GENUINE_DEFECT,,GENUINE_DEFECT,,D3,cosmetic,Translation rule for references to 240.15b1-2 which is reserved; nothing left to translate,yes,,False
+9a3aa03ac107,A:official_compiler_so_in_original,1167,GENUINE_DEFECT,,GENUINE_DEFECT,,D1,cosmetic,OLRC: so in original; subparagraph (A) intended,yes,,False
+3e85366bccda,A:stale_no_successor,2131,GENUINE_DEFECT,,UNKNOWN,,,,No local text for the cited provision,n/a,,False
+98cd50b4ec35,B:capital asset renumbering,39,RESOLVED_BY_RULE,R10,GENUINE_DEFECT,,D1,cosmetic,Regulation cites 1221(1) redesignated 1221(a)(1) in 1999 with no references clause (see open question),no,,True
+6fe8eaddc1fd,A:deeming_clause,388,RESOLVED_BY_RULE,R5,GENUINE_DEFECT,,D1,cosmetic,PWSA (33 U.S.C. 1221 et seq.) restated in 46 U.S.C. ch. 700 in 2018; no references clause found; other listed bases still resolve (medium),no,,False
+c4599f3eac31,A:stale_presidential_or_pl,522,GENUINE_DEFECT,,MISREAD,,,,E.O. 13823 s2 is itself the revocation of s3 of E.O. 13492; it does not rely on the revoked order (medium; no local text),no,,False
+35524f013f29,merge:bugfix: revision-notes map,55,RESOLVED_BY_RULE,R5,RESOLVED_BY_RULE,R5,,,Smithsonian Special Policing Statute s6 (old 40 U.S.C. 193s) restated as 40 U.S.C. 6307 by Pub. L. 107-217 whose s5(c) covers regulations,yes,yes,False
+47dcec921dab,A:omitted_but_law_stands,53,RESOLVED_BY_RULE,R8,RESOLVED_BY_RULE,R8,,,Pub. L. 93-531 s1 omitted from the Code as special; still law,yes,yes,False
+1a7125c1ef8c,A:stale_reserved_part,319,GENUINE_DEFECT,,GENUINE_DEFECT,,D1,material,Preapplication requires environmental review documentation under 7 CFR part 1970 which has no sections,yes,,False
+9dbd2174c3bf,A:stale_successor,445,GENUINE_DEFECT,,MISREAD,,,,The bracket designates part B of title IV SSA (42 U.S.C. 620 et seq.) which still exists from 621,no,,False
+7b7227fd5f04,merge:bugfix: revision-notes map,55,RESOLVED_BY_RULE,R5,RESOLVED_BY_RULE,R5,,,5148 renumbered 8088 by Pub. L. 115-232 title VIII subtitle A; s809(t) deems references to refer to redesignated sections (medium),yes,yes,False
+6b3e0c2fe46f,A:stale_or_slip_cfr,6275,GENUINE_DEFECT,,GENUINE_DEFECT,,D1,cosmetic,Related conditions of use list includes 526.1696c which no longer exists,yes,,False
+0f704aaa531e,A:temporal_applicability_reg_dated,328,RESOLVED_BY_RULE,R6,RESOLVED_BY_RULE,R6,,,167(l) normalization rules govern pre-1981 public utility property; 1990 repeal saved for property and items before Nov. 5 1990 (medium),yes,yes,False
+b5c66cd0f107,merge:bugfix: title 10 redesignation keyed to amending law,34,RESOLVED_BY_RULE,R5,RESOLVED_BY_RULE,R5,,,2371b renumbered 4022 by Pub. L. 116-283; s1883(b)(1) covers references in other law,yes,yes,False
+649e2b27d9c5,A:deeming_clause_statute,60,RESOLVED_BY_RULE,R5,RESOLVED_BY_RULE,R5,,,29 U.S.C. 3361(a) (WIA to WIOA references) (medium: reach to regulations),yes,yes,False
+85b5e6e488b6,A:no_such_subdivision,2407,GENUINE_DEFECT,,GENUINE_DEFECT,,D1,cosmetic,Omits of section 1396a; 1396w-3 has no (a)(10)(A)(ii)(VI); OLRC flags it,yes,,False
+11fae37caadf,A:no_such_section_slip,1632,GENUINE_DEFECT,,GENUINE_DEFECT,,D1,cosmetic,Authority cites 20 U.S.C. 6511(a) which left the Code in the 2015 ESEA reorganization,yes,,False
+157867acd4d0,A:stale_reserved_cfr,562,GENUINE_DEFECT,,GENUINE_DEFECT,,D1,cosmetic,Operating record items cite 268.7 or 268.8; 268.8 is reserved; 268.7 still resolves,yes,,False
+414e09e406c4,A:editorial_move,295,RESOLVED_BY_RULE,R9,RESOLVED_BY_RULE,R9,,,Names s613(a) of the NASA Authorization Act of 2008; the section was editorially moved to a note under 51 U.S.C. 70501,yes,yes,False
+28f64fa79b4d,A:no_such_paragraph_cfr,1215,GENUINE_DEFECT,,GENUINE_DEFECT,,D1,cosmetic,125.6 ends at (h); cross-reference to (j) is a slip,yes,,False
+9e71c6016861,A:no_such_subdivision,2407,GENUINE_DEFECT,,GENUINE_DEFECT,,D1,cosmetic,36B(b)(2)(A) has no clauses after the 2010 restructuring; cross-reference slip,yes,,False
+796cdfbd490b,merge:bugfix: title 10 redesignation keyed to amending law,34,RESOLVED_BY_RULE,R5,RESOLVED_BY_RULE,R5,,,2358 renumbered 4001 by Pub. L. 116-283; s1883(b)(1) covers references in other law,yes,yes,False
+7f3622d2cc20,A:stale_successor,445,GENUINE_DEFECT,,RESOLVED_BY_RULE,R6,,,Protection attaches to receipt of grants under the Community Mental Health Centers Act; operates on grants received while that Act was in force (medium),no,,False
+c01ce4c51749,A:stale_no_successor,2131,GENUINE_DEFECT,,RESOLVED_BY_RULE,R6,,,Covers countries that have been determined under EAA s6(j)(1) while it was in force; the other listed determinations still operate (medium),no,,False
+fab06814c1dd,A:stale_or_slip_cfr,6275,GENUINE_DEFECT,,GENUINE_DEFECT,,D1,cosmetic,Reporting item points to 40 CFR 1036.108 which was consolidated into 1036.104,yes,,False
+511a8bb818cc,B:amendment cited as parent,11,TEXT_MISMATCH,,GENUINE_DEFECT,,D1,cosmetic,KNA land exchange (43 U.S.C. 1784 note) refers to purchases in accordance with subparagraph (A)(ii) but (A)(iii) authorizes purchase; slip,no,,False
+c89480fe79ab,A:stale_no_successor,2131,GENUINE_DEFECT,,GENUINE_DEFECT,,D1,cosmetic,Report provision cites 43 U.S.C. 615ww which is no longer in the Code,yes,,False
+d4621f41259a,A:stale_presidential_or_pl,522,GENUINE_DEFECT,,MISREAD,,,,2004 Federal Register guidance; E.O. 13166 was in force until 2025,no,,False
+ee7983e53fd4,B:amendment cited as parent,11,TEXT_MISMATCH,,MISREAD,,,,FY2008 NDAA s711(a)(3) as amended has a subparagraph (C); the cross-reference resolves,no,,False
+28ba774e8aaa,A:stale_reserved_cfr,562,GENUINE_DEFECT,,GENUINE_DEFECT,,D1,material,More stringent continuity requirements for critical markets are said to be set forth in 40.9 which is reserved,yes,,False
+fe540c4d7a29,A:deeming_clause,388,RESOLVED_BY_RULE,R5,RESOLVED_BY_RULE,R5,,,40 U.S.C. 484(k) restated as 550 by Pub. L. 107-217 whose s5(c) covers regulations,yes,yes,False
+d430fe64c254,A:deeming_clause,388,RESOLVED_BY_RULE,R5,RESOLVED_BY_RULE,R5,,,Safety Act s108(c) named; restated in 49 U.S.C. ch. 301 by Pub. L. 103-272 whose s6(b) covers regulations,yes,yes,False
+181befdce3b9,B:historical tax version,95,RESOLVED_BY_RULE,R6,RESOLVED_BY_RULE,R6,,,Section expressly reflects 46(f) as of the 1975 Act; 50(d)(2) keeps 46(f) for pre-1991 property,yes,yes,False
+718842693997,A:stale_presidential_or_pl,522,GENUINE_DEFECT,,MISREAD,,,,2003 Federal Register guidance; E.O. 13166 was in force until 2025,no,,False
+660d38800d16,A:no_such_paragraph_cfr,1215,GENUINE_DEFECT,,GENUINE_DEFECT,,D1,cosmetic,Regulation S definitions re-lettered; 230.902(o)(2) and (o)(7) now sit under (k); stale cross-reference,yes,,False
+c2ab1886cfbe,A:stale_reserved_part,319,GENUINE_DEFECT,,GENUINE_DEFECT,,D1,material,Sodbuster and swampbuster requirements found in 7 CFR part 1970 will apply; part 1970 has no sections,yes,,False
+bcbbb2980e7e,A:stale_reserved_part,319,GENUINE_DEFECT,,GENUINE_DEFECT,,D1,cosmetic,Documentation pursuant to NEPA s102 plus 40 CFR part 1500 and 36 CFR part 220 which no longer have sections; the statutory anchor remains,yes,,False
+3cbab5708bef,A:stale_reserved_part,319,GENUINE_DEFECT,,GENUINE_DEFECT,,D1,cosmetic,List of applicable regulations includes 7 CFR part 3407 which has no sections,yes,,False
+5d22a54dcc81,merge:bugfix: revision-notes map,55,RESOLVED_BY_RULE,R5,GENUINE_DEFECT,,D1,cosmetic,5 U.S.C. 310(f) does not exist; 3105 intended; typo,no,,False
+0843a892e84b,B:edition change,15,TEXT_MISMATCH,,TEXT_MISMATCH,,,,Citing section 42 CFR 136a.10 is not in the eCFR of 2026-12-11,yes,,False
+76b3224ffff0,merge:bugfix: revision-notes map,55,RESOLVED_BY_RULE,R5,RESOLVED_BY_RULE,R5,,,Federal Boat Safety Act provisions (old 46 U.S.C. 1467) restated by Pub. L. 98-89 whose references clause covers regulations,yes,yes,False
+4cdc283fd7cd,B:historical tax version,95,RESOLVED_BY_RULE,R6,RESOLVED_BY_RULE,R6,,,1971 public utility elections under old 46(e); governs that regime,yes,yes,False
+3b63a621c621,A:stale_successor,445,GENUINE_DEFECT,,UNKNOWN,,,,No local text of CARES Act s13004(b); the claim suggests the cited paragraph may itself be a slip,n/a,,False
+3af8a50aa767,A:deeming_clause,388,RESOLVED_BY_RULE,R5,RESOLVED_BY_RULE,R5,,,41 U.S.C. 421 restated as 1303 by Pub. L. 111-350 whose references clause covers references in other law,yes,yes,False
+ebdc07246536,A:omitted_but_law_stands,53,RESOLVED_BY_RULE,R8,RESOLVED_BY_RULE,R8,,,Pub. L. 93-531 s16 omitted from the Code as special; still law,yes,yes,False
+7c7f335e6f6a,A:stale_presidential_or_pl,522,GENUINE_DEFECT,,MISREAD,,,,E.O. 13742 is the order that revoked E.O. 13047; it cites the order in revoking it (medium; no local text),no,,False
+9c2b09e113cf,B:drafting slip,2,GENUINE_DEFECT,,GENUINE_DEFECT,,D1,cosmetic,Penalty applies to violations of 6307a(b) but 6307a is a one-paragraph sense of Congress with no subsection (b); OLRC flags it; the other listed sections still carry the penalty,yes,,False
+9e5fdab4a6d6,A:stale_reserved_part,319,GENUINE_DEFECT,,GENUINE_DEFECT,,D1,material,Grants must comply with environmental review requirements in 7 CFR part 1970 which has no sections,yes,,False
+b2f17ee81cf9,merge:bugfix: title 10 redesignation keyed to amending law,34,RESOLVED_BY_RULE,R5,GENUINE_DEFECT,,D4,cosmetic,Nontraditional Government contractor takes its meaning from s845(f) of the FY1994 NDAA which was repealed in 2015 (definition now in 10 U.S.C. 3014),no,,False
+66e66bec5615,A:deeming_clause_statute,60,RESOLVED_BY_RULE,R5,RESOLVED_BY_RULE,R6,,,WIOA's own effective-date and transition section necessarily names WIA; it governs the changeover,yes,no,False
+0e6a0b4a4069,B:edition change,15,TEXT_MISMATCH,,TEXT_MISMATCH,,,,Citing section 42 CFR 136a.43 is not in the eCFR of 2026-12-11,yes,,False
+383cd4c7ef79,B:historical tax version,95,RESOLVED_BY_RULE,R6,RESOLVED_BY_RULE,R6,,,46(f) normalization rules continue for pre-1991 property under 50(d)(2),yes,yes,False
+29eac38f7b90,A:no_such_section_slip,1632,GENUINE_DEFECT,,GENUINE_DEFECT,,D1,cosmetic,80-b-2(a) has a stray hyphen for 80b-2(a); the Act section is named,yes,,False
+8671f4a75ce4,A:deeming_clause,388,RESOLVED_BY_RULE,R5,GENUINE_DEFECT,,D1,cosmetic,Exception cross-reference to 45 U.S.C. 590(h) which is no longer in the Code,no,,False
+260b565a9ecd,A:deeming_clause_redesignation,72,RESOLVED_BY_RULE,R5,RESOLVED_BY_RULE,R5,,,14 U.S.C. 359 redesignated by Pub. L. 115-282; s123(b)(1) covers references in regulations,yes,yes,False
+080cdfd07885,A:stale_no_successor,2131,GENUINE_DEFECT,,RESOLVED_BY_RULE,R9,,,Names s142 of the DD Act; s142 of the 2000 Act (42 U.S.C. 15042) still describes the American Indian consortium; only the Code parenthetical is stale,no,,False
+ca14d7372976,A:stale_or_slip_cfr,6275,GENUINE_DEFECT,,GENUINE_DEFECT,,D1,cosmetic,Definition cites 456.107 which does not exist in part 456,yes,,False
+0a183426a494,B:historical tax version,95,RESOLVED_BY_RULE,R6,RESOLVED_BY_RULE,R6,,,Same as 383cd4c7ef79,yes,yes,False
+021fe001f988,A:deeming_clause_statute,60,RESOLVED_BY_RULE,R5,RESOLVED_BY_RULE,R5,,,29 U.S.C. 3361(a) (WIA to WIOA references) (medium: reach to regulations),yes,yes,False
+520c174a6533,A:deeming_clause_redesignation,72,RESOLVED_BY_RULE,R5,RESOLVED_BY_RULE,R5,,,14 U.S.C. 491 redesignated by Pub. L. 115-282; s123(b)(1) covers references in other law,yes,yes,False
+6d6279ebc3b8,A:stale_reserved_part,319,GENUINE_DEFECT,,GENUINE_DEFECT,,D1,cosmetic,Illustrative mention of 7 CFR part 1970 in an anti-circumvention condition; part 1970 has no sections,yes,,False
+888bc6ae3200,A:deeming_clause_statute,60,RESOLVED_BY_RULE,R5,RESOLVED_BY_RULE,R5,,,29 U.S.C. 3361(a) (WIA to WIOA references) (medium: reach to regulations),yes,yes,False
+4ff38750f915,B:edition change,15,TEXT_MISMATCH,,TEXT_MISMATCH,,,,Citing section 42 CFR 136a.16 is not in the eCFR of 2026-12-11,yes,,False
+a2d0e589dc2c,A:stale_presidential_or_pl,522,GENUINE_DEFECT,,MISREAD,,,,2020 Federal Register document; E.O. 13891 was in force until 2021,no,,False
+7421903c1d06,B:edition change,15,TEXT_MISMATCH,,TEXT_MISMATCH,,,,Citing section 42 CFR 136a.53 is not in the eCFR of 2026-12-11,yes,,False
+06bbeaccb26f,B:partnership transition,2,RESOLVED_BY_RULE,R6,RESOLVED_BY_RULE,R6,,,Applies only to technical terminations in taxable years beginning before 2018,yes,yes,False
+1899cfdc1f1e,A:omitted_but_law_stands,53,RESOLVED_BY_RULE,R8,RESOLVED_BY_RULE,R8,,,Names Pub. L. 96-305 s30(g); omitted from the Code as special; still law,yes,yes,False
+b6c02bd6de5f,merge:bugfix: title 10 redesignation keyed to amending law,34,RESOLVED_BY_RULE,R5,RESOLVED_BY_RULE,R9,,,Names s1286(c)(8)-(9) of the FY2019 NDAA (Pub. L. 115-232); only the note's Code location moved with 2358 to 4001,yes,no,False
+06a67af120e4,merge:bugfix: title 10 redesignation keyed to amending law,34,RESOLVED_BY_RULE,R5,RESOLVED_BY_RULE,R5,,,2361a renumbered 4142 by Pub. L. 116-283; s1883(b)(1) covers references in other law,yes,yes,False
+5c9f342de036,merge:bugfix: revision-notes map,55,RESOLVED_BY_RULE,R5,RESOLVED_BY_RULE,R5,,,5148 renumbered 8088 by Pub. L. 115-232 title VIII subtitle A; s809(t) covers references (medium),yes,yes,False
+e62ab2f628ce,A:stale_reserved_cfr,562,GENUINE_DEFECT,,GENUINE_DEFECT,,D1,cosmetic,Certification goes to the appellate authority designated in 103.1(f)(2) which is reserved,yes,,False
+6eb52f7ccdec,A:no_such_paragraph_cfr,1215,GENUINE_DEFECT,,GENUINE_DEFECT,,D1,cosmetic,60.112b(d)(a)(1) is a typo for 60.112b(a)(1) which the previous sentence cites,yes,,False
+73f521452bdb,B:amendment cited as parent,11,TEXT_MISMATCH,,GENUINE_DEFECT,,D1,cosmetic,ATSA s137(b) (49 U.S.C. 44912 note) as amended says grants under this subtitle for this section; OLRC flags it,no,,False
+82cd1ee685b0,B:historical tax version,95,RESOLVED_BY_RULE,R6,RESOLVED_BY_RULE,R6,,,1971-72 public utility elections under old 46(e) made on or before March 9 1972,yes,yes,False
+f89a820e1031,A:no_such_subdivision,2407,GENUINE_DEFECT,,GENUINE_DEFECT,,D1,cosmetic,3711(f) redesignated (e) by the Debt Collection Improvement Act of 1996 with no references clause; notice cross-reference stale,yes,,False
+fd8078a20de1,A:deeming_clause_redesignation,72,RESOLVED_BY_RULE,R5,RESOLVED_BY_RULE,R5,,,14 U.S.C. 491 redesignated by Pub. L. 115-282; s123(b)(1) covers references in other law,yes,yes,False
+d391b2f99900,merge:bugfix: title 10 redesignation keyed to amending law,34,RESOLVED_BY_RULE,R5,RESOLVED_BY_RULE,R5,,,2358a renumbered 4091 by Pub. L. 116-283; s1883(b)(1) covers references in other law,yes,yes,False
+19e201a25849,A:deeming_clause_redesignation,72,RESOLVED_BY_RULE,R5,RESOLVED_BY_RULE,R5,,,14 U.S.C. 286a redesignated 2147 by Pub. L. 115-282; s123(b)(1) covers it (OLRC note names it),yes,yes,False
+ee953ec31d6f,A:stale_reserved_part,319,GENUINE_DEFECT,,RESOLVED_BY_RULE,R5,,,The rule's own words or any successor regulations implementing NEPA redirect to USDA's 7 CFR part 1b (medium),no,,False
+7315f5041fe8,A:stale_or_slip_cfr,6275,GENUINE_DEFECT,,MISREAD,,,,Parts for sections is a label slip; 136.4 and 136.5 exist and the reference resolves (medium; no local text),no,,False
+8e823506e189,A:no_such_subdivision,2407,GENUINE_DEFECT,,UNKNOWN,,,,2006 Federal Register document; 5309 was restructured after 2006 and there is no local text,no,,False
+c33df24d6c69,B:drafting slip,2,GENUINE_DEFECT,,GENUINE_DEFECT,,D1,cosmetic,Exclusion names 6307a(b) which does not exist; harmless because there is nothing to exclude,yes,,False
+10e5e27b2e86,B:amendment cited as parent,11,TEXT_MISMATCH,,MISREAD,,,,DRA s5007(c)(1) (42 U.S.C. 1395ww note) does describe the condition that payments be made under and in accordance with a demonstration; the cross-reference is readable (medium),no,,False
+610822e76b9b,A:stale_or_slip_cfr,6275,GENUINE_DEFECT,,GENUINE_DEFECT,,D4,cosmetic,Vehicle curb weight is used as defined in 40 CFR 85.002 which was removed; borrowed definition gone,yes,,False
+bf25bb8eb5ae,A:stale_reserved_part,319,GENUINE_DEFECT,,RESOLVED_BY_RULE,R6,,,Grandfathers barges built under the cargo rules in parts 36-40 and 98 at the time of their construction or conversion,no,,False
+d44d79e98cb9,A:stale_successor,445,GENUINE_DEFECT,,GENUINE_DEFECT,,D1,cosmetic,Definition cites 42 U.S.C. 10606(b) repealed in 2004; the catch-all other federal victims' rights legislation still covers the CVRA,yes,,False
+7a76197c832b,A:editorial_move,295,RESOLVED_BY_RULE,R9,GENUINE_DEFECT,,D1,cosmetic,Example cites NSA s103(c)(6) (old 50 U.S.C. 403-3(c)(6)); IRTPA 2004 moved sources-and-methods protection to s102A(i); stale example,no,,False
+d02020d15ebe,A:no_such_paragraph_cfr,1215,GENUINE_DEFECT,,UNKNOWN,,,,2008 Federal Register document; whether 52.27(c) existed then needs the 2008 CFR,n/a,,False
+3bf7e6c28ee6,A:no_such_subdivision,2407,GENUINE_DEFECT,,GENUINE_DEFECT,,D1,cosmetic,5 U.S.C. 5703 has no subsection (b); cross-reference slip,yes,,False
+b1cf13689147,A:temporal_applicability_reg_dated,328,RESOLVED_BY_RULE,R6,RESOLVED_BY_RULE,R6,,,Foreign life insurance company rules under the 1959-Act regime (old 802) for pre-1984 years (medium),yes,yes,False
+9a3f4cbe8f77,A:stale_successor,445,GENUINE_DEFECT,,GENUINE_DEFECT,,D1,cosmetic,Troubled status with respect to the program under 1437l (modernization) which was repealed in 1998 and replaced by the Capital Fund; OLRC flags it,yes,,False
+4c5b491de897,A:stale_no_successor,2131,GENUINE_DEFECT,,GENUINE_DEFECT,,D1,material,Validated license required for goods covered under EAA s6(j) which ECRA repealed in 2018; no references clause found (medium),yes,,False
+c6c02efb0fce,A:official_compiler_so_in_original,1167,GENUINE_DEFECT,,GENUINE_DEFECT,,D1,cosmetic,OLRC: so in original (subsecton); typo,yes,,False
+acf565d50c93,A:stale_no_successor,2131,GENUINE_DEFECT,,GENUINE_DEFECT,,D1,cosmetic,Authority cites Noise Control Act s7 (42 U.S.C. 4906) a completed study omitted from the Code,yes,,False
+d14ccabd5d53,B:historical tax version,95,RESOLVED_BY_RULE,R6,RESOLVED_BY_RULE,R6,,,46(f) normalization rules continue for pre-1991 property under 50(d)(2),yes,yes,False
+8b87249f7a2f,A:editorial_move,295,RESOLVED_BY_RULE,R9,RESOLVED_BY_RULE,R6,,,Refers to the provisions codified at 50 U.S.C. 191-195 on the date of enactment of the paragraph; express date anchor,yes,no,False
+60cbc1cda797,A:official_compiler_so_in_original,1167,GENUINE_DEFECT,,GENUINE_DEFECT,,D1,cosmetic,OLRC: so in original; paragraph (3) intended,yes,,False
+8ff81317e0ba,A:omitted_but_law_stands,53,RESOLVED_BY_RULE,R8,RESOLVED_BY_RULE,R8,,,Names the Puyallup Tribe of Indians Settlement Act of 1989; findings section omitted but the Act stands,yes,yes,False
+64778c10d377,A:no_such_section_slip,1632,GENUINE_DEFECT,,GENUINE_DEFECT,,D1,cosmetic,Part authority cites 22 U.S.C. 2251 et seq. which is not in the Code,yes,,False
+c6619750a0e4,A:stale_or_slip_cfr,6275,GENUINE_DEFECT,,RESOLVED_BY_RULE,R6,,,The -08 model-type sections apply to model years 2008-2011; the paragraph's own data years cover them (medium),no,,False
+001621f40da9,merge:bugfix: title 10 redesignation keyed to amending law,34,RESOLVED_BY_RULE,R5,RESOLVED_BY_RULE,R5,,,2361 renumbered 4141 by Pub. L. 116-283; s1883(b)(1) covers references in other law,yes,yes,False
+3120cfa60173,A:stale_presidential_or_pl,522,GENUINE_DEFECT,,MISREAD,,,,2001 Federal Register guidance; E.O. 13166 was in force until 2025,no,,False
+7588245bf083,A:omitted_but_law_stands,53,RESOLVED_BY_RULE,R8,RESOLVED_BY_RULE,R8,,,Reindeer Act s3 omitted from the Code as special; still law,yes,yes,False
+5d9e6b4845be,merge:bugfix: title 10 redesignation keyed to amending law,34,RESOLVED_BY_RULE,R5,RESOLVED_BY_RULE,R9,,,Names s1286(c)(8) of the FY2019 NDAA (Pub. L. 115-232); only the note location moved,yes,no,False
+2a352e03665f,B:capital asset renumbering,39,RESOLVED_BY_RULE,R10,GENUINE_DEFECT,,D1,cosmetic,Regulation cites 1221(1) redesignated 1221(a)(1) in 1999 with no references clause (see open question),no,,True
+a1035ea6e8f3,B:capital asset renumbering,39,RESOLVED_BY_RULE,R10,GENUINE_DEFECT,,D1,cosmetic,Regulation cites 1221(4) redesignated 1221(a)(4) in 1999 with no references clause (see open question),no,,True
+2208ec47ca9a,A:stale_or_slip_cfr,6275,GENUINE_DEFECT,,GENUINE_DEFECT,,D1,cosmetic,Plan of action lists waivers requested under 248.7 which was removed from part 248,yes,,False
+8a15aa475016,A:stale_presidential_or_pl,156,GENUINE_DEFECT,,UNKNOWN,,,,The fetched order text needs the cited paragraph 4(b); only the recital was located,n/a,,False
+23bd559a99be,A:stale_presidential_or_pl,156,GENUINE_DEFECT,,RESOLVED_BY_RULE,R6,,,A 2004 delegation of the President's reporting functions under Pub. L. 102-1 s3; it can operate only while that law is in force,no,,False
+d79f123c2df6,A:stale_presidential_or_pl,156,GENUINE_DEFECT,,GENUINE_DEFECT,,D1,cosmetic,1995 Federal Register document reprints an authority note citing E.O. 11735 which E.O. 12777 had revoked in 1991; wrong when published,yes,,False
+0703d4bd421f,A:stale_presidential_or_pl,156,GENUINE_DEFECT,,MISREAD,,,,Federal Register disposition records show no revocation of E.O. 10450 (amended as late as 2017); the reference resolves (medium),no,,False
+8ca484a8855c,A:stale_presidential_or_pl,156,GENUINE_DEFECT,,MISREAD,,,,E.O. 13516 is an executed 2009 amendment to E.O. 13462 made while E.O. 12958 was in force; it speaks as of its date,no,,False
+f58aa9a688df,A:stale_presidential_or_pl,156,GENUINE_DEFECT,,GENUINE_DEFECT,,D1,cosmetic,Standing rule of construction protects the provisions of E.O. 12958 which E.O. 13526 revoked in 2009; no redirect clause found,yes,,False
+50a881817b45,A:stale_presidential_or_pl,156,GENUINE_DEFECT,,MISREAD,,,,2023 Federal Register document says E.O. 13891 has since been revoked and cites it for context,no,,False
+ea08c9e7f957,A:stale_presidential_or_pl,156,GENUINE_DEFECT,,MISREAD,,,,Policy recital recounts that E.O. 13985 established a policy; accurate history,no,,False
+68ce104a1c63,A:stale_presidential_or_pl,156,GENUINE_DEFECT,,MISREAD,,,,Policy recital recounts what E.O. 13514 established; accurate history,no,,False
+3b66277082dc,A:stale_presidential_or_pl,156,GENUINE_DEFECT,,GENUINE_DEFECT,,D1,cosmetic,Standing instruction to act consistently with E.O. 12958 which was revoked in 2009; successor order governs on its own terms,yes,,False
+8f2f411cb239,A:stale_presidential_or_pl,156,GENUINE_DEFECT,,GENUINE_DEFECT,,D1,cosmetic,Standing instruction to implement consistently with E.O. 13783 which E.O. 13990 revoked in 2021,yes,,False
+2fca25b0a34c,A:stale_presidential_or_pl,156,GENUINE_DEFECT,,MISREAD,,,,2016 memorandum recounts issuing E.O. 13583 in 2011; accurate history at publication,no,,False
+8d844d4778c4,A:stale_presidential_or_pl,156,GENUINE_DEFECT,,RESOLVED_BY_RULE,R6,,,Covers individuals who were subject to the 2009 interagency review under E.O. 13492 s4; describes past acts,no,,False
+26e203b82e40,A:stale_presidential_or_pl,156,GENUINE_DEFECT,,MISREAD,,,,2021 final rule explains that E.O. 13992 revoked E.O. 13891 and removes provisions implementing it,no,,False

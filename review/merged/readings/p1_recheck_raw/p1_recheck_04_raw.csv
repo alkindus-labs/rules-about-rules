@@ -1,0 +1,31 @@
+source_id,verdict,rule_code,subtype,materiality,reason
+63bb47df6d10,GENUINE_DEFECT,,D1,cosmetic,List of governing parts includes part 3530 which has no sections; the other parts still apply
+84113ca0a512,GENUINE_DEFECT,,D1,cosmetic,Current regulation cites 1221(1) redesignated 1221(a)(1) in 1999 with no references clause (see open question)
+7f4fdc9a6e80,GENUINE_DEFECT,,D1,cosmetic,Explosion-proof option points to reserved 111.105-9; the intrinsically-safe option still resolves
+28e0a02f05fc,RESOLVED_BY_RULE,R5,,,29 U.S.C. 3361(a) deems references in Federal law to WIA provisions to refer to WIOA
+08fbd3da3ffd,GENUINE_DEFECT,,D1,cosmetic,Section authority note (1980) cites the Airport and Airway Development Act repealed in 1982; no references clause reaches it
+28e1d04339ff,GENUINE_DEFECT,,D1,material,Innovation-center projects are subject to the environmental requirements of 7 CFR part 1970 which now has no sections
+2f2991d801db,GENUINE_DEFECT,,D1,cosmetic,DFARS cites 10 U.S.C. 2394 renumbered 2922a by Pub. L. 109-364 in 2006; no references clause found (medium)
+d04e4508998a,GENUINE_DEFECT,,D1,cosmetic,1724.70 has (a) and (b); (bc) is a typo
+f56995ddd6bb,GENUINE_DEFECT,,D1,cosmetic,Regulation cites 1221(1) redesignated 1221(a)(1) in 1999 with no references clause (see open question)
+91181cfbd863,GENUINE_DEFECT,,D1,cosmetic,Names FIFRA correctly but the Code cite 136b (old s4) moved to 136i when Pub. L. 100-532 renumbered the Act; no references clause (medium)
+ed2ad6fb815f,RESOLVED_BY_RULE,R5,,,10 U.S.C. 2401 transferred by Pub. L. 116-283 title XVIII; s1883(b)(1) deems references in other law to refer to the redesignated section
+52d65e8645a4,GENUINE_DEFECT,,D1,cosmetic,Section 546(f)(2) of Pub. L. 113-291 (as amended) refers to committees specified in subsection (d) but (d) is Authorities; the committees are in (e)
+dcb6eb5b5b08,GENUINE_DEFECT,,D1,cosmetic,OLRC: so in original; subsec. (a)(1) has no subparagraph (B); cross-reference slip
+05911c9243c4,GENUINE_DEFECT,,D1,cosmetic,FAR describes guarantees under Regulation V (12 CFR part 245) which has no sections now
+0745f80cc70c,GENUINE_DEFECT,,D1,cosmetic,Definition points to 103.1(j); 103.1 is reserved (definition now in 8 CFR 1.2)
+c1bd66ab80e7,GENUINE_DEFECT,,D1,cosmetic,The Act's own parenthetical has 15 U.S.C. 6537 for 637; OLRC bracket correction; typo
+46c916627de1,GENUINE_DEFECT,,D1,cosmetic,OLRC: so in original; should refer to section 3(a) of the 1934 Act; the intent is clear
+6f607a69c4e8,RESOLVED_BY_RULE,R5,,,29 U.S.C. 3361(a) (WIA to WIOA references) (medium: reach to a regulation appendix)
+743679faa518,GENUINE_DEFECT,,D1,cosmetic,Regulation cites 1221(1) redesignated 1221(a)(1) in 1999 with no references clause (see open question)
+b3ffed51e7dd,RESOLVED_BY_RULE,R5,,,29 U.S.C. 3361(a) (WIA to WIOA references) (medium)
+527688d103ac,GENUINE_DEFECT,,D1,cosmetic,OLRC: so in original (sections for section); both targets 1371(a)(5) and 1416 resolve; wording slip only
+4142dc7b18ed,RESOLVED_BY_RULE,R5,,,2536 renumbered 4874 by Pub. L. 116-283 s1870(d)(2); s1883(b)(1) deems references in regulations to refer to the redesignated section
+905daab5fd55,UNKNOWN,,,,No local text of E.O. 13312 sec. 4
+8010cc8c757e,RESOLVED_BY_RULE,R5,,,Federal Boat Safety Act sections named; restated in 46 U.S.C. ch. 43 by Pub. L. 98-89 whose references clause covers regulations
+9d2e89bc1816,RESOLVED_BY_RULE,R5,,,Same as 4142dc7b18ed
+cbaa4d805399,GENUINE_DEFECT,,D1,cosmetic,3002(6) has no subparagraph (A); cross-reference slip
+4ab9b5c94aac,GENUINE_DEFECT,,D1,cosmetic,OLRC: so in original; cl. (ii) of par. (2)(A) has no subclauses; probably (3)(C)(ii)(IV)
+26744c711c31,RESOLVED_BY_RULE,R5,,,14 U.S.C. 186 redesignated 1941 by Pub. L. 115-282; s123(b)(1) deems references to refer to the redesignated section
+c89add2443b6,GENUINE_DEFECT,,D1,cosmetic,OLRC: so in original; clauses (i)/(ii) should be (A)/(B); designation slip with no effect on meaning
+02ee6cc3b59b,MISREAD,,,,2003 Federal Register document citing WIA while in force; dated publication

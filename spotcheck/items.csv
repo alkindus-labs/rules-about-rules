@@ -1,0 +1,61 @@
+item,part,stratum,item_id,calibration
+1,Part 1,RBR R5,f9970259b898,False
+2,Part 1,RBR R5,4bacbefb154c,False
+3,Part 2,GD material,698dab127d43,False
+4,Part 1,RBR R6,32c75dc8447a,False
+5,Part 1,MISREAD,9d687623dd17,False
+6,Part 1,RBR other,d76020f8054f,False
+7,Part 2,MISREAD,c8240a24ddc4,False
+8,Part 1,RBR R6,1fdf0dbe0577,False
+9,Part 4,drift,B-drift-209,False
+10,Part 4,authority,A-10CFR770,False
+11,Part 1,calibration,7a70a8ba1e7b,True
+12,Part 4,authority,A-7CFR23,False
+13,Part 5,material,A-P2-d4781505c6fc,False
+14,Part 1,MISREAD,4539d628fa93,False
+15,Part 2,GD cosmetic,396015029e15,False
+16,Part 2,MISREAD,2ec4fd052c56,False
+17,Part 2,RESOLVED_BY_RULE,2ac7b545ac79,False
+18,Part 3,cycle,B-P007669-P007670,False
+19,Part 2,SATISFIABLE,4a2d118000ac,False
+20,Part 4,authority,A-28CFR2,False
+21,Part 3,cycle,B-P037344-P037345,False
+22,Part 1,TEXT_MISMATCH,1c131a4785fb,False
+23,Part 2,GD cosmetic,a359a0a9020e,False
+24,Part 1,NO_OVERLAP,eb43df64fbc3,False
+25,Part 2,OPEN_TERM,a27494362a50,False
+26,Part 1,MISREAD,3df7b9c0d52d,False
+27,Part 2,RESOLVED_BY_RULE,a10712d9d236,False
+28,Part 1,MISREAD,1f9904530d51,False
+29,Part 1,GD cosmetic,17a054795695,False
+30,Part 2,SATISFIABLE,f96a74304fb0,False
+31,Part 4,drift,B-drift-236,False
+32,Part 3,calibration,A-override_cycle-3,True
+33,Part 2,calibration,8bf784b37077,True
+34,Part 2,calibration,2fda78c7c83a,True
+35,Part 1,GD cosmetic,11ea9410a3c8,False
+36,Part 2,OPEN_TERM,b106397673b1,False
+37,Part 1,GD material,e2fe337b31f5,False
+38,Part 2,NO_OVERLAP,c23d2f4081bf,False
+39,Part 2,GD material,d3319ef7683a,False
+40,Part 2,NO_OVERLAP,4f20166a5432,False
+41,Part 1,GD cosmetic,5531ab6248e7,False
+42,Part 2,MISREAD,45388bdfd2ce,False
+43,Part 2,RESOLVED_BY_RULE,7141c1024c6b,False
+44,Part 1,RBR R5,78fc448b38fb,False
+45,Part 5,material,B-83fb30b7c24d,False
+46,Part 1,RBR R6,181befdce3b9,False
+47,Part 1,RBR other,f35604bc9ff0,False
+48,Part 1,calibration,93e6dcaaf530,True
+49,Part 2,SATISFIABLE,30d76b457938,False
+50,Part 2,SATISFIABLE,7a3861182ec6,False
+51,Part 3,cycle,A-override_cycle-8,False
+52,Part 5,material,A-P2-da7b5fedab88,False
+53,Part 1,GD cosmetic,fd3ba0a90e1f,False
+54,Part 2,GD material,d778d82c0f7f,False
+55,Part 4,authority,A-40CFR610,False
+56,Part 1,calibration,8a721525dedd,True
+57,Part 2,RESOLVED_BY_RULE,9e5b38472c77,False
+58,Part 5,material,B-ffa34716ca03,False
+59,Part 1,GD material,79467cfba381,False
+60,Part 3,cycle,B-P043130-P043131-P043134-P043135,False

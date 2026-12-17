@@ -1,0 +1,31 @@
+source_id,verdict,rule_code,subtype,materiality,reason
+c92d46fc8e01,GENUINE_DEFECT,,D1,cosmetic,One sentence protects pay as of November 24 2003 and the next as of November 23 2003; inconsistent dates in a spent 2004 conversion rule
+4ae5a7f6046f,SATISFIABLE,,,,Foundry batteries appear under both the 2.5 percent and the 1.7 percent door-leak limits; meeting 1.7 percent meets both
+1ec18de64a5a,GENUINE_DEFECT,,D4,cosmetic,A migrant farmworker is a seasonal farmworker (not required to be absent overnight) who cannot return home the same day; literally empty; the intended class is clear
+171e7fd1ed85,MISREAD,,,,Must not be less than 200 basis points less than the previous loan reads as a reduction of at least 200 basis points; not inverted
+065de1324afa,GENUINE_DEFECT,,D1,cosmetic,The 2010 SO2 table lists St. Mary Parish as Unclassifiable (2016 round) and again as Attainment/Unclassifiable; two designations for one parish
+8e1f973a689b,SATISFIABLE,,,,(e) governs the first evaluation under this part on or after February 1 2024; under (a) that evaluation cannot occur before the part and appendix D apply; the date adds nothing but conflicts with nothing (medium)
+9f9110c7ffc6,SATISFIABLE,,,,(b) lists modifications that may be requested; (a) says that if a request would create a different drug FDA requires a new listing; both operate together (medium)
+d3e3b6a72197,NO_OVERLAP,,,,Norm and Norms are separate defined terms; each governs where the text uses it
+509012608351,TEXT_MISMATCH,,,,45 CFR 1304.3 is not in the eCFR of 2026-12-11 (parts 1302-1306 reserved effective December 11 2026)
+99270d5a8059,SATISFIABLE,,,,Up to 15 and up to 14 operating days are both maxima; sampling for 14 days or fewer meets both
+cdde805872fe,RESOLVED_BY_RULE,R2,,,The chapeau requires Federal funds only; (e)(3) for Federal election activity allows Levin funds as provided in 11 CFR 300.33; the specific paragraph governs
+03007eb33163,SATISFIABLE,,,,Documenting whether a dissemination of control communications included them is always possible; redundant condition not an impossible rule
+a359a0a9020e,GENUINE_DEFECT,,D1,cosmetic,First report due July 31 or January 31 after the first report is due; circular wording; (a)(1) supplies the intended end of the first period
+a50f2717e070,MISREAD,,,,(A) sets a two-year look-back for violations; (B) caps the length of a denial at three years; different quantities
+0053c6247979,GENUINE_DEFECT,,D1,cosmetic,(c)(2) runs to $102280 and (c)(3) starts at $100000; the overlap left by a threshold update gives two rules for Korean devices in that band
+c8c0f21367eb,RESOLVED_BY_RULE,R2,,,(c)(1) governs offenses aggravated under (b)(2)(C); (c)(2)'s proviso itself sets the term for aggravated offenses other than (b)(2)(C); the structure assigns the (C) case to (c)(1) (medium)
+905a6029e283,GENUINE_DEFECT,,D3,cosmetic,The unconditional power to set any date no later than 6 months after the proposed date swallows the conditional power for dates less than 6 months after; the condition never operates
+129936cc0e03,GENUINE_DEFECT,,D1,cosmetic,Manifest means unmistakable and requires that the opposite conclusion be clearly evident; the definition contradicts itself (medium)
+cc4942fc6999,NO_OVERLAP,,,,Each basic model definition is confined to its own equipment (commercial packaged boilers; subpart F equipment); a product is one or the other
+7ddf5625f036,OPEN_TERM,,,,(a)(7)(v) and (a)(8) both make the lead office for a spill of national significance as determined by the Assistant Secretary for Administration; that official decides
+80f5a27de2d5,GENUINE_DEFECT,,D2,cosmetic,A prehearing motion served 30 days before the hearing has a 30-day reply window but must be resolved 7 days before the hearing; the schedule cannot honor both
+c3e88991eb38,GENUINE_DEFECT,,D1,cosmetic,The vehicle sequence starts the SC03 acceleration 18 seconds after engine start and the parallel measurement sequence says 20 seconds (medium)
+1f281b9ac039,SATISFIABLE,,,,(c) and (e)(1) each require a commercialization fund of 0.9 percent of applied energy funds; one fund meets both descriptions; duplication not conflict (medium)
+394541043944,GENUINE_DEFECT,,D1,cosmetic,Grant speed may differ for mobile broadband while mobile services are not broadband service; the mobile clause has nothing to apply to
+2bb9198414aa,GENUINE_DEFECT,,D1,cosmetic,(j) gives the submitter 14 calendar days to seek a judicial stay and refers to (i) which gives 10 business days; differ when holidays fall in the window
+2ac7b545ac79,RESOLVED_BY_RULE,R2,,,(b) sets the closeout rule for SAP contracts; the specific rule governs over (c)'s rule for all non-cost-reimbursement contracts
+8e9041903b0b,GENUINE_DEFECT,,D4,cosmetic,Eligible landlord counts eligible rental properties and an eligible rental property is one leased by an eligible landlord; circular for owners of 10 or more but the intended count is clear
+a4041f6674f1,SATISFIABLE,,,,At least up to 4 times annually is garbled but meeting 4 times satisfies every reading
+1752c6a82c6a,SATISFIABLE,,,,One sentence requires considering alternatives and the other says consideration is not required; not required is not forbidden; considering them satisfies both (medium)
+ee8da84ddc41,RESOLVED_BY_RULE,R2,,,(d) sets its own deadline (10 days after the discussion or 30 days after receipt) for that step; it governs over the 15-day chapeau

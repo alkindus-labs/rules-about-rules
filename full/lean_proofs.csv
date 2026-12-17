@@ -1,0 +1,1144 @@
+source_id,lean_file,no_compliance,figures,uses_limit,uses_time,uses_rank,uses_specific
+0053c6247979,Logic/Faults/Contradiction/B017.lean,True,duty,False,False,False,False
+005751a13c42,Logic/Faults/Contradiction/B004.lean,True,duty,False,False,False,False
+008b280d50df,Logic/Faults/Contradiction/B000.lean,True,exact number,False,False,False,False
+00b623b97699,Logic/Faults/Inverted/B002.lean,False,,False,False,False,False
+00c5cd356976,Logic/Faults/Conflict/B000.lean,True,yes or no,False,False,False,False
+00eb1c8daf87,Logic/Faults/Circular/B002.lean,False,,False,False,False,False
+00f3f724d748,Logic/Faults/Contradiction/B002.lean,True,duty,False,False,False,True
+0113e2059f41,Logic/Faults/Conflict/B001.lean,True,yes or no,False,False,False,False
+01e0652fd2a3,Logic/Faults/Contradiction/B013.lean,True,exact text,False,False,False,True
+023c4c6968b1,Logic/Faults/Inverted/B001.lean,False,,False,False,False,False
+0278cba8623f,Logic/Faults/Inverted/B007.lean,False,,False,False,False,False
+02b151574eb1,Logic/Faults/Contradiction/B004.lean,True,exact text,False,False,False,True
+02c7c76dd6a1,Logic/Faults/Circular/B001.lean,False,,False,False,False,False
+02ff09e63fbb,Logic/Faults/Inverted/B002.lean,False,,False,False,False,False
+0354dde04be2,Logic/Faults/Contradiction/B001.lean,True,duty,False,False,False,False
+035aab206ca6,Logic/Faults/Contradiction/B006.lean,True,duty,False,False,False,True
+03644490912d,Logic/Faults/Impossible/B004.lean,False,,False,False,False,False
+03eef8bc4630,Logic/Faults/Contradiction/B002.lean,True,duty,False,False,False,False
+040c11adc253,Logic/Faults/Circular/B000.lean,False,,False,False,False,False
+0440e2875a60,Logic/Faults/Conflict/B000.lean,True,yes or no,False,False,False,False
+047c8ad6b4f5,Logic/Faults/Circular/B001.lean,False,,False,False,False,False
+04fc09c69bdb,Logic/Faults/Impossible/B001.lean,False,,False,False,False,False
+05719c666060,Logic/Faults/Contradiction/B012.lean,True,exact number,False,False,False,False
+0584fa7ee6d9,Logic/Faults/Impossible/B009.lean,False,,False,False,False,False
+062d0024b5fd,Logic/Faults/Contradiction/B018.lean,True,duty,False,False,False,True
+062d3219d47d,Logic/Faults/Contradiction/B025.lean,True,exact number,False,False,False,True
+06585d1e4c2a,Logic/Faults/Gap/B001.lean,False,,False,False,False,False
+065de1324afa,Logic/Faults/Contradiction/B012.lean,True,exact text,False,False,False,True
+0689c20cdbd6,Logic/Faults/Circular/B001.lean,False,,False,False,False,False
+06d8a8bd97c8,Logic/Faults/Contradiction/B011.lean,True,exact number,False,False,False,True
+06fa8044127f,Logic/Faults/Contradiction/B016.lean,True,exact text,False,False,False,True
+07303535f614,Logic/Faults/Inverted/B001.lean,False,,False,False,False,False
+07aea2c5279e,Logic/Faults/Contradiction/B002.lean,True,duty,False,False,False,True
+0872b5d6b28f,Logic/Faults/Contradiction/B022.lean,True,exact number,False,False,False,True
+089617e8ee1f,Logic/Faults/Conflict/B001.lean,True,yes or no,False,False,False,False
+089c3bd3181f,Logic/Faults/Contradiction/B025.lean,True,exact number,False,False,False,True
+08a0a16958be,Logic/Faults/Inverted/B004.lean,False,,False,False,False,False
+08df1e97f399,Logic/Faults/Contradiction/B009.lean,True,exact number,False,False,False,False
+0993430f0b0e,Logic/Faults/Inverted/B005.lean,False,,False,False,False,False
+09ae3bb539c5,Logic/Faults/Impossible/B005.lean,False,,False,False,False,False
+09be4e31158b,Logic/Faults/Gap/B001.lean,False,,False,False,False,False
+0a1aacf73465,Logic/Faults/Contradiction/B004.lean,True,duty,False,False,False,False
+0a68ef3ebfbf,Logic/Faults/Contradiction/B012.lean,True,duty,False,False,False,True
+0aa5398d99c7,Logic/Faults/Inverted/B006.lean,False,,False,False,False,False
+0accdc4e06be,Logic/Faults/Inverted/B006.lean,False,,False,False,False,False
+0add3f6b21e5,Logic/Faults/Contradiction/B002.lean,True,exact number,False,False,False,True
+0af7e81fd8c9,Logic/Faults/Contradiction/B019.lean,True,exact text,False,False,False,True
+0b4126ec3db8,Logic/Faults/Contradiction/B008.lean,True,exact number,False,False,False,False
+0b79f31fa019,Logic/Faults/Contradiction/B013.lean,True,duty,False,False,False,False
+0bddfdd11a1f,Logic/Faults/Gap/B000.lean,False,,False,False,False,False
+0bfebb04f562,Logic/Faults/Contradiction/B016.lean,True,duty,False,False,False,False
+0c7748128058,Logic/Faults/Inverted/B005.lean,False,,False,False,False,False
+0c96062ead26,Logic/Faults/Inverted/B000.lean,False,,False,False,False,False
+0d963fec290d,Logic/Faults/Impossible/B009.lean,False,,False,False,False,False
+0db07c55f12b,Logic/Faults/Contradiction/B003.lean,True,duty,False,False,False,True
+0dccda77832b,Logic/Faults/Contradiction/B005.lean,True,duty,False,False,False,True
+0de0bfafd79c,Logic/Faults/Contradiction/B009.lean,True,duty,False,False,False,True
+0e1cc1c36749,Logic/Faults/Circular/B001.lean,False,,False,False,False,False
+0e5134f0d483,Logic/Faults/Impossible/B003.lean,False,,False,False,False,False
+0e65efab8e03,Logic/Faults/Contradiction/B027.lean,True,exact text,False,False,False,True
+0ea2e57ff9df,Logic/Faults/Contradiction/B008.lean,True,exact text,False,False,False,False
+0f8765c5964a,Logic/Faults/Impossible/B001.lean,False,,False,False,False,False
+0f9a0a0ca681,Logic/Faults/Inverted/B002.lean,False,,False,False,False,False
+0fa4a1986cc9,Logic/Faults/Impossible/B010.lean,False,,False,False,False,False
+0fa7700bdf74,Logic/Faults/Contradiction/B025.lean,True,yes or no,False,False,False,False
+0fc074f8a021,Logic/Faults/Impossible/B008.lean,False,,False,False,False,False
+1001e0f4c8d3,Logic/Faults/Conflict/B001.lean,True,yes or no,False,False,False,False
+1037e160303c,Logic/Faults/Contradiction/B011.lean,True,exact text,False,False,False,True
+103d0882ec18,Logic/Faults/Contradiction/B012.lean,True,yes or no,False,False,False,False
+10ceab4d6ff7,Logic/Faults/Impossible/B002.lean,False,,False,False,False,False
+1148ec73bff1,Logic/Faults/Impossible/B010.lean,False,,False,False,False,False
+114bdad22d2b,Logic/Faults/Conflict/B001.lean,True,yes or no,False,False,False,False
+1188182bc386,Logic/Faults/Impossible/B003.lean,False,,False,False,False,False
+120d61022260,Logic/Faults/Impossible/B004.lean,False,,False,False,False,False
+121025a5cdb3,Logic/Faults/Inverted/B007.lean,False,,False,False,False,False
+124625758480,Logic/Faults/Contradiction/B028.lean,True,yes or no,False,False,False,False
+126fceddbbb7,Logic/Faults/Impossible/B004.lean,False,,False,False,False,False
+12fed534019b,Logic/Faults/Inverted/B002.lean,False,,False,False,False,False
+1354db133968,Logic/Faults/Contradiction/B002.lean,True,exact text,False,False,False,True
+1393bfda1ff4,Logic/Faults/Contradiction/B012.lean,True,yes or no,False,False,False,False
+13d8fce8bd48,Logic/Faults/Contradiction/B023.lean,True,exact number,False,False,False,True
+13e262b090c6,Logic/Faults/Contradiction/B000.lean,True,duty,False,False,False,True
+1454e203cff0,Logic/Faults/Impossible/B005.lean,False,,False,False,False,False
+145df21b177a,Logic/Faults/Contradiction/B011.lean,True,exact number,False,False,False,True
+145eb47d4e62,Logic/Faults/Inverted/B005.lean,False,,False,False,False,False
+1462826bb525,Logic/Faults/Inverted/B000.lean,False,,False,False,False,False
+149d3a37af84,Logic/Faults/Contradiction/B014.lean,True,exact number,False,False,False,False
+14f950ccddb7,Logic/Faults/Contradiction/B022.lean,True,exact number,False,False,False,False
+150ca7466274,Logic/Faults/Inverted/B004.lean,False,,False,False,False,False
+1510d51374eb,Logic/Faults/Impossible/B005.lean,False,,False,False,False,False
+152abc0ba33d,Logic/Faults/Contradiction/B011.lean,True,exact number,False,False,False,True
+159b9de309ce,Logic/Faults/Contradiction/B027.lean,True,exact text,False,False,False,False
+159c0b8697c5,Logic/Faults/Contradiction/B006.lean,True,duty,False,False,False,True
+159eae3e19b8,Logic/Faults/Inverted/B002.lean,False,,False,False,False,False
+15c914d1c17a,Logic/Faults/Circular/B003.lean,False,,False,False,False,False
+164a188a283e,Logic/Faults/Contradiction/B020.lean,True,duty,False,False,False,True
+16587eab6594,Logic/Faults/Contradiction/B025.lean,True,exact text,False,False,False,True
+16c0e6673ea1,Logic/Faults/Circular/B002.lean,False,,False,False,False,False
+16cd711d9cf1,Logic/Faults/Contradiction/B026.lean,True,exact number,False,False,False,True
+171e7fd1ed85,Logic/Faults/Inverted/B004.lean,False,,False,False,False,False
+172d1a00c7a1,Logic/Faults/Inverted/B007.lean,False,,False,False,False,False
+1752c6a82c6a,Logic/Faults/Contradiction/B000.lean,True,duty,False,False,False,True
+175f27e141c2,Logic/Faults/Contradiction/B013.lean,True,exact text,False,False,False,False
+176a3aabcfd5,Logic/Faults/Contradiction/B013.lean,True,exact number,False,False,False,False
+177aaa0f3165,Logic/Faults/Contradiction/B006.lean,True,exact number,False,False,False,False
+178ca8282cef,Logic/Faults/Contradiction/B016.lean,True,exact text,False,False,False,True
+17aeecf69ae2,Logic/Faults/Inverted/B003.lean,False,,False,False,False,False
+17bf4f2311c1,Logic/Faults/Gap/B001.lean,False,,False,False,False,False
+17c280cbc1be,Logic/Faults/Impossible/B001.lean,False,,False,False,False,False
+182711520156,Logic/Faults/Conflict/B000.lean,True,yes or no,False,False,False,False
+18c7cea096a5,Logic/Faults/Impossible/B000.lean,False,,False,False,False,False
+191a447d6086,Logic/Faults/Contradiction/B026.lean,True,duty,False,False,False,True
+199406d36bda,Logic/Faults/Impossible/B003.lean,False,,False,False,False,False
+1a4947bd7f0c,Logic/Faults/Contradiction/B022.lean,True,yes or no,False,False,False,False
+1a8e1d0418e7,Logic/Faults/Conflict/B001.lean,True,yes or no,False,False,False,False
+1ad15ab9b670,Logic/Faults/Gap/B002.lean,False,,False,False,False,False
+1ae314cf1fd3,Logic/Faults/Impossible/B000.lean,False,,False,False,False,False
+1ae95744c2b2,Logic/Faults/Contradiction/B020.lean,True,duty,False,False,False,True
+1b2855a2bb4c,Logic/Faults/Contradiction/B018.lean,True,duty,False,False,False,True
+1ba354ec3050,Logic/Faults/Contradiction/B004.lean,True,duty,False,False,False,True
+1bad033964ae,Logic/Faults/Impossible/B002.lean,False,,False,False,False,False
+1bdd3126368a,Logic/Faults/Inverted/B006.lean,False,,False,False,False,False
+1c489347a49f,Logic/Faults/Impossible/B009.lean,False,,False,False,False,False
+1cda785e5fb9,Logic/Faults/Contradiction/B027.lean,True,exact number,False,False,False,False
+1d0e68be43c9,Logic/Faults/Contradiction/B021.lean,True,duty,False,False,False,False
+1d25bc6f3e2a,Logic/Faults/Contradiction/B027.lean,True,exact text,False,False,False,True
+1d3c1a704929,Logic/Faults/Contradiction/B028.lean,True,exact number,False,False,False,False
+1d68609572a3,Logic/Faults/Gap/B001.lean,False,,False,False,False,False
+1db83cb9fdce,Logic/Faults/Contradiction/B021.lean,True,duty,False,False,False,True
+1e3096160b06,Logic/Faults/Contradiction/B015.lean,True,duty,False,False,False,True
+1e47a62bd066,Logic/Faults/Contradiction/B000.lean,True,yes or no,False,False,False,True
+1e9ea441913b,Logic/Faults/Contradiction/B029.lean,True,exact number,False,False,False,False
+1eab7efeee97,Logic/Faults/Circular/B001.lean,False,,False,False,False,False
+1ebba7f9f1ed,Logic/Faults/Impossible/B008.lean,False,,False,False,False,False
+1ec18de64a5a,Logic/Faults/Impossible/B006.lean,False,,False,False,False,False
+1ec479ceaeb5,Logic/Faults/Contradiction/B003.lean,True,yes or no,False,False,False,False
+1ecc497d3822,Logic/Faults/Contradiction/B018.lean,True,exact number,False,False,False,False
+1efa96294393,Logic/Faults/Inverted/B001.lean,False,,False,False,False,False
+1f60fe369f71,Logic/Faults/Contradiction/B016.lean,True,exact number,False,False,False,False
+1f94de8af98c,Logic/Faults/Circular/B003.lean,False,,False,False,False,False
+1fac37d146de,Logic/Faults/Inverted/B001.lean,False,,False,False,False,False
+1fc8d9301452,Logic/Faults/Impossible/B006.lean,False,,False,False,False,False
+1fde0fa56e56,Logic/Faults/Contradiction/B019.lean,True,duty,False,False,False,False
+1fe4dd3324e1,Logic/Faults/Contradiction/B013.lean,True,yes or no,False,False,False,False
+1ffb9463b327,Logic/Faults/Contradiction/B000.lean,True,exact number,False,False,False,False
+1ffd314b7cba,Logic/Faults/Circular/B002.lean,False,,False,False,False,False
+20470d610d7e,Logic/Faults/Inverted/B006.lean,False,,False,False,False,False
+206b3a5579bc,Logic/Faults/Impossible/B008.lean,False,,False,False,False,False
+20b0282797dd,Logic/Faults/Contradiction/B017.lean,True,exact text,False,False,False,True
+21234116bf23,Logic/Faults/Circular/B003.lean,False,,False,False,False,False
+21803a447c0f,Logic/Faults/Contradiction/B000.lean,True,yes or no,False,False,False,True
+222bc143ccce,Logic/Faults/Contradiction/B021.lean,True,duty,False,False,False,True
+2305385e4a16,Logic/Faults/Contradiction/B002.lean,True,yes or no,False,False,False,True
+23a5c588cb06,Logic/Faults/Impossible/B007.lean,False,,False,False,False,False
+23b16300a9fe,Logic/Faults/Impossible/B004.lean,False,,False,False,False,False
+23f0101f523c,Logic/Faults/Inverted/B005.lean,False,,False,False,False,False
+23fe29511739,Logic/Faults/Inverted/B004.lean,False,,False,False,False,False
+24549d7e24b2,Logic/Faults/Contradiction/B010.lean,True,duty,False,False,False,False
+2459c91691ee,Logic/Faults/Inverted/B001.lean,False,,False,False,False,False
+2463010eddd5,Logic/Faults/Impossible/B001.lean,False,,False,False,False,False
+24745055f2a4,Logic/Faults/Conflict/B002.lean,True,yes or no,False,False,False,False
+24a48a50a9ca,Logic/Faults/Gap/B002.lean,False,,False,False,False,False
+24e1425194bd,Logic/Faults/Contradiction/B027.lean,True,exact number,False,False,False,True
+24eb773a1c08,Logic/Faults/Contradiction/B022.lean,True,duty,False,False,False,False
+24f0caffdbd3,Logic/Faults/Impossible/B003.lean,False,,False,False,False,False
+25b30a2faca9,Logic/Faults/Contradiction/B002.lean,True,duty,False,False,False,True
+25e096a76ff9,Logic/Faults/Contradiction/B005.lean,True,yes or no,False,False,False,False
+260966ef3d0a,Logic/Faults/Impossible/B001.lean,False,,False,False,False,False
+2626fb335bf7,Logic/Faults/Contradiction/B001.lean,True,duty,False,False,False,True
+262a544cf583,Logic/Faults/Inverted/B002.lean,False,,False,False,False,False
+269110827b8b,Logic/Faults/Impossible/B002.lean,False,,False,False,False,False
+26bf4aae0ca1,Logic/Faults/Contradiction/B000.lean,True,yes or no,False,False,False,False
+26fbf4368a07,Logic/Faults/Inverted/B002.lean,False,,False,False,False,False
+2736adc299bc,Logic/Faults/Gap/B000.lean,False,,False,False,False,False
+27a3b660963a,Logic/Faults/Contradiction/B013.lean,True,yes or no,False,False,False,True
+2807a12025fd,Logic/Faults/Contradiction/B006.lean,True,duty,False,False,False,True
+281d6e04420a,Logic/Faults/Impossible/B010.lean,False,,False,False,False,False
+2861479b2b5b,Logic/Faults/Contradiction/B012.lean,True,exact number,False,False,False,False
+28655c435f74,Logic/Faults/Circular/B003.lean,False,,False,False,False,False
+2894bb66b4f1,Logic/Faults/Contradiction/B016.lean,True,yes or no,False,False,False,True
+28dcd3d174b2,Logic/Faults/Contradiction/B021.lean,True,duty,False,False,False,False
+28ed0b79dc87,Logic/Faults/Contradiction/B013.lean,True,exact number,False,False,False,False
+28effa27bf53,Logic/Faults/Contradiction/B004.lean,True,yes or no,False,False,False,True
+2908aeee2406,Logic/Faults/Contradiction/B018.lean,True,duty,False,False,False,True
+299793567c46,Logic/Faults/Gap/B001.lean,False,,False,False,False,False
+29cf1c408d77,Logic/Faults/Contradiction/B013.lean,True,yes or no,False,False,False,True
+2a49d52942dd,Logic/Faults/Contradiction/B000.lean,True,duty,False,False,False,True
+2ac7b545ac79,Logic/Faults/Contradiction/B017.lean,True,yes or no,False,False,False,True
+2b2a2412523c,Logic/Faults/Impossible/B007.lean,False,,False,False,False,False
+2b8de1aca4d7,Logic/Faults/Inverted/B006.lean,False,,False,False,False,False
+2ba0117fa103,Logic/Faults/Impossible/B010.lean,False,,False,False,False,False
+2bdf57cab1d9,Logic/Faults/Contradiction/B003.lean,True,duty,False,False,False,True
+2be214ddefeb,Logic/Faults/Contradiction/B011.lean,True,duty,False,False,False,False
+2c339dc25d71,Logic/Faults/Inverted/B006.lean,False,,False,False,False,False
+2c4598801428,Logic/Faults/Inverted/B000.lean,False,,False,False,False,False
+2c4ea2201c05,Logic/Faults/Impossible/B001.lean,False,,False,False,False,False
+2c7b2a2f9fc3,Logic/Faults/Inverted/B005.lean,False,,False,False,False,False
+2cc2fc80b461,Logic/Faults/Impossible/B009.lean,False,,False,False,False,False
+2d99091dbff4,Logic/Faults/Inverted/B001.lean,False,,False,False,False,False
+2e37c3c5a076,Logic/Faults/Inverted/B007.lean,False,,False,False,False,False
+2e48ad79382f,Logic/Faults/Contradiction/B023.lean,True,exact number,False,False,False,False
+2e52046f8f74,Logic/Faults/Contradiction/B008.lean,True,exact text,False,False,False,False
+2fda78c7c83a,Logic/Faults/Contradiction/B023.lean,True,exact number,False,False,False,False
+303fa609195b,Logic/Faults/Circular/B001.lean,False,,False,False,False,False
+3051ba5fe9a2,Logic/Faults/Impossible/B008.lean,False,,False,False,False,False
+3052df573a34,Logic/Faults/Circular/B003.lean,False,,False,False,False,False
+306374cc7aed,Logic/Faults/Contradiction/B023.lean,True,exact text,False,False,False,False
+30c945076a19,Logic/Faults/Contradiction/B011.lean,True,duty,False,False,False,True
+315b0e3ec789,Logic/Faults/Impossible/B003.lean,False,,False,False,False,False
+3177c4816b3c,Logic/Faults/Contradiction/B011.lean,True,duty,False,False,False,False
+31947bedd95e,Logic/Faults/Contradiction/B019.lean,True,exact number,False,False,False,False
+31cd2c9ab6d3,Logic/Faults/Circular/B002.lean,False,,False,False,False,False
+321d71f73e38,Logic/Faults/Impossible/B008.lean,False,,False,False,False,False
+322ece45eceb,Logic/Faults/Contradiction/B006.lean,True,duty,False,False,False,True
+32486649a234,Logic/Faults/Contradiction/B006.lean,True,exact text,False,False,False,True
+324cc1658819,Logic/Faults/Contradiction/B005.lean,True,exact text,False,False,False,True
+3260e0986a79,Logic/Faults/Contradiction/B021.lean,True,yes or no,False,False,False,True
+32b58ad7d5f4,Logic/Faults/Contradiction/B015.lean,True,exact text,False,False,False,True
+32ca738f57ab,Logic/Faults/Impossible/B004.lean,False,,False,False,False,False
+33343402fd4e,Logic/Faults/Impossible/B011.lean,False,,False,False,False,False
+3353e0d3f786,Logic/Faults/Contradiction/B026.lean,True,exact number,False,False,False,True
+3355f68cacb4,Logic/Faults/Inverted/B001.lean,False,,False,False,False,False
+33fbe472fe57,Logic/Faults/Contradiction/B004.lean,True,exact number,False,False,False,False
+3439d8311058,Logic/Faults/Contradiction/B027.lean,True,exact number,False,False,False,True
+3479cbe0f46c,Logic/Faults/Impossible/B004.lean,False,,False,False,False,False
+34d81741f4da,Logic/Faults/Contradiction/B016.lean,True,yes or no,False,False,False,False
+34dce712fa75,Logic/Faults/Contradiction/B014.lean,True,exact text,False,False,False,True
+350de0789248,Logic/Faults/Impossible/B007.lean,False,,False,False,False,False
+35329c75790d,Logic/Faults/Contradiction/B009.lean,True,duty,False,False,False,True
+35452354b12b,Logic/Faults/Impossible/B009.lean,False,,False,False,False,False
+354ed85ec1be,Logic/Faults/Impossible/B009.lean,False,,False,False,False,False
+35c4a9351e27,Logic/Faults/Inverted/B001.lean,False,,False,False,False,False
+3629619eecfb,Logic/Faults/Contradiction/B010.lean,True,duty,False,False,False,False
+363397d96b78,Logic/Faults/Contradiction/B004.lean,True,exact number,False,False,False,False
+366f08819265,Logic/Faults/Impossible/B001.lean,False,,False,False,False,False
+368e2fd80768,Logic/Faults/Contradiction/B028.lean,True,exact number,False,False,False,False
+36a6ba0e6410,Logic/Faults/Contradiction/B014.lean,True,duty,False,False,False,True
+36d846ae0ead,Logic/Faults/Contradiction/B002.lean,True,yes or no,False,False,False,False
+36ff4360d6cc,Logic/Faults/Impossible/B006.lean,False,,False,False,False,False
+371197b1040a,Logic/Faults/Contradiction/B005.lean,True,duty,False,False,False,True
+3745d0d20b6e,Logic/Faults/Contradiction/B010.lean,True,yes or no,False,False,False,True
+37ae1c29f97d,Logic/Faults/Inverted/B005.lean,False,,False,False,False,False
+37c6fbb00e23,Logic/Faults/Circular/B000.lean,False,,False,False,False,False
+37d58a9a535f,Logic/Faults/Contradiction/B017.lean,True,exact text,False,False,False,True
+37fa101921a6,Logic/Faults/Contradiction/B004.lean,True,exact text,False,False,False,True
+3823a61699ec,Logic/Faults/Contradiction/B015.lean,True,exact text,False,False,False,False
+382abd2fa767,Logic/Faults/Inverted/B001.lean,False,,False,False,False,False
+382d7da91bc7,Logic/Faults/Contradiction/B019.lean,True,duty,False,False,False,True
+383f389c4203,Logic/Faults/Impossible/B002.lean,False,,False,False,False,False
+3852724d8eea,Logic/Faults/Circular/B002.lean,False,,False,False,False,False
+38aa372d50b4,Logic/Faults/Impossible/B010.lean,False,,False,False,False,False
+38b13c6b4f1f,Logic/Faults/Contradiction/B010.lean,True,exact number,False,False,False,False
+3942031dfee4,Logic/Faults/Contradiction/B015.lean,True,duty,False,False,False,False
+394541043944,Logic/Faults/Impossible/B011.lean,False,,False,False,False,False
+395a02c1c444,Logic/Faults/Contradiction/B019.lean,True,duty,False,False,False,True
+396015029e15,Logic/Faults/Inverted/B002.lean,False,,False,False,False,False
+399073a292db,Logic/Faults/Impossible/B005.lean,False,,False,False,False,False
+3a0bc767f44a,Logic/Faults/Circular/B002.lean,False,,False,False,False,False
+3a0f50d6e981,Logic/Faults/Conflict/B001.lean,True,yes or no,False,False,False,False
+3a12fa6fb68d,Logic/Faults/Inverted/B002.lean,False,,False,False,False,False
+3a1df890718a,Logic/Faults/Contradiction/B023.lean,True,exact text,False,False,False,True
+3a500710401f,Logic/Faults/Contradiction/B027.lean,True,exact number,False,False,False,True
+3a5eaf2a04cb,Logic/Faults/Contradiction/B007.lean,True,exact text,False,False,False,True
+3a70043ecb4f,Logic/Faults/Contradiction/B016.lean,True,duty,False,False,False,True
+3a857b8bcc35,Logic/Faults/Impossible/B001.lean,False,,False,False,False,False
+3a90f135d3c2,Logic/Faults/Contradiction/B028.lean,True,yes or no,False,False,False,False
+3abbf3db680c,Logic/Faults/Inverted/B002.lean,False,,False,False,False,False
+3b3e500a3a4e,Logic/Faults/Contradiction/B017.lean,True,duty,False,False,False,True
+3b5b5359192f,Logic/Faults/Inverted/B002.lean,False,,False,False,False,False
+3b6d82273ab9,Logic/Faults/Contradiction/B023.lean,True,exact number,False,False,False,True
+3b783db1138e,Logic/Faults/Contradiction/B009.lean,True,exact number,False,False,False,False
+3b8a28d886f5,Logic/Faults/Impossible/B006.lean,False,,False,False,False,False
+3b9f8763cfdc,Logic/Faults/Conflict/B002.lean,True,yes or no,False,False,False,False
+3be94fe676a2,Logic/Faults/Conflict/B001.lean,True,yes or no,False,False,False,False
+3c687e5b34c4,Logic/Faults/Impossible/B003.lean,False,,False,False,False,False
+3c85a5694cab,Logic/Faults/Impossible/B008.lean,False,,False,False,False,False
+3caa60f689a3,Logic/Faults/Inverted/B002.lean,False,,False,False,False,False
+3cd8ffb3db34,Logic/Faults/Inverted/B000.lean,False,,False,False,False,False
+3d687ff1cb12,Logic/Faults/Contradiction/B016.lean,True,exact text,False,False,False,True
+3de3f84cf477,Logic/Faults/Conflict/B001.lean,True,yes or no,False,False,False,False
+3dff1d44fd29,Logic/Faults/Impossible/B009.lean,False,,False,False,False,False
+3e510b9d8226,Logic/Faults/Impossible/B006.lean,False,,False,False,False,False
+3e65de3b3afa,Logic/Faults/Contradiction/B007.lean,True,exact text,False,False,False,False
+3e81b5951d8b,Logic/Faults/Conflict/B002.lean,True,yes or no,False,False,False,False
+3ebfa16336c7,Logic/Faults/Contradiction/B015.lean,True,exact number,False,False,False,False
+3efcc06d1478,Logic/Faults/Contradiction/B021.lean,True,duty,False,False,False,False
+3f112f5c22ff,Logic/Faults/Impossible/B001.lean,False,,False,False,False,False
+3f75a803298d,Logic/Faults/Contradiction/B010.lean,True,exact number,False,False,False,False
+3faac044f2ee,Logic/Faults/Impossible/B005.lean,False,,False,False,False,False
+4011ac0d8d55,Logic/Faults/Contradiction/B019.lean,True,yes or no,False,False,False,False
+401250e72d77,Logic/Faults/Gap/B002.lean,False,,False,False,False,False
+409e39260a68,Logic/Faults/Contradiction/B024.lean,True,exact number,False,False,False,True
+40d3e2b6a8b7,Logic/Faults/Contradiction/B006.lean,True,duty,False,False,False,True
+40d52fbdaa4a,Logic/Faults/Contradiction/B020.lean,True,duty,False,False,False,True
+4105fd55a4f7,Logic/Faults/Contradiction/B023.lean,True,exact number,False,False,False,True
+4108f2dcc74e,Logic/Faults/Contradiction/B008.lean,True,duty,False,False,False,True
+411598f8d8bc,Logic/Faults/Contradiction/B026.lean,True,exact number,False,False,False,True
+4137a72331d6,Logic/Faults/Contradiction/B002.lean,True,yes or no,False,False,False,True
+413de12cae90,Logic/Faults/Impossible/B010.lean,False,,False,False,False,False
+4140c4a7ec93,Logic/Faults/Contradiction/B014.lean,True,exact text,False,False,False,False
+4168781fd7bb,Logic/Faults/Contradiction/B022.lean,True,duty,False,False,False,False
+422f73d1a40f,Logic/Faults/Contradiction/B013.lean,True,exact text,False,False,False,True
+4267106085a9,Logic/Faults/Circular/B001.lean,False,,False,False,False,False
+427e6894c5e8,Logic/Faults/Circular/B003.lean,False,,False,False,False,False
+42d1d71bc7cb,Logic/Faults/Impossible/B004.lean,False,,False,False,False,False
+42d529602bfa,Logic/Faults/Inverted/B000.lean,False,,False,False,False,False
+42dd6ba8ca03,Logic/Faults/Contradiction/B019.lean,True,duty,False,False,False,False
+4330944bc076,Logic/Faults/Impossible/B002.lean,False,,False,False,False,False
+43b9a2dcffae,Logic/Faults/Impossible/B005.lean,False,,False,False,False,False
+44144ef4d72f,Logic/Faults/Contradiction/B001.lean,True,exact number,False,False,False,False
+441682b8c07c,Logic/Faults/Contradiction/B025.lean,True,exact number,False,False,False,True
+4431a6b8a93f,Logic/Faults/Contradiction/B007.lean,True,exact text,False,False,False,False
+4438fe730cb1,Logic/Faults/Inverted/B000.lean,False,,False,False,False,False
+44a2d73b8ebf,Logic/Faults/Impossible/B007.lean,False,,False,False,False,False
+44b95602b67d,Logic/Faults/Contradiction/B019.lean,True,duty,False,False,False,True
+44e2778cba2c,Logic/Faults/Inverted/B007.lean,False,,False,False,False,False
+45208c6c0a2d,Logic/Faults/Impossible/B006.lean,False,,False,False,False,False
+4542d4c6f59d,Logic/Faults/Impossible/B003.lean,False,,False,False,False,False
+4586a3a7006f,Logic/Faults/Contradiction/B019.lean,True,exact text,False,False,False,True
+46025130b462,Logic/Faults/Impossible/B003.lean,False,,False,False,False,False
+4657e761a164,Logic/Faults/Impossible/B010.lean,False,,False,False,False,False
+46eb69a98aff,Logic/Faults/Impossible/B007.lean,False,,False,False,False,False
+472d737b4878,Logic/Faults/Contradiction/B006.lean,True,duty,False,False,False,True
+473c191567fd,Logic/Faults/Contradiction/B009.lean,True,duty,False,False,False,True
+476cb84a9b7e,Logic/Faults/Contradiction/B003.lean,True,duty,False,False,False,True
+478ab4dd14f7,Logic/Faults/Contradiction/B004.lean,True,duty,False,False,False,False
+48a12e3279a4,Logic/Faults/Contradiction/B024.lean,True,exact text,False,False,False,False
+48b73448adff,Logic/Faults/Contradiction/B001.lean,True,duty,False,False,False,True
+48f4fc5259ef,Logic/Faults/Impossible/B004.lean,False,,False,False,False,False
+48f77b2c18f3,Logic/Faults/Contradiction/B007.lean,True,exact number,False,False,False,False
+4913ad09bbaa,Logic/Faults/Circular/B000.lean,False,,False,False,False,False
+49797eb6ab84,Logic/Faults/Contradiction/B020.lean,True,duty,False,False,False,True
+49aa39af83b5,Logic/Faults/Impossible/B002.lean,False,,False,False,False,False
+49c63668f107,Logic/Faults/Contradiction/B017.lean,True,duty,False,False,False,True
+49cdf503a3d8,Logic/Faults/Impossible/B007.lean,False,,False,False,False,False
+49d6a5de6b0f,Logic/Faults/Inverted/B004.lean,False,,False,False,False,False
+4a2d118000ac,Logic/Faults/Contradiction/B025.lean,True,exact number,False,False,False,False
+4a36fda73d36,Logic/Faults/Contradiction/B017.lean,True,exact number,False,False,False,False
+4a3e11043e48,Logic/Faults/Inverted/B004.lean,False,,False,False,False,False
+4abae3d43451,Logic/Faults/Impossible/B003.lean,False,,False,False,False,False
+4ae5a7f6046f,Logic/Faults/Contradiction/B025.lean,True,exact number,False,False,False,False
+4be6c0b685d0,Logic/Faults/Impossible/B010.lean,False,,False,False,False,False
+4bf8594481a6,Logic/Faults/Impossible/B005.lean,False,,False,False,False,False
+4caa7eee7f1b,Logic/Faults/Impossible/B010.lean,False,,False,False,False,False
+4cd90d87c224,Logic/Faults/Circular/B002.lean,False,,False,False,False,False
+4cda9ff6606c,Logic/Faults/Contradiction/B018.lean,True,duty,False,False,False,True
+4d9afaa3fc1c,Logic/Faults/Inverted/B004.lean,False,,False,False,False,False
+4e4453f6f209,Logic/Faults/Impossible/B004.lean,False,,False,False,False,False
+4e8a5d70cd1c,Logic/Faults/Contradiction/B005.lean,True,duty,False,False,False,True
+4e9dce2622de,Logic/Faults/Contradiction/B005.lean,True,duty,False,False,False,True
+4eb5e21df3b7,Logic/Faults/Contradiction/B025.lean,True,exact number,False,False,False,False
+4ec2eb8d52fe,Logic/Faults/Contradiction/B015.lean,True,duty,False,False,False,True
+4f20166a5432,Logic/Faults/Contradiction/B010.lean,True,exact number,False,False,False,False
+4f5bf5fb79cd,Logic/Faults/Impossible/B005.lean,False,,False,False,False,False
+4fb7e0467768,Logic/Faults/Circular/B000.lean,False,,False,False,False,False
+4fd8d99d4c9f,Logic/Faults/Impossible/B005.lean,False,,False,False,False,False
+4ff49eb92375,Logic/Faults/Impossible/B005.lean,False,,False,False,False,False
+505a3cac21d8,Logic/Faults/Contradiction/B023.lean,True,duty,False,False,False,False
+506320821983,Logic/Faults/Circular/B003.lean,False,,False,False,False,False
+507d6cc1f4a6,Logic/Faults/Contradiction/B028.lean,True,exact number,False,False,False,False
+50db69a4f8f2,Logic/Faults/Impossible/B001.lean,False,,False,False,False,False
+50ea29b6487b,Logic/Faults/Contradiction/B014.lean,True,exact text,False,False,False,True
+50ff083ed705,Logic/Faults/Contradiction/B014.lean,True,exact text,False,False,False,False
+51149edb8dbf,Logic/Faults/Circular/B003.lean,False,,False,False,False,False
+51379438c333,Logic/Faults/Contradiction/B028.lean,True,exact text,False,False,False,True
+51720e9d31b4,Logic/Faults/Gap/B001.lean,False,,False,False,False,False
+51782dca86fa,Logic/Faults/Contradiction/B004.lean,True,duty,False,False,False,False
+519128aa8896,Logic/Faults/Inverted/B002.lean,False,,False,False,False,False
+520683f7bad2,Logic/Faults/Impossible/B005.lean,False,,False,False,False,False
+5250fe62d8c2,Logic/Faults/Contradiction/B007.lean,True,exact text,False,False,False,True
+5272c7df784b,Logic/Faults/Impossible/B007.lean,False,,False,False,False,False
+529b99cc541b,Logic/Faults/Circular/B000.lean,False,,False,False,False,False
+52ba13b55782,Logic/Faults/Contradiction/B005.lean,True,duty,False,False,False,False
+52cf2094a882,Logic/Faults/Impossible/B002.lean,False,,False,False,False,False
+536ffda69123,Logic/Faults/Contradiction/B025.lean,True,duty,False,False,False,False
+539c7fbcff36,Logic/Faults/Inverted/B003.lean,False,,False,False,False,False
+53a8bf00839a,Logic/Faults/Inverted/B003.lean,False,,False,False,False,False
+53b23265530f,Logic/Faults/Contradiction/B014.lean,True,exact number,False,False,False,False
+53c601f17a4a,Logic/Faults/Contradiction/B028.lean,True,exact number,False,False,False,True
+5451c940bec2,Logic/Faults/Contradiction/B004.lean,True,yes or no,False,False,False,True
+5482a44667dd,Logic/Faults/Inverted/B001.lean,False,,False,False,False,False
+54b7360e5f97,Logic/Faults/Contradiction/B029.lean,True,yes or no,False,False,False,False
+55120a6bfb39,Logic/Faults/Impossible/B002.lean,False,,False,False,False,False
+55354101ffcf,Logic/Faults/Contradiction/B028.lean,True,exact number,False,False,False,True
+555701818b49,Logic/Faults/Contradiction/B009.lean,True,exact text,False,False,False,False
+55946b25c3d8,Logic/Faults/Inverted/B005.lean,False,,False,False,False,False
+55ac69d7868b,Logic/Faults/Contradiction/B014.lean,True,exact text,False,False,False,True
+5608423ad399,Logic/Faults/Impossible/B010.lean,False,,False,False,False,False
+56765259c49d,Logic/Faults/Contradiction/B003.lean,True,duty,False,False,False,True
+5685be1f99f5,Logic/Faults/Circular/B000.lean,False,,False,False,False,False
+56b3d437be75,Logic/Faults/Contradiction/B006.lean,True,exact text,False,False,False,False
+56b517a2cafa,Logic/Faults/Inverted/B000.lean,False,,False,False,False,False
+56c9978802d5,Logic/Faults/Contradiction/B004.lean,True,exact number,False,False,False,False
+573a5333cf19,Logic/Faults/Impossible/B006.lean,False,,False,False,False,False
+57675a9ee99a,Logic/Faults/Contradiction/B024.lean,True,exact text,False,False,False,False
+57ae4369265c,Logic/Faults/Contradiction/B020.lean,True,duty,False,False,False,True
+57e3f9bb2122,Logic/Faults/Contradiction/B013.lean,True,exact text,False,False,False,False
+585b75a7dbc1,Logic/Faults/Impossible/B008.lean,False,,False,False,False,False
+588f5ad24609,Logic/Faults/Circular/B000.lean,False,,False,False,False,False
+58bfdaf8fd44,Logic/Faults/Impossible/B007.lean,False,,False,False,False,False
+59213b157a36,Logic/Faults/Gap/B001.lean,False,,False,False,False,False
+5958dd54242b,Logic/Faults/Inverted/B004.lean,False,,False,False,False,False
+59f82e0a68fd,Logic/Faults/Contradiction/B000.lean,True,duty,False,False,False,True
+59f88623ae90,Logic/Faults/Inverted/B005.lean,False,,False,False,False,False
+5a0506d78fb0,Logic/Faults/Impossible/B006.lean,False,,False,False,False,False
+5a8473195292,Logic/Faults/Contradiction/B024.lean,True,exact text,False,False,False,True
+5acaa2fa987c,Logic/Faults/Contradiction/B014.lean,True,exact text,False,False,False,True
+5aeb621f1ce2,Logic/Faults/Circular/B003.lean,False,,False,False,False,False
+5b1251514a66,Logic/Faults/Impossible/B010.lean,False,,False,False,False,False
+5b404a08b27d,Logic/Faults/Contradiction/B010.lean,True,duty,False,False,False,True
+5b6433e0922a,Logic/Faults/Impossible/B001.lean,False,,False,False,False,False
+5b9561efbe20,Logic/Faults/Contradiction/B007.lean,True,duty,False,False,False,True
+5ba61ba19f24,Logic/Faults/Circular/B000.lean,False,,False,False,False,False
+5bc5dbc07581,Logic/Faults/Contradiction/B024.lean,True,exact text,False,False,False,True
+5be385d213b8,Logic/Faults/Impossible/B000.lean,False,,False,False,False,False
+5c07db7c91da,Logic/Faults/Gap/B002.lean,False,,False,False,False,False
+5c0aa44b2353,Logic/Faults/Contradiction/B012.lean,True,yes or no,False,False,False,False
+5c6942609af0,Logic/Faults/Gap/B001.lean,False,,False,False,False,False
+5c6d99aeca0d,Logic/Faults/Impossible/B000.lean,False,,False,False,False,False
+5c7c424ef047,Logic/Faults/Circular/B002.lean,False,,False,False,False,False
+5cd6ec74e844,Logic/Faults/Contradiction/B027.lean,True,yes or no,False,False,False,False
+5d11a2e9c0e5,Logic/Faults/Impossible/B008.lean,False,,False,False,False,False
+5d1696d47135,Logic/Faults/Inverted/B000.lean,False,,False,False,False,False
+5d2c543e033d,Logic/Faults/Impossible/B008.lean,False,,False,False,False,False
+5d3fce4b44f4,Logic/Faults/Contradiction/B003.lean,True,duty,False,False,False,True
+5d44ddfd0f4a,Logic/Faults/Conflict/B001.lean,True,yes or no,False,False,False,False
+5de8fc766e5f,Logic/Faults/Inverted/B003.lean,False,,False,False,False,False
+5e5a20f658ec,Logic/Faults/Conflict/B001.lean,True,yes or no,False,False,False,False
+5eb0272da03f,Logic/Faults/Gap/B000.lean,False,,False,False,False,False
+5ec1ee2bab5a,Logic/Faults/Contradiction/B009.lean,True,exact number,False,False,False,False
+5f2e7ad0e121,Logic/Faults/Circular/B001.lean,False,,False,False,False,False
+5fc8d0f0ea9f,Logic/Faults/Contradiction/B020.lean,True,duty,False,False,False,True
+5fcc62714ce5,Logic/Faults/Impossible/B001.lean,False,,False,False,False,False
+5fd548c849f3,Logic/Faults/Impossible/B008.lean,False,,False,False,False,False
+5fd5fcbdda8d,Logic/Faults/Contradiction/B025.lean,True,duty,False,False,False,False
+5ffad9ae774b,Logic/Faults/Contradiction/B006.lean,True,duty,False,False,False,False
+6018c2e63604,Logic/Faults/Contradiction/B016.lean,True,exact text,False,False,False,False
+602269c85f0a,Logic/Faults/Contradiction/B010.lean,True,exact number,False,False,False,False
+603467a33724,Logic/Faults/Contradiction/B002.lean,True,duty,False,False,False,True
+605021950c12,Logic/Faults/Contradiction/B015.lean,True,yes or no,False,False,False,False
+605d393b5f56,Logic/Faults/Impossible/B007.lean,False,,False,False,False,False
+60bc41f62365,Logic/Faults/Contradiction/B001.lean,True,duty,False,False,False,True
+60ddca40c128,Logic/Faults/Contradiction/B022.lean,True,exact text,False,False,False,False
+6117431176a0,Logic/Faults/Conflict/B002.lean,True,yes or no,False,False,False,False
+612261d8e4cc,Logic/Faults/Gap/B002.lean,False,,False,False,False,False
+614491edb54f,Logic/Faults/Conflict/B000.lean,True,yes or no,False,False,False,False
+6152c3ae1f39,Logic/Faults/Contradiction/B028.lean,True,duty,False,False,False,False
+6180a025ca5d,Logic/Faults/Gap/B001.lean,False,,False,False,False,False
+61944c9b04e2,Logic/Faults/Impossible/B007.lean,False,,False,False,False,False
+61c0b13a37a3,Logic/Faults/Impossible/B007.lean,False,,False,False,False,False
+61ea84142a8d,Logic/Faults/Impossible/B010.lean,False,,False,False,False,False
+6201b903e356,Logic/Faults/Circular/B000.lean,False,,False,False,False,False
+6279b14fd140,Logic/Faults/Impossible/B001.lean,False,,False,False,False,False
+6355922f6cda,Logic/Faults/Inverted/B005.lean,False,,False,False,False,False
+636f7235cf7a,Logic/Faults/Inverted/B000.lean,False,,False,False,False,False
+639e86699119,Logic/Faults/Inverted/B006.lean,False,,False,False,False,False
+63f18cf5747e,Logic/Faults/Contradiction/B000.lean,True,yes or no,False,False,False,False
+643c704e172d,Logic/Faults/Impossible/B010.lean,False,,False,False,False,False
+64d39eb248f5,Logic/Faults/Impossible/B008.lean,False,,False,False,False,False
+65175a23a236,Logic/Faults/Impossible/B008.lean,False,,False,False,False,False
+6560d805cc7f,Logic/Faults/Impossible/B005.lean,False,,False,False,False,False
+65a82faee124,Logic/Faults/Contradiction/B012.lean,True,exact text,False,False,False,True
+65b57d35627b,Logic/Faults/Contradiction/B004.lean,True,exact text,False,False,False,True
+65ea5d30d785,Logic/Faults/Contradiction/B002.lean,True,duty,False,False,False,False
+6618ba095439,Logic/Faults/Contradiction/B015.lean,True,exact text,False,False,False,True
+668108223801,Logic/Faults/Circular/B003.lean,False,,False,False,False,False
+6689d819b8d1,Logic/Faults/Inverted/B002.lean,False,,False,False,False,False
+66fd27f38e3b,Logic/Faults/Circular/B000.lean,False,,False,False,False,False
+66fd5b02d69e,Logic/Faults/Contradiction/B018.lean,True,duty,False,False,False,True
+676dd45f714b,Logic/Faults/Impossible/B000.lean,False,,False,False,False,False
+678559a67e7d,Logic/Faults/Circular/B002.lean,False,,False,False,False,False
+679ed69a2a9b,Logic/Faults/Inverted/B006.lean,False,,False,False,False,False
+68649aac52c9,Logic/Faults/Contradiction/B009.lean,True,duty,False,False,False,False
+688040a9078f,Logic/Faults/Contradiction/B023.lean,True,duty,False,False,False,False
+68afa1799300,Logic/Faults/Contradiction/B017.lean,True,duty,False,False,False,True
+68ccb3fce839,Logic/Faults/Impossible/B008.lean,False,,False,False,False,False
+68d79d7d8120,Logic/Faults/Impossible/B009.lean,False,,False,False,False,False
+693f1001d4cd,Logic/Faults/Contradiction/B007.lean,True,duty,False,False,False,True
+69446f6ea09d,Logic/Faults/Impossible/B006.lean,False,,False,False,False,False
+694760554e0f,Logic/Faults/Contradiction/B003.lean,True,duty,False,False,False,True
+6957d0a74518,Logic/Faults/Impossible/B003.lean,False,,False,False,False,False
+695da3e4cc01,Logic/Faults/Contradiction/B019.lean,True,duty,False,False,False,False
+698dab127d43,Logic/Faults/Contradiction/B029.lean,True,exact number,False,False,False,False
+69918f941380,Logic/Faults/Contradiction/B000.lean,True,exact text,False,False,False,True
+69b2f42bc501,Logic/Faults/Contradiction/B002.lean,True,duty,False,False,False,True
+69f16645218c,Logic/Faults/Contradiction/B003.lean,True,exact number,False,False,False,False
+6a12fe8bdfaf,Logic/Faults/Contradiction/B025.lean,True,yes or no,False,False,False,False
+6a7110456beb,Logic/Faults/Gap/B001.lean,False,,False,False,False,False
+6b095233e0ca,Logic/Faults/Contradiction/B008.lean,True,duty,False,False,False,False
+6b5718668f32,Logic/Faults/Contradiction/B016.lean,True,duty,False,False,False,False
+6b7b8ff75859,Logic/Faults/Contradiction/B007.lean,True,duty,False,False,False,False
+6b86f9e75ef6,Logic/Faults/Contradiction/B025.lean,True,exact number,False,False,False,False
+6b930eb92219,Logic/Faults/Circular/B000.lean,False,,False,False,False,False
+6bdafaec5566,Logic/Faults/Contradiction/B022.lean,True,exact number,False,False,False,False
+6c34cab48eee,Logic/Faults/Contradiction/B015.lean,True,duty,False,False,False,True
+6c4960795fa9,Logic/Faults/Contradiction/B022.lean,True,exact text,False,False,False,False
+6c54739286c0,Logic/Faults/Contradiction/B006.lean,True,duty,False,False,False,True
+6c75bb760d5a,Logic/Faults/Contradiction/B010.lean,True,yes or no,False,False,False,False
+6c8b7a2ead3f,Logic/Faults/Contradiction/B020.lean,True,exact number,False,False,False,True
+6cd672a6ab43,Logic/Faults/Contradiction/B009.lean,True,exact text,False,False,False,True
+6cd7ab600a6c,Logic/Faults/Gap/B001.lean,False,,False,False,False,False
+6d479668315f,Logic/Faults/Impossible/B009.lean,False,,False,False,False,False
+6d7c1c9c7693,Logic/Faults/Impossible/B004.lean,False,,False,False,False,False
+6dea0e77dce4,Logic/Faults/Impossible/B005.lean,False,,False,False,False,False
+6e2452676b98,Logic/Faults/Contradiction/B014.lean,True,duty,False,False,False,True
+6e40ddcf326d,Logic/Faults/Impossible/B005.lean,False,,False,False,False,False
+6e860625791b,Logic/Faults/Circular/B002.lean,False,,False,False,False,False
+6f09b764e0c1,Logic/Faults/Inverted/B006.lean,False,,False,False,False,False
+6f3b3c95e1bd,Logic/Faults/Contradiction/B002.lean,True,exact number,False,False,False,False
+6f3c3ef72d36,Logic/Faults/Contradiction/B014.lean,True,exact number,False,False,False,False
+6f3f8efe88d7,Logic/Faults/Contradiction/B015.lean,True,exact text,False,False,False,True
+6f4b7f816046,Logic/Faults/Inverted/B000.lean,False,,False,False,False,False
+6f51e98796c2,Logic/Faults/Impossible/B004.lean,False,,False,False,False,False
+6f5946504cdc,Logic/Faults/Contradiction/B001.lean,True,exact number,False,False,False,False
+6f6dc53bef28,Logic/Faults/Impossible/B003.lean,False,,False,False,False,False
+6f6f9862d264,Logic/Faults/Contradiction/B010.lean,True,duty,False,False,False,False
+6faf517d8cd3,Logic/Faults/Impossible/B000.lean,False,,False,False,False,False
+6fc418d5c909,Logic/Faults/Impossible/B001.lean,False,,False,False,False,False
+6fcea62a8495,Logic/Faults/Contradiction/B008.lean,True,duty,False,False,False,True
+700074a702ac,Logic/Faults/Conflict/B001.lean,True,yes or no,False,False,False,False
+700b78d6b8ea,Logic/Faults/Conflict/B000.lean,True,yes or no,False,False,False,False
+70810a252c8c,Logic/Faults/Inverted/B003.lean,False,,False,False,False,False
+70cc20ecbc3b,Logic/Faults/Conflict/B002.lean,True,yes or no,False,False,False,False
+7141c1024c6b,Logic/Faults/Contradiction/B000.lean,True,duty,False,False,False,False
+71443ba6fe0c,Logic/Faults/Contradiction/B002.lean,True,exact text,False,False,False,True
+716607be0b15,Logic/Faults/Impossible/B009.lean,False,,False,False,False,False
+71c3da91ae84,Logic/Faults/Contradiction/B001.lean,True,duty,False,False,False,True
+71c9daefc378,Logic/Faults/Inverted/B004.lean,False,,False,False,False,False
+722deb2a138e,Logic/Faults/Inverted/B000.lean,False,,False,False,False,False
+7257a353b25a,Logic/Faults/Contradiction/B006.lean,True,duty,False,False,False,True
+72b327e1c8ce,Logic/Faults/Contradiction/B018.lean,True,exact number,False,False,False,True
+72d148cfae19,Logic/Faults/Contradiction/B015.lean,True,exact text,False,False,False,False
+72f418871893,Logic/Faults/Impossible/B003.lean,False,,False,False,False,False
+731a61f6e5f6,Logic/Faults/Inverted/B007.lean,False,,False,False,False,False
+735b403c172c,Logic/Faults/Inverted/B000.lean,False,,False,False,False,False
+736b4af8f766,Logic/Faults/Inverted/B007.lean,False,,False,False,False,False
+7380b274518b,Logic/Faults/Gap/B002.lean,False,,False,False,False,False
+739e99277129,Logic/Faults/Contradiction/B012.lean,True,exact number,False,False,False,False
+73dece248781,Logic/Faults/Circular/B002.lean,False,,False,False,False,False
+73df9a47464d,Logic/Faults/Contradiction/B007.lean,True,yes or no,False,False,False,True
+73df9d931558,Logic/Faults/Circular/B002.lean,False,,False,False,False,False
+73ec8203e2f0,Logic/Faults/Contradiction/B026.lean,True,yes or no,False,False,False,False
+73f0e57b06c1,Logic/Faults/Gap/B000.lean,False,,False,False,False,False
+742f010a332d,Logic/Faults/Contradiction/B016.lean,True,yes or no,False,False,False,True
+746eabcacd93,Logic/Faults/Contradiction/B011.lean,True,exact number,False,False,False,True
+74906f0ee05e,Logic/Faults/Impossible/B003.lean,False,,False,False,False,False
+749a18af023a,Logic/Faults/Contradiction/B000.lean,True,exact number,False,False,False,True
+75090c0c0e27,Logic/Faults/Contradiction/B008.lean,True,exact text,False,False,False,False
+75617e639c44,Logic/Faults/Contradiction/B017.lean,True,exact text,False,False,False,True
+75ae4e4be725,Logic/Faults/Contradiction/B015.lean,True,duty,False,False,False,True
+75b543620bdd,Logic/Faults/Contradiction/B013.lean,True,exact number,False,False,False,False
+75d876e7a4b8,Logic/Faults/Inverted/B003.lean,False,,False,False,False,False
+75ebfba94564,Logic/Faults/Contradiction/B022.lean,True,exact number,False,False,False,True
+760455dc4c2c,Logic/Faults/Contradiction/B010.lean,True,duty,False,False,False,True
+761ca2ed76f7,Logic/Faults/Conflict/B000.lean,True,yes or no,False,False,False,False
+7684c7a93074,Logic/Faults/Contradiction/B017.lean,True,duty,False,False,False,True
+76df98b81bc9,Logic/Faults/Contradiction/B028.lean,True,exact text,False,False,False,True
+77169e06816b,Logic/Faults/Contradiction/B015.lean,True,duty,False,False,False,True
+7723ac8acf72,Logic/Faults/Inverted/B004.lean,False,,False,False,False,False
+774822a2a370,Logic/Faults/Impossible/B009.lean,False,,False,False,False,False
+775471c9c1e5,Logic/Faults/Impossible/B003.lean,False,,False,False,False,False
+7757ce7580d6,Logic/Faults/Contradiction/B024.lean,True,exact text,False,False,False,False
+77e4d407194a,Logic/Faults/Inverted/B006.lean,False,,False,False,False,False
+78095a018285,Logic/Faults/Inverted/B000.lean,False,,False,False,False,False
+78151d635981,Logic/Faults/Circular/B003.lean,False,,False,False,False,False
+781943509e87,Logic/Faults/Contradiction/B002.lean,True,duty,False,False,False,True
+7849906fdeb4,Logic/Faults/Contradiction/B018.lean,True,exact text,False,False,False,True
+787c5cb2dab8,Logic/Faults/Circular/B001.lean,False,,False,False,False,False
+788127d653ba,Logic/Faults/Contradiction/B018.lean,True,exact text,False,False,False,False
+7909f50ab138,Logic/Faults/Contradiction/B003.lean,True,duty,False,False,False,True
+792bf6cb63ba,Logic/Faults/Contradiction/B008.lean,True,yes or no,False,False,False,True
+79609065dc24,Logic/Faults/Contradiction/B021.lean,True,duty,False,False,False,True
+799307e5a414,Logic/Faults/Contradiction/B022.lean,True,yes or no,False,False,False,False
+79ab6be100c5,Logic/Faults/Inverted/B002.lean,False,,False,False,False,False
+7a40a4adf6f2,Logic/Faults/Conflict/B000.lean,True,yes or no,False,False,False,False
+7a8a11248d60,Logic/Faults/Impossible/B006.lean,False,,False,False,False,False
+7b1ca4100d23,Logic/Faults/Contradiction/B024.lean,True,exact text,False,False,False,True
+7b1e5d0070a2,Logic/Faults/Contradiction/B009.lean,True,duty,False,False,False,True
+7b3d30e01c00,Logic/Faults/Contradiction/B026.lean,True,exact number,False,False,False,True
+7b4dc38d5913,Logic/Faults/Contradiction/B010.lean,True,yes or no,False,False,False,True
+7b58f40e4e52,Logic/Faults/Contradiction/B008.lean,True,exact text,False,False,False,True
+7b6e024b608d,Logic/Faults/Contradiction/B005.lean,True,exact text,False,False,False,True
+7b82b38d6749,Logic/Faults/Inverted/B005.lean,False,,False,False,False,False
+7bf092cf5ea6,Logic/Faults/Inverted/B006.lean,False,,False,False,False,False
+7c216a110786,Logic/Faults/Gap/B001.lean,False,,False,False,False,False
+7c22d4d0745e,Logic/Faults/Contradiction/B014.lean,True,exact text,False,False,False,True
+7c33ea4725da,Logic/Faults/Contradiction/B027.lean,True,exact number,False,False,False,False
+7c7447eccf1a,Logic/Faults/Contradiction/B026.lean,True,exact text,False,False,False,False
+7ce4e9dc21d6,Logic/Faults/Contradiction/B012.lean,True,exact number,False,False,False,True
+7d084ddf6d9e,Logic/Faults/Impossible/B008.lean,False,,False,False,False,False
+7d6e30732317,Logic/Faults/Contradiction/B009.lean,True,duty,False,False,False,False
+7d7e1737cc11,Logic/Faults/Circular/B000.lean,False,,False,False,False,False
+7ddf5625f036,Logic/Faults/Contradiction/B020.lean,True,exact text,False,False,False,True
+7e2eb65e95e1,Logic/Faults/Inverted/B003.lean,False,,False,False,False,False
+7e4d7991232c,Logic/Faults/Inverted/B005.lean,False,,False,False,False,False
+7e71a3f522d7,Logic/Faults/Inverted/B002.lean,False,,False,False,False,False
+7ec1f1109beb,Logic/Faults/Inverted/B007.lean,False,,False,False,False,False
+7ee248d93c94,Logic/Faults/Impossible/B001.lean,False,,False,False,False,False
+7ef24097c9c4,Logic/Faults/Inverted/B003.lean,False,,False,False,False,False
+7f574062fb1a,Logic/Faults/Inverted/B001.lean,False,,False,False,False,False
+7f91eb247182,Logic/Faults/Circular/B000.lean,False,,False,False,False,False
+7f9ae47dcf1a,Logic/Faults/Inverted/B004.lean,False,,False,False,False,False
+7fd07bfb0bd3,Logic/Faults/Circular/B000.lean,False,,False,False,False,False
+7fd3cfe9d6da,Logic/Faults/Impossible/B008.lean,False,,False,False,False,False
+7fddd08f6cb7,Logic/Faults/Contradiction/B012.lean,True,yes or no,False,False,False,True
+80a814bafe89,Logic/Faults/Inverted/B003.lean,False,,False,False,False,False
+80aaee0c6072,Logic/Faults/Contradiction/B010.lean,True,exact text,False,False,False,True
+80b92f2fc0a0,Logic/Faults/Contradiction/B012.lean,True,exact text,False,False,False,True
+80e9db509a63,Logic/Faults/Circular/B001.lean,False,,False,False,False,False
+8112d67db007,Logic/Faults/Contradiction/B007.lean,True,exact text,False,False,False,False
+811761d092ae,Logic/Faults/Inverted/B004.lean,False,,False,False,False,False
+81392cf9f24a,Logic/Faults/Impossible/B000.lean,False,,False,False,False,False
+81493d299754,Logic/Faults/Contradiction/B028.lean,True,yes or no,False,False,False,True
+8158d5004b8d,Logic/Faults/Contradiction/B016.lean,True,yes or no,False,False,False,True
+81b1964fcae9,Logic/Faults/Conflict/B002.lean,True,yes or no,False,False,False,False
+81d39010a935,Logic/Faults/Contradiction/B018.lean,True,duty,False,False,False,True
+820a2c613a21,Logic/Faults/Impossible/B000.lean,False,,False,False,False,False
+8251d530e389,Logic/Faults/Impossible/B005.lean,False,,False,False,False,False
+829ff4f4a5d9,Logic/Faults/Contradiction/B013.lean,True,yes or no,False,False,False,True
+83081caac89f,Logic/Faults/Contradiction/B018.lean,True,duty,False,False,False,True
+83095f972aef,Logic/Faults/Impossible/B010.lean,False,,False,False,False,False
+83157a182d4a,Logic/Faults/Contradiction/B014.lean,True,exact text,False,False,False,True
+833ad740b8dd,Logic/Faults/Impossible/B006.lean,False,,False,False,False,False
+83412636a6d7,Logic/Faults/Contradiction/B026.lean,True,exact number,False,False,False,True
+839bea586ddf,Logic/Faults/Contradiction/B022.lean,True,exact number,False,False,False,True
+83fb30b7c24d,Logic/Faults/Gap/B000.lean,False,,False,False,False,False
+83fdb863a08a,Logic/Faults/Impossible/B002.lean,False,,False,False,False,False
+84234403f6b3,Logic/Faults/Conflict/B001.lean,True,yes or no,False,False,False,False
+843c14ae5f38,Logic/Faults/Contradiction/B027.lean,True,exact number,False,False,False,True
+846ea76a029b,Logic/Faults/Inverted/B004.lean,False,,False,False,False,False
+849dd101dabd,Logic/Faults/Contradiction/B020.lean,True,duty,False,False,False,True
+84eb8e06a4d5,Logic/Faults/Inverted/B003.lean,False,,False,False,False,False
+84fbcadc700f,Logic/Faults/Impossible/B005.lean,False,,False,False,False,False
+859975f871f9,Logic/Faults/Contradiction/B003.lean,True,duty,False,False,False,True
+85b3642383fd,Logic/Faults/Contradiction/B008.lean,True,duty,False,False,False,True
+85f5e971ded3,Logic/Faults/Inverted/B005.lean,False,,False,False,False,False
+8618ba0cac3d,Logic/Faults/Contradiction/B010.lean,True,duty,False,False,False,False
+86d912832d10,Logic/Faults/Impossible/B006.lean,False,,False,False,False,False
+870d8bb9041f,Logic/Faults/Contradiction/B013.lean,True,duty,False,False,False,False
+87140b039c06,Logic/Faults/Inverted/B004.lean,False,,False,False,False,False
+871b04d1fded,Logic/Faults/Impossible/B001.lean,False,,False,False,False,False
+8789a0693b75,Logic/Faults/Contradiction/B009.lean,True,exact text,False,False,False,True
+87db7915f59d,Logic/Faults/Contradiction/B024.lean,True,yes or no,False,False,False,False
+87e2263c1037,Logic/Faults/Contradiction/B000.lean,True,duty,False,False,False,False
+88bdddfbce50,Logic/Faults/Contradiction/B024.lean,True,exact text,False,False,False,False
+892955b3415c,Logic/Faults/Contradiction/B010.lean,True,duty,False,False,False,True
+89fdca06a7b5,Logic/Faults/Impossible/B002.lean,False,,False,False,False,False
+8a1baeb4050a,Logic/Faults/Impossible/B005.lean,False,,False,False,False,False
+8a31d12fbfe6,Logic/Faults/Gap/B000.lean,False,,False,False,False,False
+8a3330e4d10e,Logic/Faults/Conflict/B001.lean,True,yes or no,False,False,False,False
+8a565748bd3e,Logic/Faults/Gap/B000.lean,False,,False,False,False,False
+8a61ed294a78,Logic/Faults/Contradiction/B016.lean,True,exact number,False,False,False,False
+8a8fb92a9618,Logic/Faults/Contradiction/B007.lean,True,exact text,False,False,False,False
+8ae3675a45bf,Logic/Faults/Inverted/B007.lean,False,,False,False,False,False
+8b494167d6c5,Logic/Faults/Circular/B001.lean,False,,False,False,False,False
+8b6d37685e4c,Logic/Faults/Contradiction/B008.lean,True,exact text,False,False,False,False
+8bd90d9d904c,Logic/Faults/Contradiction/B003.lean,True,duty,False,False,False,True
+8bf784b37077,Logic/Faults/Conflict/B001.lean,True,yes or no,False,False,False,False
+8c1711b2fc04,Logic/Faults/Contradiction/B003.lean,True,exact number,False,False,False,False
+8c350836c6b0,Logic/Faults/Contradiction/B010.lean,True,yes or no,False,False,False,True
+8ca038637ec5,Logic/Faults/Contradiction/B024.lean,True,duty,False,False,False,False
+8cf6b309ff12,Logic/Faults/Contradiction/B007.lean,True,duty,False,False,False,False
+8cfafa99558a,Logic/Faults/Inverted/B007.lean,False,,False,False,False,False
+8d1ca01da40c,Logic/Faults/Contradiction/B017.lean,True,exact text,False,False,False,True
+8de6544aaa6d,Logic/Faults/Contradiction/B006.lean,True,duty,False,False,False,True
+8e043ac1fe04,Logic/Faults/Contradiction/B023.lean,True,exact number,False,False,False,True
+8e146e992aeb,Logic/Faults/Contradiction/B024.lean,True,exact number,False,False,False,True
+8e9041903b0b,Logic/Faults/Circular/B002.lean,False,,False,False,False,False
+8ea822ddce90,Logic/Faults/Inverted/B003.lean,False,,False,False,False,False
+8ec643f737ed,Logic/Faults/Conflict/B000.lean,True,yes or no,False,False,False,False
+8ec66f2b44c0,Logic/Faults/Impossible/B000.lean,False,,False,False,False,False
+8eeee280ed93,Logic/Faults/Contradiction/B023.lean,True,exact number,False,False,False,True
+8ef318114327,Logic/Faults/Contradiction/B024.lean,True,duty,False,False,False,False
+8f1af5135d23,Logic/Faults/Contradiction/B000.lean,True,duty,False,False,False,False
+8f7ef93ac807,Logic/Faults/Contradiction/B029.lean,True,exact text,False,False,False,False
+8fb62aff4ee6,Logic/Faults/Contradiction/B003.lean,True,yes or no,False,False,False,True
+8fce32507e5e,Logic/Faults/Inverted/B007.lean,False,,False,False,False,False
+9027d666df9f,Logic/Faults/Contradiction/B001.lean,True,exact text,False,False,False,False
+902ba2228c9a,Logic/Faults/Contradiction/B006.lean,True,duty,False,False,False,True
+903c43f43ecd,Logic/Faults/Impossible/B004.lean,False,,False,False,False,False
+903f02a05d21,Logic/Faults/Contradiction/B022.lean,True,exact number,False,False,False,False
+905704f41a57,Logic/Faults/Impossible/B004.lean,False,,False,False,False,False
+90bb7227f2f2,Logic/Faults/Inverted/B003.lean,False,,False,False,False,False
+90ed2538774a,Logic/Faults/Contradiction/B021.lean,True,exact text,False,False,False,True
+91144983b1ba,Logic/Faults/Impossible/B002.lean,False,,False,False,False,False
+9117c8a6e4d6,Logic/Faults/Contradiction/B005.lean,True,exact number,False,False,False,False
+918220bd8b2a,Logic/Faults/Contradiction/B023.lean,True,exact number,False,False,False,True
+9226b9111937,Logic/Faults/Contradiction/B017.lean,True,duty,False,False,False,True
+922cb2fd0dc8,Logic/Faults/Inverted/B006.lean,False,,False,False,False,False
+925ed2e99cad,Logic/Faults/Impossible/B005.lean,False,,False,False,False,False
+930bd64de46f,Logic/Faults/Contradiction/B015.lean,True,exact number,False,False,False,False
+930da34b6ec5,Logic/Faults/Contradiction/B027.lean,True,exact number,False,False,False,False
+9316a8535e79,Logic/Faults/Circular/B003.lean,False,,False,False,False,False
+931b5c465031,Logic/Faults/Impossible/B009.lean,False,,False,False,False,False
+9372ccdb3087,Logic/Faults/Contradiction/B021.lean,True,yes or no,False,False,False,True
+93804e8ccfe8,Logic/Faults/Contradiction/B005.lean,True,yes or no,False,False,False,True
+93e370d68ee3,Logic/Faults/Gap/B000.lean,False,,False,False,False,False
+942eb3d493cb,Logic/Faults/Circular/B002.lean,False,,False,False,False,False
+9467beb4aa8e,Logic/Faults/Inverted/B001.lean,False,,False,False,False,False
+947c4899e543,Logic/Faults/Impossible/B009.lean,False,,False,False,False,False
+94f15537950f,Logic/Faults/Impossible/B010.lean,False,,False,False,False,False
+9522ef27cd39,Logic/Faults/Contradiction/B026.lean,True,exact number,False,False,False,True
+954d92dfa3b5,Logic/Faults/Contradiction/B005.lean,True,duty,False,False,False,True
+95525a7632ae,Logic/Faults/Circular/B002.lean,False,,False,False,False,False
+955c3456e848,Logic/Faults/Impossible/B010.lean,False,,False,False,False,False
+95b8fe358d33,Logic/Faults/Contradiction/B012.lean,True,exact number,False,False,False,False
+95eb13d0066b,Logic/Faults/Contradiction/B024.lean,True,exact number,False,False,False,False
+95f19b848ee1,Logic/Faults/Contradiction/B016.lean,True,exact text,False,False,False,False
+95f37c359c51,Logic/Faults/Contradiction/B016.lean,True,exact text,False,False,False,True
+967aa42a8982,Logic/Faults/Contradiction/B009.lean,True,exact text,False,False,False,False
+9761fe9da00d,Logic/Faults/Impossible/B007.lean,False,,False,False,False,False
+97f8d8fa9932,Logic/Faults/Contradiction/B003.lean,True,exact number,False,False,False,False
+97f9c9267ac7,Logic/Faults/Contradiction/B021.lean,True,exact text,False,False,False,False
+9859322aa1a2,Logic/Faults/Contradiction/B012.lean,True,exact number,False,False,False,True
+9871ca825466,Logic/Faults/Contradiction/B000.lean,True,duty,False,False,False,False
+9892a8412ef9,Logic/Faults/Contradiction/B004.lean,True,exact text,False,False,False,True
+99270d5a8059,Logic/Faults/Contradiction/B026.lean,True,duty,False,False,False,False
+99306183c5f7,Logic/Faults/Circular/B001.lean,False,,False,False,False,False
+99614eee2290,Logic/Faults/Contradiction/B021.lean,True,exact text,False,False,False,True
+998ed0060605,Logic/Faults/Contradiction/B024.lean,True,exact number,False,False,False,False
+99be5ac44511,Logic/Faults/Contradiction/B015.lean,True,yes or no,False,False,False,True
+9a13b8823a8a,Logic/Faults/Contradiction/B002.lean,True,duty,False,False,False,True
+9a495fd99a18,Logic/Faults/Inverted/B000.lean,False,,False,False,False,False
+9a884b86577a,Logic/Faults/Contradiction/B018.lean,True,exact text,False,False,False,True
+9aa59d41e6c6,Logic/Faults/Inverted/B005.lean,False,,False,False,False,False
+9abc2ff4c164,Logic/Faults/Contradiction/B023.lean,True,exact number,False,False,False,False
+9acdd35f7ef5,Logic/Faults/Contradiction/B001.lean,True,duty,False,False,False,False
+9aed9a70373a,Logic/Faults/Contradiction/B013.lean,True,exact text,False,False,False,True
+9b3a58ec1f56,Logic/Faults/Contradiction/B021.lean,True,duty,False,False,False,True
+9b4ad44c5ffe,Logic/Faults/Impossible/B010.lean,False,,False,False,False,False
+9b85e74c05aa,Logic/Faults/Gap/B000.lean,False,,False,False,False,False
+9bacbda6ae5c,Logic/Faults/Inverted/B007.lean,False,,False,False,False,False
+9bdb7ccba1f2,Logic/Faults/Impossible/B006.lean,False,,False,False,False,False
+9c1359b0b91a,Logic/Faults/Contradiction/B025.lean,True,exact number,False,False,False,True
+9c4e88415e42,Logic/Faults/Conflict/B000.lean,True,yes or no,False,False,False,False
+9c7070fcc39d,Logic/Faults/Contradiction/B005.lean,True,exact number,False,False,False,False
+9c848640cdc3,Logic/Faults/Circular/B000.lean,False,,False,False,False,False
+9ca68b4fc169,Logic/Faults/Impossible/B006.lean,False,,False,False,False,False
+9ce940bb2b68,Logic/Faults/Contradiction/B003.lean,True,exact number,False,False,False,True
+9d023044f23b,Logic/Faults/Contradiction/B015.lean,True,exact text,False,False,False,False
+9d2c75e80c24,Logic/Faults/Inverted/B002.lean,False,,False,False,False,False
+9d6d17383477,Logic/Faults/Inverted/B004.lean,False,,False,False,False,False
+9d956f41dd6f,Logic/Faults/Impossible/B000.lean,False,,False,False,False,False
+9df1683b3ed8,Logic/Faults/Impossible/B004.lean,False,,False,False,False,False
+9e5b38472c77,Logic/Faults/Conflict/B001.lean,True,yes or no,False,False,False,False
+9e85186d9f8a,Logic/Faults/Inverted/B007.lean,False,,False,False,False,False
+9f1b03888d3f,Logic/Faults/Impossible/B011.lean,False,,False,False,False,False
+9f9110c7ffc6,Logic/Faults/Contradiction/B005.lean,True,duty,False,False,False,True
+9fb53a8c18ed,Logic/Faults/Contradiction/B028.lean,True,exact number,False,False,False,True
+9fb5e0858009,Logic/Faults/Conflict/B002.lean,True,yes or no,False,False,False,False
+a0351ee23435,Logic/Faults/Contradiction/B016.lean,True,exact text,False,False,False,True
+a05fee9a17c8,Logic/Faults/Inverted/B006.lean,False,,False,False,False,False
+a0b4a35e35a3,Logic/Faults/Contradiction/B024.lean,True,exact number,False,False,False,False
+a0eda7de0ecb,Logic/Faults/Circular/B001.lean,False,,False,False,False,False
+a12e6533dc3a,Logic/Faults/Circular/B002.lean,False,,False,False,False,False
+a142fa8f7c5e,Logic/Faults/Contradiction/B020.lean,True,duty,False,False,False,True
+a227eafbde84,Logic/Faults/Contradiction/B014.lean,True,exact text,False,False,False,True
+a236b32f8359,Logic/Faults/Impossible/B003.lean,False,,False,False,False,False
+a23be4a944b4,Logic/Faults/Conflict/B002.lean,True,yes or no,False,False,False,False
+a251cd523e9e,Logic/Faults/Contradiction/B013.lean,True,exact number,False,False,False,False
+a27494362a50,Logic/Faults/Contradiction/B027.lean,True,exact number,False,False,False,True
+a274f845520f,Logic/Faults/Contradiction/B028.lean,True,exact number,False,False,False,False
+a286a3bbff55,Logic/Faults/Contradiction/B026.lean,True,exact number,False,False,False,True
+a28fc7ba05c7,Logic/Faults/Contradiction/B003.lean,True,duty,False,False,False,True
+a2d1eeb15adf,Logic/Faults/Contradiction/B029.lean,True,exact text,False,False,False,False
+a3020698d899,Logic/Faults/Contradiction/B001.lean,True,exact number,False,False,False,False
+a30a0cefead8,Logic/Faults/Gap/B002.lean,False,,False,False,False,False
+a32b31096b00,Logic/Faults/Impossible/B000.lean,False,,False,False,False,False
+a33aec383378,Logic/Faults/Impossible/B006.lean,False,,False,False,False,False
+a359a0a9020e,Logic/Faults/Impossible/B011.lean,False,,False,False,False,False
+a3629394af39,Logic/Faults/Contradiction/B027.lean,True,exact number,False,False,False,False
+a3f9f40ad867,Logic/Faults/Impossible/B009.lean,False,,False,False,False,False
+a4041f6674f1,Logic/Faults/Contradiction/B018.lean,True,yes or no,False,False,False,False
+a51c0db23b80,Logic/Faults/Contradiction/B017.lean,True,exact text,False,False,False,False
+a5717f325960,Logic/Faults/Gap/B000.lean,False,,False,False,False,False
+a5abac645368,Logic/Faults/Contradiction/B019.lean,True,duty,False,False,False,True
+a5d3d30dbdfe,Logic/Faults/Circular/B000.lean,False,,False,False,False,False
+a70b2ad5bd7b,Logic/Faults/Impossible/B002.lean,False,,False,False,False,False
+a754f39847ea,Logic/Faults/Inverted/B000.lean,False,,False,False,False,False
+a79dbb009506,Logic/Faults/Contradiction/B011.lean,True,duty,False,False,False,True
+a7e784c353d2,Logic/Faults/Circular/B002.lean,False,,False,False,False,False
+a8512ff89e5c,Logic/Faults/Inverted/B002.lean,False,,False,False,False,False
+a85d91e4ec28,Logic/Faults/Inverted/B003.lean,False,,False,False,False,False
+a879b5beed8f,Logic/Faults/Contradiction/B018.lean,True,exact text,False,False,False,False
+a90c2892cc7c,Logic/Faults/Contradiction/B009.lean,True,duty,False,False,False,False
+a9a8b68c5cf8,Logic/Faults/Contradiction/B028.lean,True,exact number,False,False,False,False
+a9b298b71338,Logic/Faults/Contradiction/B021.lean,True,exact text,False,False,False,True
+a9d2764ef565,Logic/Faults/Contradiction/B028.lean,True,exact number,False,False,False,False
+a9e73ddc792a,Logic/Faults/Gap/B000.lean,False,,False,False,False,False
+aa0b35e3dbd6,Logic/Faults/Impossible/B003.lean,False,,False,False,False,False
+aa123254f676,Logic/Faults/Contradiction/B016.lean,True,duty,False,False,False,True
+aa18363fc37a,Logic/Faults/Gap/B000.lean,False,,False,False,False,False
+aae1b6a204ef,Logic/Faults/Inverted/B000.lean,False,,False,False,False,False
+ab570ea4e8a3,Logic/Faults/Contradiction/B001.lean,True,exact text,False,False,False,False
+ab716ecc0c6b,Logic/Faults/Contradiction/B000.lean,True,duty,False,False,False,True
+ab7518d44580,Logic/Faults/Contradiction/B000.lean,True,exact number,False,False,False,False
+ab7cac2e3436,Logic/Faults/Circular/B001.lean,False,,False,False,False,False
+ab97933506d5,Logic/Faults/Contradiction/B009.lean,True,duty,False,False,False,True
+abc995b432af,Logic/Faults/Impossible/B007.lean,False,,False,False,False,False
+ac0955bd0978,Logic/Faults/Contradiction/B007.lean,True,exact number,False,False,False,False
+ac0ec94a1217,Logic/Faults/Circular/B001.lean,False,,False,False,False,False
+ac1e08c2e033,Logic/Faults/Conflict/B002.lean,True,yes or no,False,False,False,False
+ac2888243bb9,Logic/Faults/Contradiction/B001.lean,True,exact number,False,False,False,False
+acbc8587453d,Logic/Faults/Contradiction/B028.lean,True,exact number,False,False,False,False
+add51cd89de0,Logic/Faults/Contradiction/B002.lean,True,exact text,False,False,False,True
+ade289ba75a8,Logic/Faults/Gap/B000.lean,False,,False,False,False,False
+adf35ea50f39,Logic/Faults/Contradiction/B000.lean,True,duty,False,False,False,True
+ae0601edd4df,Logic/Faults/Contradiction/B019.lean,True,exact number,False,False,False,True
+ae110a8b02f8,Logic/Faults/Impossible/B010.lean,False,,False,False,False,False
+aef4d6e8ede6,Logic/Faults/Contradiction/B009.lean,True,duty,False,False,False,True
+af3da01e0e17,Logic/Faults/Inverted/B005.lean,False,,False,False,False,False
+af612610348e,Logic/Faults/Impossible/B008.lean,False,,False,False,False,False
+af7dcb96c5b3,Logic/Faults/Contradiction/B005.lean,True,duty,False,False,False,True
+af8c4c20ad6c,Logic/Faults/Contradiction/B020.lean,True,duty,False,False,False,True
+afe3ede9d1ff,Logic/Faults/Impossible/B007.lean,False,,False,False,False,False
+aff4d4ea0cb2,Logic/Faults/Impossible/B000.lean,False,,False,False,False,False
+affd2d722215,Logic/Faults/Contradiction/B017.lean,True,duty,False,False,False,False
+b0601b32bb36,Logic/Faults/Gap/B002.lean,False,,False,False,False,False
+b06f32f62153,Logic/Faults/Contradiction/B005.lean,True,exact number,False,False,False,False
+b097460815b1,Logic/Faults/Contradiction/B008.lean,True,duty,False,False,False,True
+b0cb8818c915,Logic/Faults/Inverted/B001.lean,False,,False,False,False,False
+b106397673b1,Logic/Faults/Contradiction/B021.lean,True,duty,False,False,False,False
+b19b043e9e51,Logic/Faults/Conflict/B001.lean,True,yes or no,False,False,False,False
+b1b68b6f403b,Logic/Faults/Contradiction/B014.lean,True,duty,False,False,False,True
+b22d1652139d,Logic/Faults/Inverted/B005.lean,False,,False,False,False,False
+b2e6f7521a97,Logic/Faults/Inverted/B004.lean,False,,False,False,False,False
+b38db023b241,Logic/Faults/Conflict/B000.lean,True,yes or no,False,False,False,False
+b3a14c0c4336,Logic/Faults/Contradiction/B006.lean,True,duty,False,False,False,True
+b3b593a8f890,Logic/Faults/Contradiction/B004.lean,True,duty,False,False,False,False
+b3e0acf59444,Logic/Faults/Contradiction/B012.lean,True,exact text,False,False,False,True
+b3e6ce0c0219,Logic/Faults/Impossible/B006.lean,False,,False,False,False,False
+b42d6517bc7f,Logic/Faults/Contradiction/B015.lean,True,exact text,False,False,False,True
+b44ab4627c78,Logic/Faults/Contradiction/B011.lean,True,exact text,False,False,False,False
+b45106f19990,Logic/Faults/Conflict/B000.lean,True,yes or no,False,False,False,False
+b4614dcf5c92,Logic/Faults/Contradiction/B022.lean,True,duty,False,False,False,True
+b48171363be6,Logic/Faults/Contradiction/B026.lean,True,exact number,False,False,False,False
+b51c446bcf19,Logic/Faults/Impossible/B002.lean,False,,False,False,False,False
+b585c78393f3,Logic/Faults/Contradiction/B020.lean,True,duty,False,False,False,True
+b5dd1ef7ceb0,Logic/Faults/Contradiction/B001.lean,True,exact number,False,False,False,True
+b656536d18ed,Logic/Faults/Impossible/B007.lean,False,,False,False,False,False
+b65ac9859e40,Logic/Faults/Contradiction/B019.lean,True,exact number,False,False,False,True
+b723cf731281,Logic/Faults/Circular/B001.lean,False,,False,False,False,False
+b79c4558710b,Logic/Faults/Contradiction/B027.lean,True,exact number,False,False,False,True
+b7db9f5d3674,Logic/Faults/Inverted/B007.lean,False,,False,False,False,False
+b7f0ae1dd778,Logic/Faults/Inverted/B002.lean,False,,False,False,False,False
+b80be1e5f788,Logic/Faults/Contradiction/B005.lean,True,exact text,False,False,False,True
+b856b05548c8,Logic/Faults/Contradiction/B011.lean,True,yes or no,False,False,False,True
+b884c87af244,Logic/Faults/Impossible/B010.lean,False,,False,False,False,False
+b8c21afea280,Logic/Faults/Contradiction/B026.lean,True,exact number,False,False,False,True
+b8e4bf0ecb36,Logic/Faults/Contradiction/B001.lean,True,exact number,False,False,False,False
+b8faf2880c44,Logic/Faults/Contradiction/B022.lean,True,exact number,False,False,False,True
+b92d0c5cea54,Logic/Faults/Inverted/B003.lean,False,,False,False,False,False
+b94c909ffff9,Logic/Faults/Gap/B000.lean,False,,False,False,False,False
+ba867b2c7747,Logic/Faults/Contradiction/B008.lean,True,duty,False,False,False,True
+ba8aa2815249,Logic/Faults/Contradiction/B027.lean,True,exact number,False,False,False,False
+bab40c28e4ce,Logic/Faults/Contradiction/B020.lean,True,duty,False,False,False,True
+baf75a7584b0,Logic/Faults/Contradiction/B004.lean,True,exact text,False,False,False,False
+bb018791d310,Logic/Faults/Contradiction/B022.lean,True,exact number,False,False,False,False
+bb776e71a5d8,Logic/Faults/Contradiction/B012.lean,True,duty,False,False,False,True
+bc31766ea015,Logic/Faults/Contradiction/B015.lean,True,duty,False,False,False,False
+bc6c27f90d5c,Logic/Faults/Gap/B001.lean,False,,False,False,False,False
+bd099e5dd18c,Logic/Faults/Contradiction/B011.lean,True,duty,False,False,False,True
+bd24f2154016,Logic/Faults/Contradiction/B019.lean,True,duty,False,False,False,False
+bd279184933d,Logic/Faults/Conflict/B001.lean,True,yes or no,False,False,False,False
+bd3d5e9c8a81,Logic/Faults/Impossible/B003.lean,False,,False,False,False,False
+bd65145668b2,Logic/Faults/Conflict/B001.lean,True,yes or no,False,False,False,False
+bd75482968cd,Logic/Faults/Contradiction/B011.lean,True,duty,False,False,False,False
+bdb15fec9f40,Logic/Faults/Contradiction/B008.lean,True,yes or no,False,False,False,True
+bdb830cf1213,Logic/Faults/Contradiction/B018.lean,True,exact text,False,False,False,True
+be12df07402f,Logic/Faults/Impossible/B002.lean,False,,False,False,False,False
+bea1f2e0c111,Logic/Faults/Impossible/B004.lean,False,,False,False,False,False
+bf6fdad33d34,Logic/Faults/Contradiction/B011.lean,True,exact number,False,False,False,False
+bf8f33c77790,Logic/Faults/Contradiction/B008.lean,True,yes or no,False,False,False,True
+bfb0e843b8ed,Logic/Faults/Contradiction/B014.lean,True,exact text,False,False,False,True
+bfb6353148eb,Logic/Faults/Impossible/B007.lean,False,,False,False,False,False
+bff698f615a7,Logic/Faults/Inverted/B005.lean,False,,False,False,False,False
+c085175186f0,Logic/Faults/Gap/B000.lean,False,,False,False,False,False
+c08e8c85f8e8,Logic/Faults/Contradiction/B012.lean,True,exact number,False,False,False,True
+c0918099e8a8,Logic/Faults/Impossible/B000.lean,False,,False,False,False,False
+c0d9c98434dc,Logic/Faults/Contradiction/B005.lean,True,exact number,False,False,False,False
+c0e7b3343d24,Logic/Faults/Circular/B001.lean,False,,False,False,False,False
+c101f94a1799,Logic/Faults/Inverted/B004.lean,False,,False,False,False,False
+c126fd7a040c,Logic/Faults/Impossible/B009.lean,False,,False,False,False,False
+c1958d17656a,Logic/Faults/Impossible/B001.lean,False,,False,False,False,False
+c1bbef644889,Logic/Faults/Conflict/B000.lean,True,yes or no,False,False,False,False
+c1c2c82feed1,Logic/Faults/Conflict/B000.lean,True,yes or no,False,False,False,False
+c1d62acd776b,Logic/Faults/Inverted/B007.lean,False,,False,False,False,False
+c1f5479550a5,Logic/Faults/Inverted/B003.lean,False,,False,False,False,False
+c20eb5676868,Logic/Faults/Impossible/B000.lean,False,,False,False,False,False
+c23d2f4081bf,Logic/Faults/Conflict/B000.lean,True,yes or no,False,False,False,False
+c26d54a60f28,Logic/Faults/Contradiction/B023.lean,True,exact text,False,False,False,False
+c281474e0591,Logic/Faults/Contradiction/B010.lean,True,duty,False,False,False,True
+c3159c25b6d6,Logic/Faults/Contradiction/B004.lean,True,duty,False,False,False,True
+c378a24b8316,Logic/Faults/Contradiction/B002.lean,True,duty,False,False,False,True
+c3d0468a7975,Logic/Faults/Contradiction/B024.lean,True,exact text,False,False,False,False
+c3e88991eb38,Logic/Faults/Contradiction/B025.lean,True,exact number,False,False,False,True
+c43e622d574a,Logic/Faults/Contradiction/B019.lean,True,duty,False,False,False,False
+c43fdced107a,Logic/Faults/Contradiction/B011.lean,True,duty,False,False,False,True
+c470989bce94,Logic/Faults/Contradiction/B018.lean,True,duty,False,False,False,True
+c4d03d32d350,Logic/Faults/Circular/B003.lean,False,,False,False,False,False
+c55afbb4844f,Logic/Faults/Contradiction/B023.lean,True,exact text,False,False,False,False
+c59c8b2e0809,Logic/Faults/Contradiction/B021.lean,True,duty,False,False,False,True
+c5baf0bf2e6d,Logic/Faults/Contradiction/B026.lean,True,exact number,False,False,False,False
+c5be18a98532,Logic/Faults/Inverted/B006.lean,False,,False,False,False,False
+c5e8d16649d7,Logic/Faults/Impossible/B007.lean,False,,False,False,False,False
+c6445485bd6f,Logic/Faults/Contradiction/B005.lean,True,duty,False,False,False,False
+c6672224fde1,Logic/Faults/Contradiction/B020.lean,True,yes or no,False,False,False,True
+c668362972e2,Logic/Faults/Contradiction/B021.lean,True,yes or no,False,False,False,True
+c6db24826a2c,Logic/Faults/Contradiction/B019.lean,True,exact text,False,False,False,True
+c72651266a3b,Logic/Faults/Impossible/B003.lean,False,,False,False,False,False
+c733c5addf19,Logic/Faults/Gap/B000.lean,False,,False,False,False,False
+c73bd428fbbf,Logic/Faults/Conflict/B000.lean,True,yes or no,False,False,False,False
+c7682353a778,Logic/Faults/Contradiction/B025.lean,True,duty,False,False,False,False
+c7f57c072da9,Logic/Faults/Gap/B001.lean,False,,False,False,False,False
+c8240a24ddc4,Logic/Faults/Contradiction/B008.lean,True,exact text,False,False,False,True
+c8bdee79f830,Logic/Faults/Impossible/B009.lean,False,,False,False,False,False
+c8c0f21367eb,Logic/Faults/Contradiction/B003.lean,True,exact number,False,False,False,False
+c8da0031d409,Logic/Faults/Impossible/B004.lean,False,,False,False,False,False
+c91b766d35e6,Logic/Faults/Contradiction/B019.lean,True,duty,False,False,False,True
+ca4dd49ddc8c,Logic/Faults/Inverted/B004.lean,False,,False,False,False,False
+ca53f4744117,Logic/Faults/Contradiction/B004.lean,True,yes or no,False,False,False,True
+ca5a9d96af67,Logic/Faults/Impossible/B008.lean,False,,False,False,False,False
+ca87bafb3eed,Logic/Faults/Circular/B001.lean,False,,False,False,False,False
+cb3b829d8385,Logic/Faults/Circular/B001.lean,False,,False,False,False,False
+cb49974db74c,Logic/Faults/Circular/B002.lean,False,,False,False,False,False
+cb58e4e7e2fd,Logic/Faults/Contradiction/B018.lean,True,duty,False,False,False,True
+cb8b95f8d113,Logic/Faults/Contradiction/B021.lean,True,exact text,False,False,False,True
+cc3ff84a7c99,Logic/Faults/Contradiction/B020.lean,True,yes or no,False,False,False,True
+cc4351ffd2c8,Logic/Faults/Contradiction/B014.lean,True,exact number,False,False,False,True
+cc4942fc6999,Logic/Faults/Conflict/B000.lean,True,yes or no,False,False,False,False
+cc83e7c69cb3,Logic/Faults/Gap/B001.lean,False,,False,False,False,False
+ccd3be953fa4,Logic/Faults/Contradiction/B020.lean,True,exact number,False,False,False,True
+ccdb284d0898,Logic/Faults/Contradiction/B028.lean,True,exact number,False,False,False,False
+cd003eed1ce3,Logic/Faults/Inverted/B005.lean,False,,False,False,False,False
+cd09a938ccd3,Logic/Faults/Impossible/B006.lean,False,,False,False,False,False
+cd0c7c5d14e2,Logic/Faults/Contradiction/B006.lean,True,yes or no,False,False,False,True
+cd0f5cad825a,Logic/Faults/Contradiction/B025.lean,True,exact number,False,False,False,False
+cd224e088ab7,Logic/Faults/Contradiction/B004.lean,True,exact text,False,False,False,True
+cd36250093f9,Logic/Faults/Contradiction/B013.lean,True,exact number,False,False,False,True
+cdb37783ddb0,Logic/Faults/Impossible/B001.lean,False,,False,False,False,False
+cdde805872fe,Logic/Faults/Contradiction/B000.lean,True,duty,False,False,False,True
+ce492791fb0b,Logic/Faults/Impossible/B000.lean,False,,False,False,False,False
+ce672a8f2f44,Logic/Faults/Contradiction/B012.lean,True,exact text,False,False,False,True
+ceb604c8cd58,Logic/Faults/Impossible/B003.lean,False,,False,False,False,False
+ced8440c59d9,Logic/Faults/Contradiction/B009.lean,True,duty,False,False,False,True
+cf7f19dd4909,Logic/Faults/Gap/B000.lean,False,,False,False,False,False
+cf83fed18cec,Logic/Faults/Contradiction/B020.lean,True,duty,False,False,False,False
+cfec21072c34,Logic/Faults/Impossible/B009.lean,False,,False,False,False,False
+cfff637c00e1,Logic/Faults/Impossible/B000.lean,False,,False,False,False,False
+d0584ffe60be,Logic/Faults/Contradiction/B017.lean,True,exact text,False,False,False,False
+d09917f583cc,Logic/Faults/Contradiction/B017.lean,True,exact text,False,False,False,True
+d0a8b98a5870,Logic/Faults/Gap/B000.lean,False,,False,False,False,False
+d13da1d04d43,Logic/Faults/Contradiction/B021.lean,True,exact number,False,False,False,False
+d13fc54f5f37,Logic/Faults/Circular/B000.lean,False,,False,False,False,False
+d15973280941,Logic/Faults/Conflict/B000.lean,True,yes or no,False,False,False,False
+d22766369216,Logic/Faults/Impossible/B006.lean,False,,False,False,False,False
+d2756eef00dd,Logic/Faults/Contradiction/B009.lean,True,duty,False,False,False,True
+d289fe3ecd0a,Logic/Faults/Contradiction/B024.lean,True,exact number,False,False,False,False
+d2a9394765ab,Logic/Faults/Circular/B001.lean,False,,False,False,False,False
+d3319ef7683a,Logic/Faults/Contradiction/B022.lean,True,exact text,False,False,False,True
+d3869968ef15,Logic/Faults/Inverted/B001.lean,False,,False,False,False,False
+d3a9e7b1559b,Logic/Faults/Contradiction/B015.lean,True,exact number,False,False,False,True
+d4266096ef4c,Logic/Faults/Gap/B000.lean,False,,False,False,False,False
+d443d26252dc,Logic/Faults/Contradiction/B019.lean,True,exact text,False,False,False,False
+d44b34473014,Logic/Faults/Contradiction/B029.lean,True,exact text,False,False,False,True
+d4781505c6fc,Logic/Faults/Inverted/B001.lean,False,,False,False,False,False
+d4a36373e16e,Logic/Faults/Contradiction/B001.lean,True,exact number,False,False,False,False
+d4e662676904,Logic/Faults/Contradiction/B007.lean,True,exact text,False,False,False,False
+d4eb3baf3080,Logic/Faults/Conflict/B000.lean,True,yes or no,False,False,False,False
+d50a0313c24c,Logic/Faults/Inverted/B003.lean,False,,False,False,False,False
+d5155dc7727c,Logic/Faults/Contradiction/B008.lean,True,duty,False,False,False,True
+d534db5187d7,Logic/Faults/Impossible/B007.lean,False,,False,False,False,False
+d56e980f76f3,Logic/Faults/Contradiction/B002.lean,True,exact text,False,False,False,True
+d58bb3eda930,Logic/Faults/Contradiction/B023.lean,True,exact number,False,False,False,False
+d59491f59ac2,Logic/Faults/Gap/B001.lean,False,,False,False,False,False
+d5a58196f5f7,Logic/Faults/Contradiction/B005.lean,True,duty,False,False,False,True
+d5f57b88a88a,Logic/Faults/Circular/B002.lean,False,,False,False,False,False
+d64048e67773,Logic/Faults/Contradiction/B007.lean,True,exact number,False,False,False,False
+d6b740048824,Logic/Faults/Inverted/B001.lean,False,,False,False,False,False
+d778d82c0f7f,Logic/Faults/Contradiction/B003.lean,True,exact text,False,False,False,False
+d7ab66d6b2ae,Logic/Faults/Gap/B002.lean,False,,False,False,False,False
+d7be71250b9f,Logic/Faults/Contradiction/B023.lean,True,exact number,False,False,False,True
+d7f63a43204f,Logic/Faults/Contradiction/B014.lean,True,exact number,False,False,False,False
+d7fd50c54144,Logic/Faults/Contradiction/B011.lean,True,duty,False,False,False,True
+d83595d93d83,Logic/Faults/Contradiction/B026.lean,True,duty,False,False,False,False
+d8416eba776f,Logic/Faults/Contradiction/B010.lean,True,exact number,False,False,False,False
+d894419d432f,Logic/Faults/Contradiction/B021.lean,True,yes or no,False,False,False,True
+d895877f02c2,Logic/Faults/Contradiction/B006.lean,True,yes or no,False,False,False,False
+d8a2869bfd00,Logic/Faults/Inverted/B001.lean,False,,False,False,False,False
+d9036132fffa,Logic/Faults/Inverted/B000.lean,False,,False,False,False,False
+d951d2baf1cd,Logic/Faults/Contradiction/B003.lean,True,exact text,False,False,False,True
+d955fa6baea3,Logic/Faults/Contradiction/B008.lean,True,duty,False,False,False,True
+d990989e1e10,Logic/Faults/Impossible/B004.lean,False,,False,False,False,False
+d9b6c20be06f,Logic/Faults/Contradiction/B020.lean,True,exact text,False,False,False,True
+d9bd7ff1e4a9,Logic/Faults/Impossible/B000.lean,False,,False,False,False,False
+d9e5b6f45347,Logic/Faults/Contradiction/B018.lean,True,duty,False,False,False,True
+da2b2f1825b3,Logic/Faults/Contradiction/B027.lean,True,exact number,False,False,False,True
+da7b5fedab88,Logic/Faults/Impossible/B002.lean,False,,False,False,False,False
+daa5e7802231,Logic/Faults/Inverted/B006.lean,False,,False,False,False,False
+dac44d6456b3,Logic/Faults/Contradiction/B026.lean,True,exact number,False,False,False,True
+dae5214a745c,Logic/Faults/Contradiction/B023.lean,True,duty,False,False,False,False
+db503365093a,Logic/Faults/Contradiction/B018.lean,True,yes or no,False,False,False,False
+db549399cbf6,Logic/Faults/Impossible/B007.lean,False,,False,False,False,False
+db7ab7d0f158,Logic/Faults/Contradiction/B014.lean,True,exact text,False,False,False,False
+dba22d06a4b0,Logic/Faults/Contradiction/B019.lean,True,exact text,False,False,False,True
+dbc72931993b,Logic/Faults/Contradiction/B025.lean,True,exact text,False,False,False,True
+dbe18e95fcbb,Logic/Faults/Contradiction/B003.lean,True,duty,False,False,False,True
+dbec260564e3,Logic/Faults/Impossible/B004.lean,False,,False,False,False,False
+dbf83e8d3082,Logic/Faults/Contradiction/B001.lean,True,duty,False,False,False,True
+dc4c484c0c1e,Logic/Faults/Inverted/B004.lean,False,,False,False,False,False
+dc55dff27206,Logic/Faults/Contradiction/B007.lean,True,exact text,False,False,False,True
+dc880b0f6fdf,Logic/Faults/Contradiction/B010.lean,True,duty,False,False,False,True
+dc9da4f321a3,Logic/Faults/Inverted/B005.lean,False,,False,False,False,False
+dc9fa56cc54a,Logic/Faults/Contradiction/B009.lean,True,duty,False,False,False,True
+dcd05e571fa1,Logic/Faults/Impossible/B008.lean,False,,False,False,False,False
+dce7f9698021,Logic/Faults/Inverted/B004.lean,False,,False,False,False,False
+dd20cb4df278,Logic/Faults/Inverted/B001.lean,False,,False,False,False,False
+dd421b702777,Logic/Faults/Contradiction/B012.lean,True,duty,False,False,False,True
+dd4e9cefd1e8,Logic/Faults/Conflict/B000.lean,True,yes or no,False,False,False,False
+dd756d10f2bf,Logic/Faults/Contradiction/B012.lean,True,duty,False,False,False,True
+ddd4a41ee45f,Logic/Faults/Inverted/B000.lean,False,,False,False,False,False
+ddf23d78888b,Logic/Faults/Contradiction/B022.lean,True,duty,False,False,False,False
+de27e81e3f85,Logic/Faults/Contradiction/B022.lean,True,exact text,False,False,False,True
+deecd5800da7,Logic/Faults/Contradiction/B025.lean,True,exact text,False,False,False,True
+df314e342131,Logic/Faults/Contradiction/B004.lean,True,exact text,False,False,False,False
+df4e22c14fa3,Logic/Faults/Contradiction/B008.lean,True,exact text,False,False,False,True
+dff9c192e0a8,Logic/Faults/Contradiction/B013.lean,True,duty,False,False,False,True
+e032fdbbb772,Logic/Faults/Inverted/B006.lean,False,,False,False,False,False
+e08e24dd0aca,Logic/Faults/Contradiction/B017.lean,True,exact text,False,False,False,False
+e1ab2247c2c3,Logic/Faults/Contradiction/B020.lean,True,duty,False,False,False,True
+e1cf4d8a4860,Logic/Faults/Impossible/B006.lean,False,,False,False,False,False
+e23941406352,Logic/Faults/Gap/B002.lean,False,,False,False,False,False
+e28abe2640b5,Logic/Faults/Circular/B002.lean,False,,False,False,False,False
+e3458789fdde,Logic/Faults/Contradiction/B010.lean,True,exact text,False,False,False,False
+e3bd522f6113,Logic/Faults/Contradiction/B027.lean,True,exact number,False,False,False,True
+e42bafd574e4,Logic/Faults/Inverted/B007.lean,False,,False,False,False,False
+e48a7ae2f560,Logic/Faults/Impossible/B002.lean,False,,False,False,False,False
+e4ae21cbf190,Logic/Faults/Inverted/B000.lean,False,,False,False,False,False
+e5b477d42ae4,Logic/Faults/Impossible/B000.lean,False,,False,False,False,False
+e5e0ad933cbe,Logic/Faults/Inverted/B001.lean,False,,False,False,False,False
+e60ca2db52ba,Logic/Faults/Contradiction/B011.lean,True,exact number,False,False,False,False
+e633a49cf86a,Logic/Faults/Contradiction/B024.lean,True,exact number,False,False,False,False
+e642ba0b758a,Logic/Faults/Contradiction/B001.lean,True,yes or no,False,False,False,True
+e691b8aade07,Logic/Faults/Impossible/B008.lean,False,,False,False,False,False
+e69eb5edf286,Logic/Faults/Contradiction/B002.lean,True,duty,False,False,False,True
+e6aa3915895d,Logic/Faults/Inverted/B006.lean,False,,False,False,False,False
+e6b8542faa87,Logic/Faults/Impossible/B009.lean,False,,False,False,False,False
+e6c7566646fa,Logic/Faults/Contradiction/B023.lean,True,exact number,False,False,False,False
+e6f05197a35f,Logic/Faults/Inverted/B005.lean,False,,False,False,False,False
+e70933c3cde9,Logic/Faults/Impossible/B010.lean,False,,False,False,False,False
+e736100b1467,Logic/Faults/Contradiction/B007.lean,True,exact number,False,False,False,False
+e7662556544f,Logic/Faults/Impossible/B000.lean,False,,False,False,False,False
+e8189a309ef6,Logic/Faults/Contradiction/B005.lean,True,exact number,False,False,False,True
+e8e31181be75,Logic/Faults/Contradiction/B001.lean,True,duty,False,False,False,True
+e955b06ef574,Logic/Faults/Impossible/B007.lean,False,,False,False,False,False
+e9755f363d5f,Logic/Faults/Contradiction/B027.lean,True,exact number,False,False,False,True
+e9971f19c302,Logic/Faults/Contradiction/B016.lean,True,yes or no,False,False,False,False
+ea09be937632,Logic/Faults/Contradiction/B008.lean,True,exact text,False,False,False,False
+ea1229b8ad0c,Logic/Faults/Contradiction/B018.lean,True,exact number,False,False,False,False
+ea2ac3598b58,Logic/Faults/Contradiction/B006.lean,True,duty,False,False,False,True
+ea9e78587bab,Logic/Faults/Contradiction/B007.lean,True,exact text,False,False,False,False
+ead534503a74,Logic/Faults/Contradiction/B028.lean,True,exact number,False,False,False,False
+eb1df9172351,Logic/Faults/Contradiction/B015.lean,True,duty,False,False,False,True
+eb708fe9077e,Logic/Faults/Contradiction/B020.lean,True,exact number,False,False,False,False
+eb89ba19258f,Logic/Faults/Inverted/B003.lean,False,,False,False,False,False
+eb9b433c1858,Logic/Faults/Contradiction/B027.lean,True,duty,False,False,False,False
+ebcd9047809b,Logic/Faults/Inverted/B006.lean,False,,False,False,False,False
+ec3e45abf579,Logic/Faults/Contradiction/B017.lean,True,duty,False,False,False,True
+ec59b59f0f18,Logic/Faults/Contradiction/B019.lean,True,duty,False,False,False,True
+ecad6256a53f,Logic/Faults/Contradiction/B006.lean,True,exact text,False,False,False,False
+ed174f53253e,Logic/Faults/Circular/B003.lean,False,,False,False,False,False
+ed2bd15380b7,Logic/Faults/Contradiction/B017.lean,True,exact number,False,False,False,True
+ed5b14783b92,Logic/Faults/Impossible/B008.lean,False,,False,False,False,False
+ed7031c0aaa2,Logic/Faults/Contradiction/B026.lean,True,exact number,False,False,False,True
+ed97260f2bad,Logic/Faults/Impossible/B002.lean,False,,False,False,False,False
+edb08b538e82,Logic/Faults/Impossible/B001.lean,False,,False,False,False,False
+edb14266fcdf,Logic/Faults/Contradiction/B011.lean,True,duty,False,False,False,True
+ee1b173266c2,Logic/Faults/Contradiction/B026.lean,True,exact number,False,False,False,False
+eebd00c9c006,Logic/Faults/Contradiction/B027.lean,True,exact text,False,False,False,True
+eedf56953279,Logic/Faults/Contradiction/B001.lean,True,duty,False,False,False,True
+ef9e132b3f31,Logic/Faults/Gap/B000.lean,False,,False,False,False,False
+efb5dd404777,Logic/Faults/Contradiction/B026.lean,True,exact text,False,False,False,True
+f047a6fbbaba,Logic/Faults/Circular/B000.lean,False,,False,False,False,False
+f0571e277a5b,Logic/Faults/Contradiction/B006.lean,True,duty,False,False,False,True
+f05c4f0cd087,Logic/Faults/Inverted/B002.lean,False,,False,False,False,False
+f0b69a7f7d39,Logic/Faults/Contradiction/B021.lean,True,exact number,False,False,False,False
+f0fa450c970a,Logic/Faults/Circular/B000.lean,False,,False,False,False,False
+f0fb32b8d61b,Logic/Faults/Contradiction/B007.lean,True,exact text,False,False,False,False
+f14046b60a55,Logic/Faults/Contradiction/B026.lean,True,exact number,False,False,False,True
+f15aa06c5f41,Logic/Faults/Impossible/B006.lean,False,,False,False,False,False
+f179a838ef75,Logic/Faults/Contradiction/B011.lean,True,duty,False,False,False,True
+f1c580c28057,Logic/Faults/Impossible/B011.lean,False,,False,False,False,False
+f1eea8f430fa,Logic/Faults/Contradiction/B013.lean,True,duty,False,False,False,True
+f205c9530a01,Logic/Faults/Inverted/B003.lean,False,,False,False,False,False
+f29edf090bea,Logic/Faults/Impossible/B002.lean,False,,False,False,False,False
+f376545738e8,Logic/Faults/Conflict/B002.lean,True,yes or no,False,False,False,False
+f38299a10a41,Logic/Faults/Gap/B001.lean,False,,False,False,False,False
+f3d584e8264a,Logic/Faults/Contradiction/B024.lean,True,exact text,False,False,False,True
+f4430633502e,Logic/Faults/Contradiction/B022.lean,True,exact text,False,False,False,False
+f447319762cb,Logic/Faults/Inverted/B005.lean,False,,False,False,False,False
+f46f4e08010f,Logic/Faults/Inverted/B000.lean,False,,False,False,False,False
+f4748b8be88b,Logic/Faults/Contradiction/B023.lean,True,exact text,False,False,False,True
+f481a30488ac,Logic/Faults/Contradiction/B014.lean,True,exact number,False,False,False,False
+f486eace222a,Logic/Faults/Impossible/B004.lean,False,,False,False,False,False
+f49b8003fd8d,Logic/Faults/Contradiction/B011.lean,True,exact number,False,False,False,False
+f51db3837884,Logic/Faults/Contradiction/B016.lean,True,exact text,False,False,False,False
+f544ffd562f0,Logic/Faults/Contradiction/B009.lean,True,duty,False,False,False,True
+f59db3eac708,Logic/Faults/Conflict/B000.lean,True,yes or no,False,False,False,False
+f5d95392c8e0,Logic/Faults/Contradiction/B028.lean,True,yes or no,False,False,False,False
+f6bc471c1c8f,Logic/Faults/Impossible/B002.lean,False,,False,False,False,False
+f6c0ce5558f5,Logic/Faults/Inverted/B006.lean,False,,False,False,False,False
+f6e7396509e7,Logic/Faults/Contradiction/B022.lean,True,exact number,False,False,False,True
+f722215ba4dc,Logic/Faults/Impossible/B003.lean,False,,False,False,False,False
+f7327eecae1e,Logic/Faults/Impossible/B005.lean,False,,False,False,False,False
+f73a808adb29,Logic/Faults/Inverted/B001.lean,False,,False,False,False,False
+f781a7d8f181,Logic/Faults/Impossible/B009.lean,False,,False,False,False,False
+f7c9a83a36ae,Logic/Faults/Inverted/B003.lean,False,,False,False,False,False
+f7ec7852654c,Logic/Faults/Contradiction/B001.lean,True,exact text,False,False,False,True
+f89ae726b857,Logic/Faults/Contradiction/B007.lean,True,yes or no,False,False,False,True
+f8f2c6ba97a1,Logic/Faults/Impossible/B000.lean,False,,False,False,False,False
+f90791a9602f,Logic/Faults/Inverted/B003.lean,False,,False,False,False,False
+f96a74304fb0,Logic/Faults/Contradiction/B013.lean,True,duty,False,False,False,False
+f9e7d82f605d,Logic/Faults/Impossible/B009.lean,False,,False,False,False,False
+fa6fa22b8a42,Logic/Faults/Impossible/B002.lean,False,,False,False,False,False
+fa82da91f542,Logic/Faults/Circular/B000.lean,False,,False,False,False,False
+fa9790f8e0d1,Logic/Faults/Gap/B001.lean,False,,False,False,False,False
+fb9b4cee48bf,Logic/Faults/Contradiction/B016.lean,True,duty,False,False,False,True
+fbabc3e24cac,Logic/Faults/Gap/B001.lean,False,,False,False,False,False
+fbdc41b7ec76,Logic/Faults/Impossible/B004.lean,False,,False,False,False,False
+fc1a5123dcd9,Logic/Faults/Contradiction/B025.lean,True,exact number,False,False,False,True
+fc20a860bf8a,Logic/Faults/Contradiction/B013.lean,True,yes or no,False,False,False,False
+fc4d105783a4,Logic/Faults/Inverted/B007.lean,False,,False,False,False,False
+fc5e211ef9c5,Logic/Faults/Impossible/B001.lean,False,,False,False,False,False
+fc6c91bb96eb,Logic/Faults/Inverted/B006.lean,False,,False,False,False,False
+fcf1e78792dd,Logic/Faults/Impossible/B005.lean,False,,False,False,False,False
+fd892f21d8bf,Logic/Faults/Conflict/B001.lean,True,yes or no,False,False,False,False
+fe384fc81da5,Logic/Faults/Contradiction/B028.lean,True,exact number,False,False,False,False
+fe717cbe7485,Logic/Faults/Conflict/B002.lean,True,yes or no,False,False,False,False
+fe86d63c78c3,Logic/Faults/Contradiction/B025.lean,True,exact number,False,False,False,True
+fe8a87422386,Logic/Faults/Contradiction/B024.lean,True,exact number,False,False,False,False
+feabb6180f9e,Logic/Faults/Conflict/B001.lean,True,yes or no,False,False,False,False
+ff8a9b5ca8f6,Logic/Faults/Contradiction/B017.lean,True,duty,False,False,False,True
+ffa34716ca03,Logic/Faults/Gap/B001.lean,False,,False,False,False,False

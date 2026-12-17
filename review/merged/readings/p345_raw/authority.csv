@@ -1,0 +1,27 @@
+part_key,stands,verdict,rule_code,subtype,materiality,reason
+32 CFR 142,yes,GENUINE_DEFECT,,D1,cosmetic,The 1984 citation to 10 U.S.C. 133 meant the Secretary of Defense's powers (now § 113); the number was reused and repealed in 2016; no deeming clause; general authority remains
+5 CFR 470,yes,GENUINE_DEFECT,,D1,cosmetic,5 U.S.C. 4706 was renumbered § 4705 (Regulations) by Pub. L. 105-362; the note keeps the old number; no deeming clause found
+10 CFR 770,yes,GENUINE_DEFECT,,D1,cosmetic,50 U.S.C. 2811 was repealed and restated as 10 U.S.C. 6351 by Pub. L. 119-60 § 3111 (Dec. 18 2025); no references clause found in that Act; the note lags
+7 CFR 1467,yes,RESOLVED_BY_RULE,R6,,,Wetlands Reserve Program repealed by Pub. L. 113-79 in 2014; existing contracts and easements continue; the part governs them
+36 CFR 704,yes,GENUINE_DEFECT,,D1,cosmetic,2 U.S.C. 179 (1992 Act) was repealed in 1996 and the Registry continued under 2 U.S.C. 179m-179p; the note cites the repealed Act
+29 CFR 1924,spent,RESOLVED_BY_RULE,R6,,,The part governs only facilities aided by grants under the 1965 Vocational Rehabilitation Act Amendments; it implements the repealed regime itself and cites it correctly
+36 CFR 271,yes,GENUINE_DEFECT,,D1,cosmetic,18 U.S.C. 711 was repealed in 2020; the licensing scheme rests on 16 U.S.C. 580p et seq.; only the note is stale
+7 CFR 1491,yes,RESOLVED_BY_RULE,R6,,,Farm and Ranch Lands Protection Program repealed in 2014; existing agreements and easements continue and the part governs them
+40 CFR 610,yes,RESOLVED_BY_RULE,R5,,,15 U.S.C. 2011 was replaced by 49 U.S.C. 32918 by Pub. L. 103-429; § 10(b) of that Act deems a reference in a regulation to a replaced law to refer to the corresponding new provision
+40 CFR 109,yes,RESOLVED_BY_RULE,R6,,,The 1972 Act continued regulations issued under the 1970 Act and § 311(j)(1)(B) restates the mandate; the note cites the superseded section
+46 CFR 47,yes,GENUINE_DEFECT,,D1,cosmetic,46 U.S.C. 5115 was repealed in 1990; 46 U.S.C. 2103 and chapter 51 cover load lines; the note is stale and no deeming clause applies
+7 CFR 1415,yes,RESOLVED_BY_RULE,R6,,,Grassland Reserve Program repealed in 2014; existing contracts and easements continue and the part governs them
+7 CFR 636,yes,RESOLVED_BY_RULE,R6,,,Wildlife Habitat Incentive Program repealed in 2014; existing agreements continue and the part governs them
+22 CFR 9b,yes,GENUINE_DEFECT,,D1,cosmetic,22 U.S.C. 2658 was repealed by Pub. L. 103-236 § 162(a) and the same Act enacted rulemaking power in 22 U.S.C. 2651a(a)(4); no deeming clause; the note is stale
+18 CFR 344,yes,RESOLVED_BY_RULE,R6,,,Pub. L. 95-473 kept the Interstate Commerce Act as of Oct. 1 1977 in force for oil pipelines; the citation to former 49 U.S.C. 1-27 is correct
+22 CFR 191,yes,GENUINE_DEFECT,,D1,cosmetic,The note cites repealed 22 U.S.C. 2658 and also the Hostage Relief Act itself; the part has live authority; the stale entry is cosmetic
+7 CFR 23,yes,GENUINE_DEFECT,,D1,cosmetic,7 U.S.C. 2668 was omitted after the 1981 revision; 7 U.S.C. 2667 now gives the Secretary rulemaking power
+7 CFR 631,spent,RESOLVED_BY_RULE,R6,,,The Great Plains Conservation Program part implements the program repealed in 1996 and governs only its contracts
+42 CFR 64a,yes,RESOLVED_BY_RULE,R10,,,PHSA § 303 traineeships were repealed in 2000; 1 U.S.C. 109 keeps a repealed statute in force to enforce liabilities incurred under it so payback obligations survive
+32 CFR 250,yes,GENUINE_DEFECT,,D1,cosmetic,10 U.S.C. 140c was renumbered § 130 by Pub. L. 99-433 in 1986; the note still cites 140c; no deeming clause found
+28 CFR 2,yes,RESOLVED_BY_RULE,R6,,,Sentencing Reform Act § 235(b) keeps the parole statutes in force for old-law prisoners for a period Congress has repeatedly extended; the part cites them correctly
+22 CFR 3a,yes,GENUINE_DEFECT,,D1,cosmetic,37 U.S.C. 801 and 22 U.S.C. 2658 were repealed in 1994; consent now in 37 U.S.C. 908 and rulemaking in 22 U.S.C. 2651a(a)(4); the note is stale
+7 CFR 782,spent,RESOLVED_BY_RULE,R6,,,Part 782 was suspended effective Aug. 31 2012 (77 FR 51459) before its NAFTA authority was repealed in 2020; it imposes no current requirement
+7 CFR 1469,spent,RESOLVED_BY_RULE,R6,,,Conservation Security Program part governs contracts made under the repealed program; it implements that regime itself
+49 CFR 510,yes,RESOLVED_BY_RULE,R5,,,15 U.S.C. 1401 was restated as 49 U.S.C. 30166 by Pub. L. 103-272; § 6(b) of that Act deems references in regulations to the replaced law to refer to the new section
+49 CFR 262,spent,RESOLVED_BY_RULE,R6,,,The part implements the rail line relocation grant program of repealed 49 U.S.C. 20154 and governs its awards

@@ -1,0 +1,31 @@
+source_id,verdict,rule_code,subtype,materiality,reason
+1f94de8af98c,GENUINE_DEFECT,,D4,cosmetic,An organization qualifies under (c)(5) only if on the State list under (g) and the State lists organizations that meet (c)(5); the definition loops; intent clear from (c)(5)(A)-(C) (medium)
+a1cbe25f9c3c,RESOLVED_BY_RULE,R2,,,The second sentence specifically governs additional roads designated for public safety or object protection; an exception to the general limit to inventoried roads (medium)
+281d6e04420a,GENUINE_DEFECT,,D3,cosmetic,The 2001 amendment adds the Office of Homeland Security as a consultee to a one-time duty to establish the task force due December 15 2000; the addition cannot operate (medium)
+a51c0db23b80,GENUINE_DEFECT,,D1,material,(A) prescribes the basic clause from $100000 while (B) prescribes alternate I below $102280; for $100000-$102279 two different clauses are required; threshold not updated (medium)
+a4133465164b,MISREAD,,,,The inheritance exception with its unless clause is a clarifying carve-out that changes no outcome; surplusage is not an impossible rule (medium)
+c26d54a60f28,GENUINE_DEFECT,,D2,material,655.1220(d) requires the hearing request within 10 days while the notice required by 655.1215(b)(3) tells parties they have 15 days before the determination becomes final; a party relying on the notice loses the hearing
+4f20166a5432,NO_OVERLAP,,,,(d)(2) covers restoration after regaining citizenship or permanent-resident status (effective the date requirements are met); (e) covers restoration after a reduction for failing residency or verification (first of the following month)
+33343402fd4e,GENUINE_DEFECT,,D1,cosmetic,The column header reads Minimum for any 1 day where every other BPT table in the part reads Maximum; a slip with clear intent
+24eff28a7002,UNKNOWN,,,,No local text: the stored text of 12 U.S.C. 5390 stops at 60000 characters before subsection (h)(13)
+7257a353b25a,GENUINE_DEFECT,,D1,cosmetic,(a) requires the three clauses in each highway construction project except as provided in (b) while (c)-(d) make them optional for design-build and ID/IQ projects without being named as exceptions (medium)
+d9036132fffa,GENUINE_DEFECT,,D1,cosmetic,(c)(2) says two rear seats with no rear seatbelts where (f) says a rear seat but no rear seat belts; a slip
+d58bb3eda930,GENUINE_DEFECT,,D2,material,The same sponsor No. 016592 gets a 4-day withdrawal and a zero-day withdrawal in consecutive sentences; slaughter timing for that product is contradicted (medium)
+b3823c1f682f,MISREAD,,,,The intro applies paragraphs (a)-(d) as applicable; the renewal review checks (c) or (d) whichever the lender was approved under (medium)
+f4430633502e,GENUINE_DEFECT,,D1,cosmetic,Highly liquid is three business days or less while moderately liquid starts at more than three calendar days; over a weekend an investment falls in both categories (medium)
+114bdad22d2b,RESOLVED_BY_RULE,R6,,,484.305 defines terms for the original nine-state model (performance years through 2021) and 484.345 for the expanded model; each operates only in its model years (medium)
+feabb6180f9e,RESOLVED_BY_RULE,R6,,,484.305 defines terms for the original nine-state model (performance years through 2021) and 484.345 for the expanded model; each operates only in its model years (medium)
+ba8aa2815249,SATISFIABLE,,,,At exactly 81000 psi the minimums are 5/8 and 9/16 inch; a 5/8 inch plate meets both
+b42d6517bc7f,RESOLVED_BY_RULE,R2,,,Classified information that involves intelligence matters falls under the specific intelligence rule in (c); the general classified-information rule in (d) yields (medium)
+8ca038637ec5,GENUINE_DEFECT,,D1,cosmetic,(2)(ii) requires notice at least 90 days before a return without suit while (3)(ii) allows return 60 days after notice in that case; spent World War II vesting regime (medium)
+69918f941380,GENUINE_DEFECT,,D1,cosmetic,Points under 12732(a)(2)(F) are counted in (3) under the annual caps and again in (5) without cap; a later amendment added (5) without striking (F) from (3) (medium)
+4a36fda73d36,SATISFIABLE,,,,At exactly 4000 feet the limits are 75 and 70 watts; 70 watts or less meets both maxima
+cf83fed18cec,RESOLVED_BY_RULE,R2,,,(b)(1)(ii) specifically prohibits seeds and parts from rust-resistant plants under 2 years' growth; it governs over the general certificate rule in (b)(2)(i) (medium)
+f31247ee02b1,MISREAD,,,,The sentence says later-year adjustments also produce gross-income adjustments; it does not bar adjustments in the year of election (medium)
+24f38503adda,RESOLVED_BY_RULE,R6,,,The section has been suspended since January 14 2017 (82 FR 5306); neither period currently applies
+2ec4fd052c56,MISREAD,,,,A single-cause event needs a new single cause; the November layoff continues the cause already reported in September; the example applies the rule
+a27494362a50,GENUINE_DEFECT,,D1,cosmetic,(E) runs the calculation on July 1 among permits remaining as of that date while (E)(1) uses permits remaining as of June 1; both let the Regional Administrator set another date (medium)
+5c6d99aeca0d,GENUINE_DEFECT,,D1,cosmetic,(b)(4) lets a person answering a notice of violation request a hearing under (f) but (f) gives a hearing only to a person served with a notice of assessment (medium)
+fbb6ee313bbe,SATISFIABLE,,,,Samplers programmed so start times and durations are within 5 minutes (10.4) have starts and stops within 10 minutes (3.3); 3.3 states the consequence
+0b5a2df54827,MISREAD,,,,The regulation repeats 20 U.S.C. 1411(h)(4)(B); those children refers to the reported children so each share is reported children over the total reported (medium)
+4caa7eee7f1b,GENUINE_DEFECT,,D3,cosmetic,After the 1998 amendment a non-Amtrak State is fixed as of August 5 1997 so no State can cease to be one; the repayment clause never operates; spent

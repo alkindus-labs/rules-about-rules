@@ -1,0 +1,31 @@
+source_id,verdict,rule_code,subtype,materiality,reason
+9c2b09e113cf,GENUINE_DEFECT,,D1,cosmetic,Penalty applies to violations of 6307a(b) but 6307a is a one-paragraph sense of Congress with no subsection (b); OLRC flags it; the other listed sections still carry the penalty
+9e5fdab4a6d6,GENUINE_DEFECT,,D1,material,Grants must comply with environmental review requirements in 7 CFR part 1970 which has no sections
+b2f17ee81cf9,GENUINE_DEFECT,,D4,cosmetic,Nontraditional Government contractor takes its meaning from s845(f) of the FY1994 NDAA which was repealed in 2015 (definition now in 10 U.S.C. 3014)
+66e66bec5615,RESOLVED_BY_RULE,R6,,,WIOA's own effective-date and transition section necessarily names WIA; it governs the changeover
+0e6a0b4a4069,TEXT_MISMATCH,,,,Citing section 42 CFR 136a.43 is not in the eCFR of 2026-12-11
+383cd4c7ef79,RESOLVED_BY_RULE,R6,,,46(f) normalization rules continue for pre-1991 property under 50(d)(2)
+29eac38f7b90,GENUINE_DEFECT,,D1,cosmetic,80-b-2(a) has a stray hyphen for 80b-2(a); the Act section is named
+8671f4a75ce4,GENUINE_DEFECT,,D1,cosmetic,Exception cross-reference to 45 U.S.C. 590(h) which is no longer in the Code
+260b565a9ecd,RESOLVED_BY_RULE,R5,,,14 U.S.C. 359 redesignated by Pub. L. 115-282; s123(b)(1) covers references in regulations
+080cdfd07885,RESOLVED_BY_RULE,R9,,,Names s142 of the DD Act; s142 of the 2000 Act (42 U.S.C. 15042) still describes the American Indian consortium; only the Code parenthetical is stale
+ca14d7372976,GENUINE_DEFECT,,D1,cosmetic,Definition cites 456.107 which does not exist in part 456
+0a183426a494,RESOLVED_BY_RULE,R6,,,Same as 383cd4c7ef79
+021fe001f988,RESOLVED_BY_RULE,R5,,,29 U.S.C. 3361(a) (WIA to WIOA references) (medium: reach to regulations)
+520c174a6533,RESOLVED_BY_RULE,R5,,,14 U.S.C. 491 redesignated by Pub. L. 115-282; s123(b)(1) covers references in other law
+6d6279ebc3b8,GENUINE_DEFECT,,D1,cosmetic,Illustrative mention of 7 CFR part 1970 in an anti-circumvention condition; part 1970 has no sections
+888bc6ae3200,RESOLVED_BY_RULE,R5,,,29 U.S.C. 3361(a) (WIA to WIOA references) (medium: reach to regulations)
+4ff38750f915,TEXT_MISMATCH,,,,Citing section 42 CFR 136a.16 is not in the eCFR of 2026-12-11
+a2d0e589dc2c,MISREAD,,,,2020 Federal Register document; E.O. 13891 was in force until 2021
+7421903c1d06,TEXT_MISMATCH,,,,Citing section 42 CFR 136a.53 is not in the eCFR of 2026-12-11
+06bbeaccb26f,RESOLVED_BY_RULE,R6,,,Applies only to technical terminations in taxable years beginning before 2018
+1899cfdc1f1e,RESOLVED_BY_RULE,R8,,,Names Pub. L. 96-305 s30(g); omitted from the Code as special; still law
+b6c02bd6de5f,RESOLVED_BY_RULE,R9,,,Names s1286(c)(8)-(9) of the FY2019 NDAA (Pub. L. 115-232); only the note's Code location moved with 2358 to 4001
+06a67af120e4,RESOLVED_BY_RULE,R5,,,2361a renumbered 4142 by Pub. L. 116-283; s1883(b)(1) covers references in other law
+5c9f342de036,RESOLVED_BY_RULE,R5,,,5148 renumbered 8088 by Pub. L. 115-232 title VIII subtitle A; s809(t) covers references (medium)
+e62ab2f628ce,GENUINE_DEFECT,,D1,cosmetic,Certification goes to the appellate authority designated in 103.1(f)(2) which is reserved
+6eb52f7ccdec,GENUINE_DEFECT,,D1,cosmetic,60.112b(d)(a)(1) is a typo for 60.112b(a)(1) which the previous sentence cites
+73f521452bdb,GENUINE_DEFECT,,D1,cosmetic,ATSA s137(b) (49 U.S.C. 44912 note) as amended says grants under this subtitle for this section; OLRC flags it
+82cd1ee685b0,RESOLVED_BY_RULE,R6,,,1971-72 public utility elections under old 46(e) made on or before March 9 1972
+f89a820e1031,GENUINE_DEFECT,,D1,cosmetic,3711(f) redesignated (e) by the Debt Collection Improvement Act of 1996 with no references clause; notice cross-reference stale
+fd8078a20de1,RESOLVED_BY_RULE,R5,,,14 U.S.C. 491 redesignated by Pub. L. 115-282; s123(b)(1) covers references in other law

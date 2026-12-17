@@ -1,0 +1,46 @@
+n,source_id,my_verdict,my_rule,confidence,reason
+1,59748d99ec50,R6,R6,high,Reg implements s1071 itself; Pub. L. 104-7 s2(d) keeps 1071 for sales before Jan 17 1995 and binding contracts
+2,22e68cfe14b3,R6,R6,medium,Reg governs 1959-Act life insurance years; cited 810(c) is the pre-1984 section (1984 revision applies to years after 1983); packet's 2017 repeal note is the wrong version
+3,c71f249a73d0,R6,R6,high,Same regime as 1: reg implements s1071 for pre-1995 sales
+4,6656ce9c80c8,GENUINE_DEFECT,D1 stale,medium,Tribal-government rule still operates today and borrows the mortgage subsidy bond definition from repealed 103A (successor s143); nothing confines it to bonds issued before Aug 16 1986
+5,8d01bd640b67,R6,R6,medium,Paragraph applies 902 principles to FORI dividends; current 907(c)(3) no longer includes 902 dividends so the paragraph can only operate for pre-2018 years when 902 was in force
+6,fb77ec1cd2c7,R6,R6,high,1957 transitional rule with 1960 installments; wholly confined to years when 6152 was in force
+7,3bd4c0a3c77e,GENUINE_DEFECT,D1 stale,medium,Separate-accounting rule still operates; item (ii) names the club dues tax in s4241 repealed in 1965; reg not confined to earlier periods
+8,d96000b0f707,GENUINE_DEFECT,D1 stale,medium,Current books-and-records rule for subpart F lists FPHC income classes by reference to s553; 954(c) no longer uses 553; reg not confined to earlier periods
+9,73a4179fc87c,R6,R6,high,Reg on the 1959-Act policyholders surplus account; examples for 1960; confined to the old regime
+10,a6f4e264b6f0,GENUINE_DEFECT,D1 stale,medium,Rule for 401(a)/403(a) plans still operates; also names bond purchase plans under s405(a) repealed for obligations issued after 1983; not confined
+11,15f1522e4516,R6,R6,high,Reg implements s278 itself and states its own start dates; s278 repealed 1986; reg operates only when 278 did
+12,0347dca31bf4,R6,R6,high,Example set on 1971 facts under the 1251 regime (repealed for years after 1983)
+13,531dcc5f8621,R6,R6,high,Statute itself (904(d)(2)(B)(v)) says references to s927 are to the section as in effect before its repeal; reg mirrors the statute
+14,8f854220b253,R6,R6,high,Reg implements the s902 deemed-paid credit; paragraph confined to taxes paid in years beginning on or before Aug 5 1997
+15,9b8b3c827b08,R6,R6,high,Reg on the 1348 maximum tax on earned income (1970s); computation example under the then 1201(b)
+16,1fdf0dbe0577,R6,R6,high,Excess deductions account under s1251 for years after 1969; s1251 repealed for years after 1983; reg implements the repealed section
+17,a23c0ef639f0,R6,R6,high,Citing statute says regulations under 16 USC 4711 (as in effect on the day before Dec 4 2018) remain in force
+18,c5be37c17616,R6,R6,high,Reg implements 1232(a)(3) for obligations issued after May 27 1969; replaced by 1272 for later obligations
+19,655b6e5f14dc,R6,R6,high,Same regime as 1
+20,64d37b46530c,R6,R6,high,Example for 1960-61 under the 1959-Act s815
+21,eed4c8e0b2bd,R6,R6,high,Temporary reg implements the bank holding company distribution regime (1101-1103) itself
+22,99344192034c,R6,R6,high,Reg implements the 1081-1083 SEC-ordered exchange regime itself
+23,8bc802ba8130,R6,R6,medium,Paragraph implements the old capital-gains preference of the 1969 minimum tax; operates only for years when the 1201(a) alternative rate existed
+24,47a84ded2ee8,R6,R6,high,Reg implements the pre-1984 retirement income credit (old s37); s116 dividend exclusion existed in those years
+25,192ceb0b55b8,R6,R6,high,Reg on the 1959-Act life insurance company tax; 809(a)(3) is the 1959-Act provision
+26,77727e772141,R6,R6,medium,Same as 2
+27,242d214471cf,R6,R6,medium,QDOT tax is the tax that would have been imposed on the first decedent's estate; for decedents dying before 2005 the s2011 credit applied; Pub. L. 113-295 s221(b) savings provision
+28,e92b67f09c6e,R6,R6,high,Paragraph expressly limited to years ending after 1969 and beginning before 1975
+29,2799b8b94614,R6,R6,high,Reg implements s1397E for QZABs; repeal applies to bonds issued after 2017
+30,5cb96ceadbe0,R6,R6,high,Reg implements s936; repeal has a savings provision (Pub. L. 115-141 s401(e))
+31,a6213b94dccc,GENUINE_DEFECT,D1 stale,medium,Return-filing rule for nonresident aliens still operates; item (a) relies on the 2 percent withholding of s1451 repealed in 1984; not confined
+32,921197953145,R6,R6,high,Reg title and text confine it to taxable years beginning before 1967
+33,2a0fb577dae4,R6,R6,high,Same 1959-Act regime as 9
+34,0903f1f053dc,R6,R6,high,Reg implements s1451 itself (tax-free covenant bonds issued before 1934)
+35,48e1df2d53e0,R6,R6,high,RRB property rules for 1981-1984 placements; old 167(b) methods
+36,e9989591cd9f,GENUINE_DEFECT,D1 typo,medium,Text reads 165(1)(5) where the Code has 165(l) (insolvent financial institutions); a letter l printed as digit 1; not a timing question
+37,3d33d8ea5c5c,R6,R6,high,Reg on 1959-Act foreign life insurance companies (s819 repealed 1984)
+38,787837907519,R6,R6,high,Paragraph expressly applies the 1954 Code including s522 to pre-1963 amounts
+39,e1d6483c5e7a,R6,R6,high,Describes the 1969 Act's amendment of 46(b); historical reference to the Code as then in force
+40,fbf9ed363857,R6,R6,high,Section expressly applies to taxable years beginning before 1963
+41,16dc56c41a62,R6,R6,high,Reg implements the old 46(d) progress-expenditure credit; 1990 Act keeps 46(d) as in effect Nov 4 1990 for transition property
+42,d9df757548b2,R6,R6,high,Paragraph implements the old 2039(c) exclusion with its own decedent dates; 1984 amendment applies to decedents dying after 1984
+43,5fcd3b02201d,GENUINE_DEFECT,D1 stale,low,Dependency-exemption reg implements live s151; cites the pre-1986 subdivision 151(e)(1)(A); its amount schedule is open-ended so it is not confined to earlier years
+44,5519105a3377,R6,R6,high,1959-Act life insurance capital gain rules; 804(a)(2) is the 1959-Act provision
+45,be5dead10b9c,R6,R6,high,Reg implements the old 46(e) investment credit limitation for RICs and REITs

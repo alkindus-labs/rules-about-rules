@@ -1,0 +1,31 @@
+source_id,verdict,rule_code,subtype,materiality,reason
+feabf3ad6167,RESOLVED_BY_RULE,R6,,,TRASOP additional-credit rules of the pre-1990 investment credit; 1975-76 example; reg governs that regime
+63e2e3250cc8,RESOLVED_BY_RULE,R5,,,10 U.S.C. 5983 renumbered 8183 by Pub. L. 115-232; s809(t) deems references in a provision of law to refer to the redesignated section
+a47821d3fd7d,RESOLVED_BY_RULE,R6,,,Defines the additional one-percent credit of pre-1990 46(a)(2)(B); reg governs that regime
+d06cd36c0bbe,RESOLVED_BY_RULE,R5,,,2358 renumbered 4001 by Pub. L. 116-283 title XVIII; s1883(b)(1) deems references in other law to refer to the redesignated section
+710f5fe35d04,GENUINE_DEFECT,,D1,material,Applicants must follow the requirements in 7 CFR part 1970 which now has no sections; no redirect in the packet
+22a7d92e4c73,UNKNOWN,,,,36B(e)(2) shows no subparagraphs in release point 119-154; whether an amendment defining eligible alien is pending or the citation is a slip needs the amending Act
+79cfdcf7189b,MISREAD,,,,2007 Federal Register document citing E.O. 11423 while in force; dated publication
+0a43559addd3,GENUINE_DEFECT,,D1,cosmetic,Live 50 U.S.C. 221 still cites 218 repealed in 1966; no restatement found
+0abeaf9d190e,RESOLVED_BY_RULE,R5,,,29 U.S.C. 3361(a) deems a reference in a Federal law to a WIA provision to refer to the corresponding WIOA provision (read here to reach regulations; medium)
+8be0d40c65b1,GENUINE_DEFECT,,D1,cosmetic,1752(a)(2) has no subparagraph (B); the eligibility verification rule is at (b)(2)(B); slip
+779be0ffab60,RESOLVED_BY_RULE,R8,,,Pub. L. 96-305 s30(h) omitted from the Code as special and not general; the Statutes at Large are the law and the rule names the Pub. L.
+f230bd30e847,GENUINE_DEFECT,,D1,cosmetic,Advisory duties still cite 300aa-4 repealed in 1998
+1a16556df477,GENUINE_DEFECT,,D1,cosmetic,1786(m)(6) has no subparagraph (G); internal cross-reference slip
+0e1f464807a6,RESOLVED_BY_RULE,R5,,,14 U.S.C. 92/93/633 redesignated in 2018 by Pub. L. 115-282 whose references clause deems references in other law to refer to the redesignated sections
+e79f8776c81d,MISREAD,,,,2009 Federal Register document citing WIA while in force; dated publication
+0bce7ba0983c,RESOLVED_BY_RULE,R9,,,Names the Act of March 2 1931; 7 U.S.C. 426 editorially reclassified as 8351 (OLRC note)
+e42a54dd5b06,GENUINE_DEFECT,,D1,cosmetic,Alaska exemption still points to 80.29 removed in the 2020 fuels rule; nothing in the packet redirects it
+6c67584a0a87,RESOLVED_BY_RULE,R8,,,Pub. L. 95-433 s2 omitted as special and not general; law stands and the rule names the Pub. L.
+791058f7021f,RESOLVED_BY_RULE,R6,,,WIOA transition provision (29 U.S.C. 3343) deliberately names the Act it replaces; it operates on the changeover from WIA
+c4aedf2802b4,RESOLVED_BY_RULE,R5,,,Old 49 U.S.C. 1655 restated in title 49 (103/104/106) by the 1983 codification Pub. L. 97-449 whose references clause covers regulations
+71ac0ffbfbed,RESOLVED_BY_RULE,R9,,,Names TWEA s5(b) (formerly 50 U.S.C. App. 5(b)) which OLRC editorially reclassified as 50 U.S.C. 4305(b)
+30937c50927e,GENUINE_DEFECT,,D1,cosmetic,141.62 has no paragraph (h); 142.62(h) intended; typo
+1d647e235741,RESOLVED_BY_RULE,R8,,,Navajo Community College Act named; omitted from the Code as special and not general; Statutes at Large control
+99f6308e0dd5,GENUINE_DEFECT,,D1,cosmetic,Current regulation cites 1221(4) redesignated 1221(a)(4) in 1999 with no references clause (see open question)
+0274c3225183,GENUINE_DEFECT,,D1,cosmetic,Omits of title 10; 10 U.S.C. 3204(a) intended; scrivener's error
+6aa8562ff382,RESOLVED_BY_RULE,R5,,,Names Federal Boat Safety Act s9 (old 46 U.S.C. 1458) restated as 46 U.S.C. 4305 by Pub. L. 98-89 whose references clause covers regulations
+f805667f872e,GENUINE_DEFECT,,D1,cosmetic,Live 42 U.S.C. 11903 still cites 21 U.S.C. 1504 which is no longer in the Code; no redirect found
+f633e91e38e1,GENUINE_DEFECT,,D1,cosmetic,Authority note cites 50 U.S.C. 404 (moved to 3042 then repealed 2019)
+5a6a9ffa45dc,GENUINE_DEFECT,,D1,cosmetic,Definition points to reserved 286.130
+d641223356ee,GENUINE_DEFECT,,D1,cosmetic,PMF appointment authority cited at 213.3402(c) which no longer exists

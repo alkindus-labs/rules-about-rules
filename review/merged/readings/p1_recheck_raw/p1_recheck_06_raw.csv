@@ -1,0 +1,31 @@
+source_id,verdict,rule_code,subtype,materiality,reason
+42dd0b4815a1,GENUINE_DEFECT,,D1,cosmetic,Current regulation (amended after 2017) cites 1221(1) redesignated 1221(a)(1) in 1999 with no references clause (see open question)
+73240faf03e6,RESOLVED_BY_RULE,R5,,,The rule's own words or successor regulation redirect the reference; USDA's NEPA rules now sit in 7 CFR part 1b (medium)
+641016c3e0a7,GENUINE_DEFECT,,D1,cosmetic,Regulation cites 1221(1) redesignated 1221(a)(1) in 1999 with no references clause (see open question)
+9c84f80846d0,GENUINE_DEFECT,,D1,cosmetic,Appendix list of references names 23 CFR part 633 Required Contract Provisions which has no sections now
+a4d836df90b4,GENUINE_DEFECT,,D1,cosmetic,Regulation cites 1221(1) redesignated 1221(a)(1) in 1999 with no references clause (see open question)
+2fd297bbec56,GENUINE_DEFECT,,D1,cosmetic,303.6(b) has no paragraph (4); good cause cross-reference slip
+8ba27ae09883,GENUINE_DEFECT,,D1,cosmetic,Cargo Preference Act (Pub. L. 664) was 46 U.S.C. App. 1241(b) not 43 U.S.C. (now 46 U.S.C. 55305); wrong-title slip; the Pub. L. lets a reader find it
+7bd4b0caa509,GENUINE_DEFECT,,D1,cosmetic,Sample-assembly rule points to reserved 205.55-5(a)
+54ef31b5a67a,TEXT_MISMATCH,,,,Citing section 42 CFR 136a.12 is not in the eCFR of 2026-12-11
+97e9ee30229d,RESOLVED_BY_RULE,R5,,,14 U.S.C. 89 redesignated 522 by Pub. L. 115-282; s123(b)(1) covers references in other law
+85ba2bc7fc7c,GENUINE_DEFECT,,D1,cosmetic,FAR clause exception points to 29 CFR 5.16 reserved in 2023; the main rule still operates
+7e267812b866,MISREAD,,,,The authority note reads 15 U.S.C. 2064 then 86 Stat. 1221; 86 is a Statutes at Large volume not 15 U.S.C. 86
+36a31e2ffe32,GENUINE_DEFECT,,D1,cosmetic,Loan table cites 10 U.S.C. 2544 renumbered 2554 by Pub. L. 106-398 in 2000; no references clause found
+a2968c4878bb,GENUINE_DEFECT,,D1,cosmetic,247d-7e(c)(5)(B) has no clause (v); cross-reference slip
+a5a0dc9fc7fe,GENUINE_DEFECT,,D1,material,Award rule conditions rejection and forfeiture on 3120.62(b)/(c) which do not exist after the 2024 renumbering (payment rules now 3120.52)
+b5575ed8fcee,RESOLVED_BY_RULE,R5,,,14 U.S.C. 148 redesignated by Pub. L. 115-282; s123(b)(1) deems references in regulations to refer to the redesignated section
+68f57fd16588,RESOLVED_BY_RULE,R5,,,Old 31 U.S.C. 665 restated in 31 U.S.C. 1341 etc. by Pub. L. 97-258 whose s4(b) covers references in regulations
+8f47954a00bd,RESOLVED_BY_RULE,R5,,,R.S. 4551 (old 46 U.S.C. 643) restated in title 46 by Pub. L. 98-89 whose references clause covers regulations
+3718c0dd346e,GENUINE_DEFECT,,D1,cosmetic,No 1.663-1; separate share rules are at 1.663(c)-1 et seq.; slip
+f62dd892e502,GENUINE_DEFECT,,D1,cosmetic,Appendix L (b)(3) defines Loan Period 3 by the life expectancy figure in Loan Period 3; (b)(4) shows Loan Period 2 is meant
+547d1682056c,UNKNOWN,,,,No local text of the 2020 memorandum
+04cc8ff90bb0,GENUINE_DEFECT,,D1,material,Loans must comply with environmental review requirements in 7 CFR part 1970 which has no sections; no successor wording here
+f044f05f1ec2,MISREAD,,,,42 U.S.C. 620 et seq. designates part B of title IV SSA which still exists from 621; the first section's repeal does not break the range (medium; no local citing text)
+a617f3437fb2,GENUINE_DEFECT,,D1,cosmetic,Application completeness rule cites 10 CFR part 600 removed when DOE moved to 2 CFR part 910
+1bc2875430d0,RESOLVED_BY_RULE,R5,,,Federal Boat Safety Act provisions (old 46 U.S.C. 1467) restated by Pub. L. 98-89 whose references clause covers regulations
+c57bc504055e,RESOLVED_BY_RULE,R5,,,2358 renumbered 4001 by Pub. L. 116-283; s1883(b)(1) covers references in other law
+c010656ea2a0,RESOLVED_BY_RULE,R5,,,The rule's own words or its successor regulation redirect the reference to USDA's 7 CFR part 1b (medium)
+99dc6ad137d5,RESOLVED_BY_RULE,R8,,,Names Pub. L. 96-420 s9 (94 Stat. 1795); omitted from the Code as special; law stands
+e57b066df080,GENUINE_DEFECT,,D1,cosmetic,Small Business Act 8(a) is 15 U.S.C. 637(a) not 5 U.S.C.; typo with the Act named
+00b215b1ac0f,GENUINE_DEFECT,,D1,cosmetic,Exception points to subpart A of part 1943 which has no sections; other listed exceptions still resolve

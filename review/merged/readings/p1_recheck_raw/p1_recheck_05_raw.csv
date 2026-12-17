@@ -1,0 +1,31 @@
+source_id,verdict,rule_code,subtype,materiality,reason
+573905c7678f,UNKNOWN,,,,No local text of the appendix paragraph; 36.605 has no numbered paragraphs now and the appendix's date decides whether it was ever right
+35e930f07d2b,GENUINE_DEFECT,,D1,cosmetic,Definitions borrow from 20 U.S.C. 8801 which left the Code when NCLB reorganized ESEA (now 7801); no references clause found
+9772f7e6cf05,RESOLVED_BY_RULE,R6,,,Rule governs pass-through of new jobs and targeted jobs credits earned under 44B before its 1984 repeal
+9f706cb35edd,RESOLVED_BY_RULE,R5,,,15 U.S.C. 2005 restated as 49 U.S.C. 32910 by Pub. L. 103-272 whose s6(b) deems references in regulations to refer to the restated provision
+17d3f8c84d58,GENUINE_DEFECT,,D1,cosmetic,454(c)(4) folds its report into the report required in section 470 which was omitted when the reporting duty ended (OLRC flags it)
+2c95aba40a9c,GENUINE_DEFECT,,D1,cosmetic,Audiologist definition moved from 1395x(ll)(3)(B) to (ll)(4)(B); conforming amendment missed this cross-reference
+e5de8b8830de,GENUINE_DEFECT,,D1,cosmetic,63.772(e)(2) has no (xii); periodic report content is in 63.775; slip
+65058c85c2c7,RESOLVED_BY_RULE,R5,,,49 U.S.C. 1657 restated in title 49 by Pub. L. 97-449 whose s6(b) covers references in regulations
+0aa8ed60bff6,RESOLVED_BY_RULE,R5,,,14 U.S.C. 89 redesignated 522 by Pub. L. 115-282; s123(b)(1) deems references to refer to the redesignated section
+743dfd58d5c7,GENUINE_DEFECT,,D1,cosmetic,OLRC: so in original; subsection (a) with no (b); designation slip with no effect on meaning
+a2870f260a5d,RESOLVED_BY_RULE,R5,,,14 U.S.C. 286a redesignated 2147 by Pub. L. 115-282; s123(b)(1) covers it (OLRC note names it)
+a95c58f9d4ac,RESOLVED_BY_RULE,R5,,,29 U.S.C. 3361(a) deems references in Federal law to WIA to refer to WIOA
+43caa124144e,UNKNOWN,,,,No local text of E.O. 13921 sec. 6(a)
+df83c114b970,RESOLVED_BY_RULE,R5,,,15 U.S.C. 1407 restated in 49 U.S.C. ch. 301 by Pub. L. 103-272 whose s6(b) covers references in regulations
+37b082db87e2,GENUINE_DEFECT,,D1,cosmetic,The words are in SAFETEA-LU s1807(g) (23 U.S.C. 217 note) as amended by Pub. L. 110-244 s106: projects assisted under this subsection where only the section provides assistance; slip with clear intent
+5cafb8a749d7,RESOLVED_BY_RULE,R6,,,Example expressly applies 1222(9)(B) of the 1954 Code as it existed prior to the Revenue Act of 1964
+1aa6c86ffbf3,RESOLVED_BY_RULE,R5,,,29 U.S.C. 3361(a) (WIA to WIOA references) (medium: reach to regulations)
+bfdd914c05d6,GENUINE_DEFECT,,D1,cosmetic,PHSA 2721(b)(1)(B) restructured and redesignated by the ACA; church-plan rule still cites the old paragraph (medium)
+b529407518ec,UNKNOWN,,,,No local text of E.O. 13608 or of the 2025 revocation order
+4ccdb4160e6b,GENUINE_DEFECT,,D1,cosmetic,OLRC: so in original (subsection for subsections); wording slip; targets resolve
+559f54563d84,RESOLVED_BY_RULE,R8,,,Pub. L. 86-339 s4 omitted from the Code as special and not general; still law in the Statutes at Large
+e9825babfed8,RESOLVED_BY_RULE,R5,,,10 U.S.C. 2371 renumbered 4021 by Pub. L. 116-283 title XVIII; s1883(b)(1) deems references in other law to refer to the redesignated section
+767c9a14d428,GENUINE_DEFECT,,D1,cosmetic,Introduction says Russian industry sector sanctions are set forth in 746.5 which is reserved (moved to 746.8)
+27c2d414308c,RESOLVED_BY_RULE,R8,,,Navajo Community College Act omitted from the Code as special and not general; law stands
+83b95c31cd4d,RESOLVED_BY_RULE,R6,,,46(f) normalization rules continue for pre-1991 property under 50(d)(2) as in effect before the 1990 Act
+1b0bd5ab76d0,GENUINE_DEFECT,,D1,cosmetic,OLRC: so in original; this subsection where the section is meant; slip with clear intent
+5f60bf950eac,RESOLVED_BY_RULE,R6,,,Same as 83b95c31cd4d
+afbba366b626,GENUINE_DEFECT,,D1,cosmetic,OLRC: so in original; refers to subparagraph (A) which does not exist
+da73e46c55d0,GENUINE_DEFECT,,D1,cosmetic,Definition points to 10 CFR 1045.21 which DOE removed when it reorganized part 1045 in 2019
+5b63f6b5ed83,GENUINE_DEFECT,,D1,cosmetic,Regulation cites 1221(1) redesignated 1221(a)(1) in 1999 with no references clause (see open question)

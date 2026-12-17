@@ -1,0 +1,436 @@
+source_id,stratum,stratum_size
+9a92d67741dc,A:deeming_clause,388
+3b989cb83c45,B:edition change,15
+915d0d4f15d4,A:deeming_clause_statute,60
+0ee85cb64f34,A:no_such_paragraph_cfr,1215
+435c18a9d9c8,A:temporal_applicability_reg_dated,328
+276b32ac81a1,A:no_such_section_slip,1632
+093ea34e6712,A:stale_reserved_cfr,562
+63315a93bc5a,A:stale_no_successor,2131
+848833806fb5,A:stale_successor,445
+c4f822522451,A:deeming_clause_statute,60
+4a65c0a4e3be,B:capital asset renumbering,39
+4ddae021d641,B:historical tax version,95
+1c5d71c23f71,A:stale_no_successor,2131
+013da6a1553e,A:stale_successor,445
+110d9d88a7f5,A:stale_reserved_cfr,562
+50dc957658b2,A:stale_successor,445
+2d25aad71d22,B:amendment cited as parent,11
+f3a56d30cdba,A:stale_successor,445
+d2dc3764f922,A:deeming_clause,388
+2ba35f5300fd,A:no_such_paragraph_cfr,1215
+2bf806b0132a,A:stale_successor,445
+95899980a123,A:stale_presidential_or_pl,522
+94d5565f4b27,A:stale_reserved_cfr,562
+33644c2347c6,A:stale_or_slip_cfr,6275
+3dd378b88822,A:no_such_subdivision,2407
+b6904908a4fb,merge:bugfix: title 10 redesignation keyed to amending law,34
+7867f0ec17e5,B:historical tax version,95
+bce811f73178,A:stale_or_slip_cfr,6275
+9b586fb38d5b,B:historical tax version,95
+81a17a8cc35a,B:historical tax version,95
+feabf3ad6167,B:historical tax version,95
+63e2e3250cc8,A:deeming_clause_redesignation,72
+a47821d3fd7d,B:historical tax version,95
+d06cd36c0bbe,merge:bugfix: title 10 redesignation keyed to amending law,34
+710f5fe35d04,A:stale_reserved_part,319
+22a7d92e4c73,A:no_such_subdivision,2407
+79cfdcf7189b,A:stale_presidential_or_pl,522
+0a43559addd3,A:deeming_clause,388
+0abeaf9d190e,A:deeming_clause_statute,60
+8be0d40c65b1,A:no_such_subdivision,2407
+779be0ffab60,A:omitted_but_law_stands,53
+f230bd30e847,A:stale_successor,445
+1a16556df477,A:no_such_subdivision,2407
+0e1f464807a6,A:deeming_clause_redesignation,72
+e79f8776c81d,A:deeming_clause_statute,60
+0bce7ba0983c,A:editorial_move,295
+e42a54dd5b06,A:stale_or_slip_cfr,6275
+6c67584a0a87,A:omitted_but_law_stands,53
+791058f7021f,A:deeming_clause_statute,60
+c4aedf2802b4,A:deeming_clause,388
+71ac0ffbfbed,A:no_such_subdivision,2407
+30937c50927e,A:no_such_paragraph_cfr,1215
+1d647e235741,A:omitted_but_law_stands,53
+99f6308e0dd5,B:capital asset renumbering,39
+0274c3225183,merge:bugfix: revision-notes map,55
+6aa8562ff382,merge:bugfix: revision-notes map,55
+f805667f872e,A:stale_successor,445
+f633e91e38e1,A:editorial_move,295
+5a6a9ffa45dc,A:stale_reserved_cfr,562
+d641223356ee,A:no_such_paragraph_cfr,1215
+0a6f4f06d252,A:stale_reserved_part,319
+920642c289dd,merge:bugfix: revision-notes map,55
+f52df5ab8e0a,A:deeming_clause_statute,60
+b53790a279cb,A:deeming_clause,388
+c08cf4275413,A:editorial_move,295
+32862c356b77,A:stale_reserved_cfr,562
+4a257ac11dbd,A:deeming_clause_statute,60
+ffac439bc94b,A:stale_no_successor,2131
+fd6b14d188fa,A:no_such_subdivision,2407
+954efeeefa6b,A:omitted_but_law_stands,53
+815005202576,A:no_such_subdivision,2407
+48824c4112dd,A:deeming_clause_redesignation,72
+28b7aafb16fb,A:no_such_section_slip,1632
+1bfbd8656c65,A:stale_presidential_or_pl,522
+ceec273bd12a,A:stale_no_successor,2131
+2214f179c792,A:stale_reserved_part,319
+c2be13c433f0,A:stale_no_successor,2131
+6bf922ee0dda,A:temporal_applicability_reg_dated,328
+ba8dffea2621,merge:bugfix: revision-notes map,55
+be02f17e0329,A:stale_presidential_or_pl,522
+e34db818d41f,A:words_not_in_current_text,2
+261d970bb64d,A:deeming_clause_statute,60
+74b6dd2f1473,A:editorial_move,295
+72e38bed25ad,merge:bugfix: revision-notes map,55
+40840cf45b94,A:stale_no_successor,2131
+5723911ec11c,merge:bugfix: revision-notes map,55
+1fe726aefe90,A:stale_no_successor,2131
+3d5fc9d03d56,B:edition change,15
+6d2ee0a68a8f,B:edition change,15
+6288ed80a362,A:stale_no_successor,2131
+63bb47df6d10,A:stale_or_slip_cfr,6275
+84113ca0a512,B:capital asset renumbering,39
+7f4fdc9a6e80,A:stale_reserved_cfr,562
+28e0a02f05fc,A:deeming_clause_statute,60
+08fbd3da3ffd,A:no_such_section_slip,1632
+28e1d04339ff,A:stale_reserved_part,319
+2f2991d801db,A:stale_successor,445
+d04e4508998a,A:no_such_paragraph_cfr,1215
+f56995ddd6bb,B:capital asset renumbering,39
+91181cfbd863,A:editorial_move,295
+ed2ad6fb815f,A:editorial_move,295
+52d65e8645a4,B:amendment cited as parent,11
+dcb6eb5b5b08,A:official_compiler_so_in_original,1167
+05911c9243c4,A:stale_or_slip_cfr,6275
+0745f80cc70c,A:stale_reserved_cfr,562
+c1bd66ab80e7,B:amendment cited as parent,11
+46c916627de1,A:official_compiler_so_in_original,1167
+6f607a69c4e8,A:deeming_clause_statute,60
+743679faa518,B:capital asset renumbering,39
+b3ffed51e7dd,A:deeming_clause_statute,60
+527688d103ac,A:official_compiler_so_in_original,1167
+4142dc7b18ed,merge:bugfix: title 10 redesignation keyed to amending law,34
+905daab5fd55,A:stale_presidential_or_pl,522
+8010cc8c757e,merge:bugfix: revision-notes map,55
+9d2e89bc1816,merge:bugfix: title 10 redesignation keyed to amending law,34
+cbaa4d805399,A:no_such_subdivision,2407
+4ab9b5c94aac,A:official_compiler_so_in_original,1167
+26744c711c31,A:deeming_clause_redesignation,72
+c89add2443b6,A:official_compiler_so_in_original,1167
+02ee6cc3b59b,A:deeming_clause_statute,60
+573905c7678f,A:no_such_paragraph_cfr,1215
+35e930f07d2b,A:stale_no_successor,2131
+9772f7e6cf05,A:stale_no_successor,2131
+9f706cb35edd,A:deeming_clause,388
+17d3f8c84d58,A:stale_no_successor,2131
+2c95aba40a9c,A:no_such_subdivision,2407
+e5de8b8830de,A:no_such_paragraph_cfr,1215
+65058c85c2c7,A:deeming_clause,388
+0aa8ed60bff6,A:deeming_clause_redesignation,72
+743dfd58d5c7,A:official_compiler_so_in_original,1167
+a2870f260a5d,A:deeming_clause_redesignation,72
+a95c58f9d4ac,A:deeming_clause_statute,60
+43caa124144e,A:stale_presidential_or_pl,522
+df83c114b970,A:deeming_clause,388
+37b082db87e2,B:amendment cited as parent,11
+5cafb8a749d7,A:temporal_applicability_reg_dated,328
+1aa6c86ffbf3,A:deeming_clause_statute,60
+bfdd914c05d6,A:no_such_subdivision,2407
+b529407518ec,A:stale_presidential_or_pl,522
+4ccdb4160e6b,A:official_compiler_so_in_original,1167
+559f54563d84,A:omitted_but_law_stands,53
+e9825babfed8,merge:bugfix: title 10 redesignation keyed to amending law,34
+767c9a14d428,A:stale_reserved_cfr,562
+27c2d414308c,A:omitted_but_law_stands,53
+83b95c31cd4d,B:historical tax version,95
+1b0bd5ab76d0,A:official_compiler_so_in_original,1167
+5f60bf950eac,B:historical tax version,95
+afbba366b626,A:official_compiler_so_in_original,1167
+da73e46c55d0,A:stale_or_slip_cfr,6275
+5b63f6b5ed83,B:capital asset renumbering,39
+42dd0b4815a1,B:capital asset renumbering,39
+73240faf03e6,A:stale_reserved_part,319
+641016c3e0a7,B:capital asset renumbering,39
+9c84f80846d0,A:stale_reserved_part,319
+a4d836df90b4,B:capital asset renumbering,39
+2fd297bbec56,A:no_such_paragraph_cfr,1215
+8ba27ae09883,A:editorial_move,295
+7bd4b0caa509,A:stale_reserved_cfr,562
+54ef31b5a67a,B:edition change,15
+97e9ee30229d,A:deeming_clause_redesignation,72
+85ba2bc7fc7c,A:stale_reserved_cfr,562
+7e267812b866,A:stale_successor,445
+36a31e2ffe32,A:no_such_section_slip,1632
+a2968c4878bb,A:no_such_subdivision,2407
+a5a0dc9fc7fe,A:stale_or_slip_cfr,6275
+b5575ed8fcee,A:deeming_clause_redesignation,72
+68f57fd16588,A:deeming_clause,388
+8f47954a00bd,merge:bugfix: revision-notes map,55
+3718c0dd346e,A:stale_or_slip_cfr,6275
+f62dd892e502,B:featured drafting slip,2
+547d1682056c,A:stale_presidential_or_pl,522
+04cc8ff90bb0,A:stale_reserved_part,319
+f044f05f1ec2,A:stale_successor,445
+a617f3437fb2,A:stale_reserved_part,319
+1bc2875430d0,merge:bugfix: revision-notes map,55
+c57bc504055e,merge:bugfix: title 10 redesignation keyed to amending law,34
+c010656ea2a0,A:stale_reserved_part,319
+99dc6ad137d5,A:omitted_but_law_stands,53
+e57b066df080,merge:bugfix: revision-notes map,55
+00b215b1ac0f,A:stale_reserved_part,319
+f29c58546e42,A:stale_no_successor,2131
+364ca17121a2,A:stale_or_slip_cfr,6275
+2956712804e1,A:deeming_clause,388
+5e9e9e4afcc0,A:no_such_subdivision,2407
+2f9fc024ea5c,A:editorial_move,295
+e02978bc2a0c,A:no_such_section_slip,1632
+5ce7a51f9fff,A:no_such_section_slip,1632
+16c521afedcc,A:omitted_but_law_stands,53
+2ad07e1490ba,A:editorial_move,295
+9f6a54a19a12,B:historical tax version,95
+dc0f55fe5b4c,A:editorial_move,295
+a1c3ce815ace,A:no_such_paragraph_cfr,1215
+5582cfe45542,A:stale_reserved_cfr,562
+9387182e80ff,A:editorial_move,295
+ba46979da5f0,merge:bugfix: revision-notes map,55
+05d8e426d78c,A:stale_successor,445
+0f096d06905a,A:no_such_section_slip,1632
+930f02b12344,B:edition change,15
+0d21e20cf57f,B:partnership transition,2
+38b817b77db9,A:deeming_clause_redesignation,72
+8bf89b18c627,A:stale_reserved_part,319
+092c6a62879e,B:capital asset renumbering,39
+4a2016197378,A:no_such_section_slip,1632
+714ad8fe87d9,B:historical tax version,95
+4f75c64588bb,A:no_such_section_slip,1632
+3b17e3613efd,A:deeming_clause,388
+8a8f96e11ecf,A:deeming_clause_redesignation,72
+5dd59c8ffc9e,A:stale_presidential_or_pl,522
+6101e40efdf8,A:no_such_paragraph_cfr,1215
+85ba8f709ada,A:editorial_move,295
+9dedbdd25e6c,A:stale_presidential_or_pl,522
+c69c9b7c11a3,A:editorial_move,295
+027e94a9866f,merge:bugfix: title 10 redesignation keyed to amending law,34
+96289a567071,A:omitted_but_law_stands,53
+bd4921e4c5ef,A:deeming_clause_redesignation,72
+fdbcdd5156aa,A:stale_presidential_or_pl,522
+10e3a84448be,A:official_compiler_so_in_original,1167
+e9e4502d3def,merge:bugfix: revision-notes map,55
+8c7d48b472f9,B:historical tax version,95
+44d102cffd52,A:editorial_move,295
+e572bc3eb513,A:official_compiler_so_in_original,1167
+6d515a27eb2e,A:omitted_but_law_stands,53
+44f86f5423de,A:stale_or_slip_cfr,6275
+205e9ac8d5b4,A:words_not_in_current_text,2
+b2836ec941da,A:no_such_paragraph_cfr,1215
+8d4e83c30e2d,merge:bugfix: title 10 redesignation keyed to amending law,34
+79acb3b6a4a9,A:deeming_clause,388
+3d5c09b264c2,B:featured drafting slip,2
+7adda0b2795f,A:official_compiler_so_in_original,1167
+af48b90257bc,A:stale_or_slip_cfr,6275
+a65b54f93d95,A:no_such_subdivision,2407
+5d21be47bd10,B:historical tax version,95
+8101b4334435,A:deeming_clause_redesignation,72
+01d23ec4ce3a,merge:bugfix: revision-notes map,55
+2b5c82e010e0,A:no_such_section_slip,1632
+3e477fe80291,B:historical tax version,95
+c2e600611d2c,A:official_compiler_so_in_original,1167
+956813ad3710,A:no_such_section_slip,1632
+1c131a4785fb,B:edition change,15
+3fe75f685bdb,A:no_such_paragraph_cfr,1215
+42f9285c7ac5,A:deeming_clause_redesignation,72
+3feffa404a63,A:stale_reserved_cfr,562
+24b32552a673,A:stale_reserved_cfr,562
+ca602155cb92,A:stale_successor,445
+5d915709935c,A:stale_reserved_cfr,562
+219d2a1e5460,merge:bugfix: revision-notes map,55
+63d21e6f5299,A:stale_presidential_or_pl,522
+dbd2305eb163,B:capital asset renumbering,39
+f039f90f00c2,A:official_compiler_so_in_original,1167
+c1b1b7e4a2ec,A:deeming_clause,388
+0ecf78ab1330,A:deeming_clause_redesignation,72
+630e705a4658,A:deeming_clause_redesignation,72
+c85cb157f8e6,A:omitted_but_law_stands,53
+4bb1868dd793,A:stale_no_successor,2131
+6be800802740,A:read_genuine_slip,1
+f22df04d870b,B:capital asset renumbering,39
+4dba45f148e9,A:stale_no_successor,2131
+effe14b32dc9,A:omitted_but_law_stands,53
+31160ad8107f,B:capital asset renumbering,39
+46751f059cd0,A:read_genuine_definition_ref,1
+97b18659a7ec,A:no_such_section_slip,1632
+f0d06de89297,A:stale_or_slip_cfr,6275
+efa29e2b040d,A:no_such_section_slip,1632
+018b93be0e77,A:stale_presidential_or_pl,522
+4e0fef41c55c,A:no_such_section_slip,1632
+38e07badbe6b,B:amendment cited as parent,11
+f06abb478c50,B:edition change,15
+6c1d363693dc,A:stale_reserved_cfr,562
+18c848c9c52e,A:editorial_move,295
+f35604bc9ff0,A:no_such_section_slip,1632
+641a76d52210,B:capital asset renumbering,39
+ce42006824d8,B:amendment cited as parent,11
+7386451f8242,merge:bugfix: title 10 redesignation keyed to amending law,34
+ac4e87afc4a8,A:no_such_paragraph_cfr,1215
+68b49ebe774a,B:edition change,15
+59bebe6d0b3b,A:deeming_clause_statute,60
+0062646c955e,A:no_such_paragraph_cfr,1215
+b7e3445dafa3,B:capital asset renumbering,39
+458c097f7a2b,A:editorial_move,295
+32a72eaf1234,B:edition change,15
+b8b7ef099735,A:omitted_but_law_stands,53
+3fdba58f4a78,A:stale_reserved_cfr,562
+bb9e9eed8c4b,A:omitted_but_law_stands,53
+eecdde44d206,B:capital asset renumbering,39
+a5fdad55ee40,B:edition change,15
+ce5e48481409,A:deeming_clause,388
+9a40ee89ef40,A:official_compiler_so_in_original,1167
+7173d070b470,A:official_compiler_so_in_original,1167
+1cf18f89992a,A:stale_or_slip_cfr,6275
+846b69bc160a,A:deeming_clause_statute,60
+b81409592324,A:omitted_but_law_stands,53
+cdeb60a67d47,A:stale_presidential_or_pl,522
+af00e8580e7f,A:no_such_paragraph_cfr,1215
+93f3b59c1330,A:stale_successor,445
+1ee1ed2fdeac,B:historical tax version,95
+6e5aba965cf9,A:no_such_subdivision,2407
+e2fe337b31f5,merge:bugfix: title 10 redesignation keyed to amending law,34
+1210281e803f,A:stale_successor,445
+826f6180e187,merge:bugfix: title 10 redesignation keyed to amending law,34
+4658b53f7613,A:no_such_section_slip,1632
+e6d64586e99c,A:editorial_move,295
+f14a6f8c684a,B:capital asset renumbering,39
+b9d4a916a48a,A:no_such_paragraph_cfr,1215
+0b72cd82ac84,A:stale_reserved_part,319
+5844ba35ac68,B:amendment cited as parent,11
+f9970259b898,A:deeming_clause_redesignation,72
+c2451b81eee3,B:edition change,15
+c0435c321e13,A:stale_successor,445
+32ea61b6d67e,A:no_such_subdivision,2407
+f031aa64945f,A:official_compiler_so_in_original,1167
+e010e6f9c5f8,A:deeming_clause,388
+f5014b7c7c0d,merge:bugfix: title 10 redesignation keyed to amending law,34
+32722a0f96e6,A:no_such_section_slip,1632
+8615e746858b,merge:bugfix: revision-notes map,55
+b23ed9fc7238,A:stale_reserved_cfr,562
+9a3aa03ac107,A:official_compiler_so_in_original,1167
+3e85366bccda,A:stale_no_successor,2131
+98cd50b4ec35,B:capital asset renumbering,39
+6fe8eaddc1fd,A:deeming_clause,388
+c4599f3eac31,A:stale_presidential_or_pl,522
+35524f013f29,merge:bugfix: revision-notes map,55
+47dcec921dab,A:omitted_but_law_stands,53
+1a7125c1ef8c,A:stale_reserved_part,319
+9dbd2174c3bf,A:stale_successor,445
+7b7227fd5f04,merge:bugfix: revision-notes map,55
+6b3e0c2fe46f,A:stale_or_slip_cfr,6275
+0f704aaa531e,A:temporal_applicability_reg_dated,328
+b5c66cd0f107,merge:bugfix: title 10 redesignation keyed to amending law,34
+649e2b27d9c5,A:deeming_clause_statute,60
+85b5e6e488b6,A:no_such_subdivision,2407
+11fae37caadf,A:no_such_section_slip,1632
+157867acd4d0,A:stale_reserved_cfr,562
+414e09e406c4,A:editorial_move,295
+28f64fa79b4d,A:no_such_paragraph_cfr,1215
+9e71c6016861,A:no_such_subdivision,2407
+796cdfbd490b,merge:bugfix: title 10 redesignation keyed to amending law,34
+7f3622d2cc20,A:stale_successor,445
+c01ce4c51749,A:stale_no_successor,2131
+fab06814c1dd,A:stale_or_slip_cfr,6275
+511a8bb818cc,B:amendment cited as parent,11
+c89480fe79ab,A:stale_no_successor,2131
+d4621f41259a,A:stale_presidential_or_pl,522
+ee7983e53fd4,B:amendment cited as parent,11
+28ba774e8aaa,A:stale_reserved_cfr,562
+fe540c4d7a29,A:deeming_clause,388
+d430fe64c254,A:deeming_clause,388
+181befdce3b9,B:historical tax version,95
+718842693997,A:stale_presidential_or_pl,522
+660d38800d16,A:no_such_paragraph_cfr,1215
+c2ab1886cfbe,A:stale_reserved_part,319
+bcbbb2980e7e,A:stale_reserved_part,319
+3cbab5708bef,A:stale_reserved_part,319
+5d22a54dcc81,merge:bugfix: revision-notes map,55
+0843a892e84b,B:edition change,15
+76b3224ffff0,merge:bugfix: revision-notes map,55
+4cdc283fd7cd,B:historical tax version,95
+3b63a621c621,A:stale_successor,445
+3af8a50aa767,A:deeming_clause,388
+ebdc07246536,A:omitted_but_law_stands,53
+7c7f335e6f6a,A:stale_presidential_or_pl,522
+9c2b09e113cf,B:drafting slip,2
+9e5fdab4a6d6,A:stale_reserved_part,319
+b2f17ee81cf9,merge:bugfix: title 10 redesignation keyed to amending law,34
+66e66bec5615,A:deeming_clause_statute,60
+0e6a0b4a4069,B:edition change,15
+383cd4c7ef79,B:historical tax version,95
+29eac38f7b90,A:no_such_section_slip,1632
+8671f4a75ce4,A:deeming_clause,388
+260b565a9ecd,A:deeming_clause_redesignation,72
+080cdfd07885,A:stale_no_successor,2131
+ca14d7372976,A:stale_or_slip_cfr,6275
+0a183426a494,B:historical tax version,95
+021fe001f988,A:deeming_clause_statute,60
+520c174a6533,A:deeming_clause_redesignation,72
+6d6279ebc3b8,A:stale_reserved_part,319
+888bc6ae3200,A:deeming_clause_statute,60
+4ff38750f915,B:edition change,15
+a2d0e589dc2c,A:stale_presidential_or_pl,522
+7421903c1d06,B:edition change,15
+06bbeaccb26f,B:partnership transition,2
+1899cfdc1f1e,A:omitted_but_law_stands,53
+b6c02bd6de5f,merge:bugfix: title 10 redesignation keyed to amending law,34
+06a67af120e4,merge:bugfix: title 10 redesignation keyed to amending law,34
+5c9f342de036,merge:bugfix: revision-notes map,55
+e62ab2f628ce,A:stale_reserved_cfr,562
+6eb52f7ccdec,A:no_such_paragraph_cfr,1215
+73f521452bdb,B:amendment cited as parent,11
+82cd1ee685b0,B:historical tax version,95
+f89a820e1031,A:no_such_subdivision,2407
+fd8078a20de1,A:deeming_clause_redesignation,72
+d391b2f99900,merge:bugfix: title 10 redesignation keyed to amending law,34
+19e201a25849,A:deeming_clause_redesignation,72
+ee953ec31d6f,A:stale_reserved_part,319
+7315f5041fe8,A:stale_or_slip_cfr,6275
+8e823506e189,A:no_such_subdivision,2407
+c33df24d6c69,B:drafting slip,2
+10e5e27b2e86,B:amendment cited as parent,11
+610822e76b9b,A:stale_or_slip_cfr,6275
+bf25bb8eb5ae,A:stale_reserved_part,319
+d44d79e98cb9,A:stale_successor,445
+7a76197c832b,A:editorial_move,295
+d02020d15ebe,A:no_such_paragraph_cfr,1215
+3bf7e6c28ee6,A:no_such_subdivision,2407
+b1cf13689147,A:temporal_applicability_reg_dated,328
+9a3f4cbe8f77,A:stale_successor,445
+4c5b491de897,A:stale_no_successor,2131
+c6c02efb0fce,A:official_compiler_so_in_original,1167
+acf565d50c93,A:stale_no_successor,2131
+d14ccabd5d53,B:historical tax version,95
+8b87249f7a2f,A:editorial_move,295
+60cbc1cda797,A:official_compiler_so_in_original,1167
+8ff81317e0ba,A:omitted_but_law_stands,53
+64778c10d377,A:no_such_section_slip,1632
+c6619750a0e4,A:stale_or_slip_cfr,6275
+001621f40da9,merge:bugfix: title 10 redesignation keyed to amending law,34
+3120cfa60173,A:stale_presidential_or_pl,522
+7588245bf083,A:omitted_but_law_stands,53
+5d9e6b4845be,merge:bugfix: title 10 redesignation keyed to amending law,34
+2a352e03665f,B:capital asset renumbering,39
+a1035ea6e8f3,B:capital asset renumbering,39
+2208ec47ca9a,A:stale_or_slip_cfr,6275
+8a15aa475016,A:stale_presidential_or_pl,156
+23bd559a99be,A:stale_presidential_or_pl,156
+d79f123c2df6,A:stale_presidential_or_pl,156
+0703d4bd421f,A:stale_presidential_or_pl,156
+8ca484a8855c,A:stale_presidential_or_pl,156
+f58aa9a688df,A:stale_presidential_or_pl,156
+50a881817b45,A:stale_presidential_or_pl,156
+ea08c9e7f957,A:stale_presidential_or_pl,156
+68ce104a1c63,A:stale_presidential_or_pl,156
+3b66277082dc,A:stale_presidential_or_pl,156
+8f2f411cb239,A:stale_presidential_or_pl,156
+2fca25b0a34c,A:stale_presidential_or_pl,156
+8d844d4778c4,A:stale_presidential_or_pl,156
+26e203b82e40,A:stale_presidential_or_pl,156

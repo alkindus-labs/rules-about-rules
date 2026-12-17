@@ -1,0 +1,30 @@
+item_id,verdict,rule_code,subtype,materiality,reason
+B-P007669-P007670,NO_OVERLAP,,,,6324(d) overrides 2401(b) only for actions pending on November 5 1990 and leaves them subject to 2401(b) thereafter; the two statements cover different periods
+A-override_cycle-2,RESOLVED_BY_RULE,R1,,,77fff(a) applies notwithstanding section 77ddd by name; 77ddd(b) states a general exemption without naming 77fff(a)
+A-deference_cycle-9,RESOLVED_BY_RULE,R2,,,(d)(6) is subject to the specific reductions in (b)(1)(A)-(B); the general except as provided in subsection (d) in (b) yields to that specific reference (medium)
+A-deference_cycle-11,MISREAD,,,,(b)(6) uses subject to subsection (a) to describe what is covered; it states no priority over (a)(1)(B) (medium)
+B-P014501-P014502,MISREAD,,,,(b)(1) yields to (b)(3) and (b)(3) does not yield back; one-way exception
+A-override_cycle-1,RESOLVED_BY_RULE,R1,,,4243(i) applies notwithstanding 4247(j) by name for the District of Columbia committees it lists
+B-P043130-P043131-P043134-P043135,RESOLVED_BY_RULE,R1,,,(1) yields to (2)-(4) and (5) sets the application procedure and restores (1) for late applicants by express words; no loop
+B-P024251-P024252,MISREAD,,,,(i)(1) yields to (i)(2) and (i)(2) makes the measure subject to subsection (d) not to (i)(1); one-way
+A-deference_cycle-12,MISREAD,,,,The words say when a facility again owes the charge; no priority statement and no loop
+A-override_cycle-7,SATISFIABLE,,,,(c) keeps unobligated sums in the Fund; (d)(5)(C) frees carried-over reserve amounts from obligation limits; both can be obeyed (decided after the branch verdict was visible)
+B-P025834-P025835,MISREAD,,,,(A) yields to (B) and (B) is the exception; one-way
+A-override_cycle-6,RESOLVED_BY_RULE,R1,,,206(e) applies notwithstanding section 213 by name and keeps 213(a)(1) and (f)
+A-deference_cycle-6,RESOLVED_BY_RULE,R2,,,(b) is subject to (c) but (c)(2) specifically protects the minimum increase in (b); the specific protection governs (medium)
+A-deference_cycle-8,MISREAD,,,,(c)(2)(C) makes a sale subject to conditions in subsection (a) and does not defer to (c)(1); no loop (medium)
+A-deference_cycle-5,SATISFIABLE,,,,A loan of up to 80 percent of project cost under (A) can be guaranteed for 100 percent of its principal and interest under (B)(ii)
+A-deference_cycle-7,SATISFIABLE,,,,Expulsion by two-thirds of members (a) and for cause by two-thirds of a quorum of directors (c)(1) are alternative routes; each acknowledges the other
+A-deference_cycle-10,MISREAD,,,,(f) refers to (b) to say which officers it covers; it does not defer to (b); one-way exception
+A-override_cycle-3,OPEN_TERM,,,,Each section applies notwithstanding the other; the Attorney General and the Secretary of the Treasury decide jointly which fund receives proceeds (see review/forfeiture_funds_reading.md)
+B-P042934-P042935,MISREAD,,,,(A) is subject to (B)-(E) and (B) is the exception; one-way
+B-P019686-P019687,MISREAD,,,,(a) yields to (b) and (b) is the exemption; one-way
+A-deference_cycle-1,MISREAD,,,,(b)(2) uses subject to sanctions described in subsection (a) to describe activity; no priority over (a)
+A-deference_cycle-2,SATISFIABLE,,,,(d) operates within the maximum contribution in (a) and (a) excepts (d) on other points; both can be obeyed (medium)
+B-P037344-P037345,MISREAD,,,,(o)(1) yields to (o)(2) and (o)(2) is the exception; one-way
+A-override_cycle-5,RESOLVED_BY_RULE,R2,,,1274(e) governs sale-leaseback instruments specifically and makes 1274A inapplicable to them so 1274A(c) cannot reach them (decided after the branch verdict was visible)
+A-override_cycle-4,RESOLVED_BY_RULE,R1,,,1092(d)(5)(B) names 1256(a)(4) and limits its own reach to identified straddles of section 1256 contracts
+A-deference_cycle-4,MISREAD,,,,(i)(2) makes the measure subject to subsection (d) not to (i)(1); (i)(1) yields to (i)(2); one-way
+A-override_cycle-8,RESOLVED_BY_RULE,R1,,,(d)(8)(A) sets the coke-oven compliance date notwithstanding subsection (i) by name; spent (1995)
+B-P014177-P014179,MISREAD,,,,(b) yields to (e) and (e) excludes withdrawn notifications from (b); one-way
+A-deference_cycle-3,MISREAD,,,,(b)(5) says nothing limits use of records within the Department; it is a construction clause not a deference to (a)

@@ -1,0 +1,31 @@
+source_id,verdict,rule_code,subtype,materiality,reason
+9dedbdd25e6c,MISREAD,,,,2020 Federal Register document; E.O. 13891 was in force until 2021
+c69c9b7c11a3,MISREAD,,,,2013 Federal Register document; FECA was classified at 2 U.S.C. 437f until the 2014 editorial move to title 52
+027e94a9866f,RESOLVED_BY_RULE,R5,,,2361 renumbered 4141 by Pub. L. 116-283; s1883(b)(1) covers references in other law
+96289a567071,RESOLVED_BY_RULE,R8,,,Pub. L. 93-531 ss13-14 omitted from the Code as special; still law
+bd4921e4c5ef,RESOLVED_BY_RULE,R5,,,14 U.S.C. 491 redesignated by Pub. L. 115-282; s123(b)(1) covers references in other law
+fdbcdd5156aa,UNKNOWN,,,,No local text of E.O. 13677 sec. 4(a)
+10e3a84448be,GENUINE_DEFECT,,D1,cosmetic,OLRC: so in original; subparagraph (A) with no (B); designation slip
+e9e4502d3def,RESOLVED_BY_RULE,R5,,,Space Act s203(c)(9) named; restated in 51 U.S.C. 20113 by Pub. L. 111-314 whose references clause covers regulations
+8c7d48b472f9,RESOLVED_BY_RULE,R6,,,Worked example for 1975-76 under the pre-1990 credit; reg governs the additional one-percent credit regime
+44d102cffd52,RESOLVED_BY_RULE,R9,,,Names part C of title IV of the Higher Education Act correctly; only the Code parenthetical moved (now 20 U.S.C. 1087-51) per OLRC note
+e572bc3eb513,GENUINE_DEFECT,,D1,cosmetic,OLRC: so in original; clause (i) of subparagraph (B) says notwithstanding subparagraphs (A) and (B) i.e. itself
+6d515a27eb2e,RESOLVED_BY_RULE,R8,,,Names s30 of the Settlement Act; omitted from the Code as special; still law
+44f86f5423de,GENUINE_DEFECT,,D1,cosmetic,Applies section 501 procedures as established in 29 CFR part 1613 which EEOC replaced with part 1614 in 1992
+205e9ac8d5b4,GENUINE_DEFECT,,D1,cosmetic,Introduction lists 742.10 which is now reserved
+b2836ec941da,GENUINE_DEFECT,,D1,cosmetic,Election list cites 1.732-2(d)(3)(iv); 1.732-2 has no paragraph (d)
+8d4e83c30e2d,RESOLVED_BY_RULE,R5,,,2371b renumbered 4022 by Pub. L. 116-283; s1883(b)(1) covers references in other law
+79acb3b6a4a9,RESOLVED_BY_RULE,R5,,,Old 40 U.S.C. 486(b) restated as 40 U.S.C. 121(b) by Pub. L. 107-217 whose s5(c) covers references in other law (medium: the citing law post-dates the restatement)
+3d5c09b264c2,GENUINE_DEFECT,,D1,material,Paragraph (d) applies to a child to whom paragraph (d) does not apply; the scope of the pediatrician rule is circular
+7adda0b2795f,GENUINE_DEFECT,,D1,cosmetic,OLRC: so in original; title 28 intended
+af48b90257bc,GENUINE_DEFECT,,D1,cosmetic,Cites IRS part 275 (26 CFR part 275) which moved to ATF and then to 27 CFR part 41; no redirect
+a65b54f93d95,MISREAD,,,,Lower-case (b) is a case typo for Exemption 7(B) which the same sentence names; the reference resolves
+5d21be47bd10,RESOLVED_BY_RULE,R6,,,Section expressly reflects 46(f) as of the 1975 Act; 50(d)(2) keeps 46(f) for pre-1991 property
+8101b4334435,RESOLVED_BY_RULE,R5,,,14 U.S.C. 367 redesignated by Pub. L. 115-282; s123(b)(1) covers references in regulations
+01d23ec4ce3a,GENUINE_DEFECT,,D1,cosmetic,5 U.S.C. 53 subchapter II means chapter 53; formatting slip with clear intent
+2b5c82e010e0,RESOLVED_BY_RULE,R5,,,Names the Act of August 25 1916; restated in title 54 by Pub. L. 113-287 whose references clause covers references in other law
+3e477fe80291,RESOLVED_BY_RULE,R6,,,1972 flow-through elections under 46(f)(3) for the 1975 Act credit
+c2e600611d2c,GENUINE_DEFECT,,D1,cosmetic,OLRC: so in original; (II) intended
+956813ad3710,RESOLVED_BY_RULE,R6,,,Transitional rule for shipments in transit when the statute became effective; confined to that period (medium)
+1c131a4785fb,TEXT_MISMATCH,,,,Citing section 42 CFR 136a.53 is not in the eCFR of 2026-12-11
+3fe75f685bdb,GENUINE_DEFECT,,D1,cosmetic,Routine use definition cited at 2.46(j) moved to 2.221; 2.46 is now the fee-waiver section

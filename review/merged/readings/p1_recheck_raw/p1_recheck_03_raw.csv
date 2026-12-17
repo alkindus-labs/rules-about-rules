@@ -1,0 +1,31 @@
+source_id,verdict,rule_code,subtype,materiality,reason
+0a6f4f06d252,GENUINE_DEFECT,,D1,cosmetic,Parenthetical cites 10 CFR part 600 which DOE removed when it moved to 2 CFR part 910; no redirect in the packet
+920642c289dd,RESOLVED_BY_RULE,R5,,,Old 5 U.S.C. 341 restated in title 28 (s524) by Pub. L. 89-554 whose references clause covers regulations
+f52df5ab8e0a,RESOLVED_BY_RULE,R5,,,29 U.S.C. 3361(a) deems references in Federal law to WIA provisions to refer to the corresponding WIOA provisions
+b53790a279cb,RESOLVED_BY_RULE,R5,,,Great Lakes Pilotage Act (old 46 U.S.C. 216-216i) restated in 46 U.S.C. ch. 93 by Pub. L. 98-89 whose references clause covers regulations
+c08cf4275413,RESOLVED_BY_RULE,R9,,,25 U.S.C. 443a editorially reclassified as a note under 43 U.S.C. 1457 (OLRC note)
+32862c356b77,GENUINE_DEFECT,,D1,material,Label violation is defined by nonconformity with 4270.10 which is reserved; the requirement it points to is gone
+4a257ac11dbd,RESOLVED_BY_RULE,R5,,,29 U.S.C. 3361(a) deems references in Federal law to WIA to refer to WIOA
+ffac439bc94b,RESOLVED_BY_RULE,R5,,,Pub. L. 87-849 s2 deems statutory exemptions from 18 U.S.C. 281/283/284/1914 to be exemptions from the new sections 203/205/207/209
+fd6b14d188fa,GENUINE_DEFECT,,D1,cosmetic,4044 has no subsection (b); paragraph (6) intended; slip
+954efeeefa6b,RESOLVED_BY_RULE,R8,,,Pub. L. 93-531 provisions omitted from the Code as special and not general; Statutes at Large control and the rule names the Pub. L.
+815005202576,GENUINE_DEFECT,,D1,cosmetic,EISA s526 has no subsections; the statute's own 526(a) is a slip (OLRC: so in original)
+48824c4112dd,RESOLVED_BY_RULE,R5,,,14 U.S.C. 88 redesignated in 2018 by Pub. L. 115-282 whose references clause covers regulations
+28b7aafb16fb,GENUINE_DEFECT,,D1,cosmetic,Names FDCA s522 correctly; Code parenthetical 369l is a typo for 360l; scrivener's error
+1bfbd8656c65,UNKNOWN,,,,No local text of E.O. 14118 sec. 1; whether it still relies on revoked E.O. 13288 needs the order
+ceec273bd12a,GENUINE_DEFECT,,D3,cosmetic,NTIA duty to ensure compliance with Communications Satellite Act policies whose declaration ceased to be effective in 2005
+2214f179c792,GENUINE_DEFECT,,D1,material,Loan actions must comply with environmental review requirements in 7 CFR part 1970 which now has no sections
+c2be13c433f0,GENUINE_DEFECT,,D1,cosmetic,Applies sections including 6726 repealed in 1977 (OLRC flags it)
+6bf922ee0dda,RESOLVED_BY_RULE,R6,,,Temporary safe harbor confined to installments due before July 1 1987 under 6655(d)(3) as then in effect
+ba8dffea2621,RESOLVED_BY_RULE,R5,,,R.S. 4551 (old 46 U.S.C. 643) restated in title 46 by Pub. L. 98-89 whose references clause covers regulations
+be02f17e0329,MISREAD,,,,2020 Federal Register document; E.O. 13891 was in force when published
+e34db818d41f,GENUINE_DEFECT,,D1,cosmetic,204.2 has paragraphs (a)-(h); cross-reference to (j) no longer resolves
+261d970bb64d,RESOLVED_BY_RULE,R5,,,29 U.S.C. 3361(a) (WIA to WIOA references) for the Job Corps tort-claims provision (medium: reach to regulations)
+74b6dd2f1473,GENUINE_DEFECT,,D1,cosmetic,List of consular statutes cites 22 U.S.C. 1189 no longer in the Code; no redirect found
+72e38bed25ad,RESOLVED_BY_RULE,R5,,,Space Act s203(c) (42 U.S.C. 2473(c)) restated in 51 U.S.C. 20113 by Pub. L. 111-314 whose references clause covers regulations
+40840cf45b94,GENUINE_DEFECT,,D1,cosmetic,Authority cites 22 U.S.C. 2658 repealed in 1994
+5723911ec11c,GENUINE_DEFECT,,D1,cosmetic,Cites section 664 of title 46 where title 14 is meant (claim); low confidence without local text
+1fe726aefe90,GENUINE_DEFECT,,D1,cosmetic,Authority cites 16 U.S.C. 5801 which is not in the Code
+3d5fc9d03d56,TEXT_MISMATCH,,,,Citing section 42 CFR 136a.12 is not in the eCFR of 2026-12-11 (part 136a removed Dec. 7 2026)
+6d2ee0a68a8f,TEXT_MISMATCH,,,,Citing section 42 CFR 136a.33 is not in the eCFR of 2026-12-11
+6288ed80a362,GENUINE_DEFECT,,D1,cosmetic,Uncodified sanctions note cites EAA s4(b) repealed by ECRA 2018; no references clause found

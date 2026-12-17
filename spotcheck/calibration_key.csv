@@ -1,0 +1,7 @@
+item,item_id,answer,why
+11,7a70a8ba1e7b,RESOLVED_BY_RULE R5,"Pub. L. 103-272 s6(b) deems references, including in regulations, to refer to the corresponding new provision"
+32,A-override_cycle-3,OPEN_TERM,"The brief: if an authority settles the order, the verdict is not D5; the Attorney General and the Secretary of the Treasury decide by agreement"
+33,8bf784b37077,RESOLVED_BY_RULE R10,The Federal Register amendment as adopted governs the eCFR compilation (FR 2025-19787)
+34,2fda78c7c83a,SATISFIABLE,The brief's own example: the 5-day withdrawal period is the stricter and satisfies both
+48,93e6dcaaf530,"GENUINE_DEFECT D1, cosmetic","The OLRC marks the error ""So in original""; a court reads the intended reference"
+56,8a721525dedd,MISREAD,The Federal Register document was accurate on the day it was published

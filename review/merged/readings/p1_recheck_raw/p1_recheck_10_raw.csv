@@ -1,0 +1,31 @@
+source_id,verdict,rule_code,subtype,materiality,reason
+641a76d52210,RESOLVED_BY_RULE,R6,,,Expressly refers to property to which 1221(3) applied before its amendment by the Tax Reform Act of 1969
+ce42006824d8,GENUINE_DEFECT,,D1,cosmetic,PTFA s702(a)(2)(B) as amended (12 U.S.C. 5220 note) says 90 day notice under subsection (1) where (2)(A) says paragraph (1); slip with clear intent
+7386451f8242,RESOLVED_BY_RULE,R5,,,2374 renumbered 4024 by Pub. L. 116-283; s1883(b)(1) covers references in regulations
+ac4e87afc4a8,GENUINE_DEFECT,,D1,material,Entitlement to reemployment rights and benefits provided in 349.3(e) which does not exist; 349.3 has (a)-(c)
+68b49ebe774a,TEXT_MISMATCH,,,,Citing section 42 CFR 136a.42 is not in the eCFR of 2026-12-11
+59bebe6d0b3b,RESOLVED_BY_RULE,R5,,,29 U.S.C. 3361(a) deems references in Federal law to WIA provisions to refer to WIOA
+0062646c955e,GENUINE_DEFECT,,D1,cosmetic,416.1160(a)(3) has no (ii)(C); deeming exception moved; slip
+b7e3445dafa3,GENUINE_DEFECT,,D1,cosmetic,Regulation cites 1221(1) redesignated 1221(a)(1) in 1999 with no references clause (see open question)
+458c097f7a2b,RESOLVED_BY_RULE,R9,,,Names HEA s441(c) correctly; only the Code parenthetical moved (20 U.S.C. 1087-51(c))
+32a72eaf1234,TEXT_MISMATCH,,,,Citing section 42 CFR 136a.34 is not in the eCFR of 2026-12-11
+b8b7ef099735,RESOLVED_BY_RULE,R8,,,Names Pub. L. 96-420 s9(c); omitted from the Code as special; still law
+3fdba58f4a78,GENUINE_DEFECT,,D1,cosmetic,Purpose-specific restrictions list includes reserved 216.42; the other sections still resolve
+bb9e9eed8c4b,RESOLVED_BY_RULE,R8,,,Names the Reindeer Act of 1937 (50 Stat. 900); its purpose section is omitted from the Code but the Act stands
+eecdde44d206,GENUINE_DEFECT,,D1,cosmetic,Regulation cites 1221(1) redesignated 1221(a)(1) in 1999 with no references clause (see open question)
+a5fdad55ee40,TEXT_MISMATCH,,,,Citing section 42 CFR 136a.33 is not in the eCFR of 2026-12-11
+ce5e48481409,RESOLVED_BY_RULE,R5,,,49 U.S.C. 1655 restated by Pub. L. 97-449 whose s6(b) covers references in regulations
+9a40ee89ef40,GENUINE_DEFECT,,D1,cosmetic,OLRC: so in original; subsection intended
+7173d070b470,GENUINE_DEFECT,,D1,cosmetic,OLRC: so in original; paragraph intended
+1cf18f89992a,RESOLVED_BY_RULE,R5,,,8 CFR 3.0 redirects: EOIR regulations formerly in part 3 are located in part 1003 (3.14 is now 1003.14) (medium)
+846b69bc160a,RESOLVED_BY_RULE,R5,,,29 U.S.C. 3361(a) (WIA to WIOA references) (medium: reach to regulations)
+b81409592324,RESOLVED_BY_RULE,R8,,,Navajo Community College Act named; omitted from the Code as special; still law
+cdeb60a67d47,MISREAD,,,,2002 Federal Register guidance; E.O. 13166 was in force until 2025
+af00e8580e7f,RESOLVED_BY_RULE,R6,,,Records a 2010 clean-data determination made under 51.1004(c) as then in force (medium)
+93f3b59c1330,RESOLVED_BY_RULE,R6,,,Demonstration provision with an 18-month report; abatement qualified for 1437l modernization assistance during the demonstration when 1437l was in force (medium)
+1ee1ed2fdeac,RESOLVED_BY_RULE,R6,,,1975 public-utility elections under 46(f) for the Tax Reduction Act credit
+6e5aba965cf9,RESOLVED_BY_RULE,R6,,,Coordination rule for the 2010 payroll-tax forgiveness of 3111(d); operates only for wages in that window (medium)
+e2fe337b31f5,GENUINE_DEFECT,,D1,material,Borrows the requirements for prototype projects under s845 of the FY1994 NDAA which Pub. L. 114-92 repealed in 2015 (OLRC note); only an adoption-by-reference reading would save it
+1210281e803f,RESOLVED_BY_RULE,R6,,,Transfer provision describes the Capitol Guide Service as established under 2166 at the 2008 transfer date; same Act repealed 2166
+826f6180e187,RESOLVED_BY_RULE,R5,,,2367 renumbered 4126 by Pub. L. 116-283; s1883(b)(1) covers references in other law
+4658b53f7613,UNKNOWN,,,,No local text of the 2009 Federal Register paragraph

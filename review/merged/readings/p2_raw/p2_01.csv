@@ -1,0 +1,31 @@
+source_id,verdict,rule_code,subtype,materiality,reason
+e9755f363d5f,GENUINE_DEFECT,,D1,cosmetic,(g)(1) gives 31 days (60 overseas) to pay after the notice; (g)(5) describes the same window as 30 days (45 overseas); inconsistent figures for one window
+0c96062ead26,GENUINE_DEFECT,,D1,material,The rule requires each of (G) (H) and (I) but (H) ends with or; whether a company meeting (G) and (H) but not (I) qualifies turns on which word controls (medium)
+19b5660c48b4,GENUINE_DEFECT,,D1,cosmetic,Narrative must be on 8.5 x 11 white paper while the whole application goes through grants.gov; a paper-era holdover in a spent FY2008-2010 grant program
+505a3cac21d8,RESOLVED_BY_RULE,R2,,,First offenders have their own penalty in (e); the specific provision governs over the general range in (a)-(b); the lower figure looks like a missed inflation update (medium)
+8e146e992aeb,GENUINE_DEFECT,,D1,cosmetic,Monthly status reports that are as of the last day of June and December; internal reporting instruction contradicts itself
+8fb62aff4ee6,RESOLVED_BY_RULE,R2,,,(D) sets the same-site test for hydroelectric facilities (same impoundment); the specific rule governs over the general one-mile presumption in (A)
+f1eea8f430fa,RESOLVED_BY_RULE,R2,,,The removal trigger is keyed to the (b)(1)(i) payment threshold and so governs items listed under (b)(1)(i); items listed under (ii) or (iii) on other grounds are governed by their own criteria (medium)
+8a61ed294a78,SATISFIABLE,,,,The table sets maximum intervals; inspecting a propulsion firetube boiler at the shorter interval satisfies every column
+17c0254692ce,MISREAD,,,,Secretary inside the definition takes the Act-wide meaning (Pub. L. 116-9 s2: Secretary of the Interior); the paragraph adds acting through the Commissioner; not circular
+839bea586ddf,GENUINE_DEFECT,,D1,cosmetic,Paragraph (a) says five Regional Offices while (c)(1)(i) lists three; (a) was not updated when regions were consolidated
+6bdafaec5566,RESOLVED_BY_RULE,R2,,,Clauses (iii) and (iv) set their own ranges for the specific actions they cover; the range in the clause (ii) proviso governs only that clause (medium)
+947c4899e543,GENUINE_DEFECT,,D1,cosmetic,(a)(2)-(3) refer to subconfigurations specified in (a)(1) but (a)(1) only covers those with an approved value; the intended class is those for which (c) requires a value
+9c480cd0cb82,RESOLVED_BY_RULE,R1,,,(d)(1)(ii) expressly makes certain nonprovider-operated programs reimbursable if (g)(2) is met; the express cross-reference carves (g) out of the general exclusion (medium)
+81b1964fcae9,RESOLVED_BY_RULE,R5,,,Service means INS in the legalization part; 6 U.S.C. 557 deems references to the agency whose functions were transferred to refer to the DHS component that now has them; matches 8 CFR 1.2 (medium)
+93e370d68ee3,RESOLVED_BY_RULE,R2,,,Paragraph (2) specifically governs the consequence of failing maintenance of effort (reduction only after a failure in one of the 5 preceding years); it governs over the general condition in (1)(A)
+0fb67d3f640d,SATISFIABLE,,,,(d) asks the Administrator to coordinate with a view to States funding enforcement from this section and sections 402 and 405; using section 402 and 405 money obeys both (d) and the use limit in (e) (medium)
+8bf784b37077,RESOLVED_BY_RULE,R10,,,The 2025 rule's instruction revised the definition (replacing the 4-year period with the 6-year one); the eCFR shows both; the law has one definition
+395a02c1c444,GENUINE_DEFECT,,D2,material,(A) requires category K munitions to be fired inside the LIAs; (C) permits firing them outside the LIAs; mitigation location rule contradicts itself (medium)
+ca53f4744117,RESOLVED_BY_RULE,R1,,,(c)(2) itself says except as provided in paragraph (d); the lay-evidence cases in (d) are carved out
+96b44e20ff81,RESOLVED_BY_RULE,R2,,,(J) sets its own 15-acre limit for biomass harvesting; the specific item governs over the general limit (medium)
+1d3c1a704929,SATISFIABLE,,,,Minimum floor space; at exactly 80 g or 100 g providing the larger figure satisfies both brackets
+c8da0031d409,GENUINE_DEFECT,,D1,cosmetic,OLRC: so in original; a 2016 global substitution made the HIT Advisory Committee consistent with itself until it acts; a spent transition rule
+639e86699119,GENUINE_DEFECT,,D1,cosmetic,Notice must state a right to appeal no less than 90 days after the determination where the statute means a window of not less than 90 days; garbled restatement
+7bcdd6f6d077,SATISFIABLE,,,,A daily maximum below the monthly average can be met: meeting the daily maximum meets the average; likely transposed columns but compliance is possible
+1e9ea441913b,RESOLVED_BY_RULE,R6,,,Both define applicable percent for the whole subpart; 484.305 is the original model by calendar years 2018-2021 and 484.345 the expanded model's payment years; the dates do not overlap (medium)
+5c07db7c91da,GENUINE_DEFECT,,D1,cosmetic,Paragraph (1) allows at least 10 recruiting companies; paragraph (2) speaks of the 10 companies; a spent pilot program (medium)
+8c1711b2fc04,RESOLVED_BY_RULE,R10,,,An embezzlement of $5000 or less that causes insolvency meets both the 15-year and the 1-year maximum; the rule of lenity gives the lower maximum (medium)
+062d3219d47d,UNKNOWN,,,,Approval on April 12 and grant on April 19 1995 may be signature and publication dates; needs the 1995 Federal Register notice
+46d665c13f0e,SATISFIABLE,,,,Prepayment of later fees and denial of service until the debt is paid can both apply; paying the debt satisfies both
+506320821983,GENUINE_DEFECT,,D4,cosmetic,Eligible landlord counts eligible rental properties and an eligible rental property is one leased by an eligible landlord; circular for owners of 10 or more but the intended count is clear
