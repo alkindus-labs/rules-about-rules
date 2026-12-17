@@ -153,7 +153,7 @@ eCFR of 15 December 2026. The record is `full/named_bugs.csv`.
 | 7 U.S.C. 5843 | The council may have "not more than 13" appointed members. The same section then requires 6, 3, 4 and 4, which is 17. One 2018 law set both numbers. |
 | 8 U.S.C. 1815(c), (d) | Half of the fee goes to Immigration and Customs Enforcement, and "All of the fees" go to the Treasury. Both were enacted together in 2025. |
 | 8 U.S.C. 1254a(c)(1)(B) | The same 2025 law sends all of another fee to the Treasury and leaves in the old sentence that sends all of it to the agency. A court could let the later clause win. |
-| 49 CFR 561.3(b) | Small makers get an extra year for vehicles "under" 4,536 kilograms and "over" 4,536. One rated at exactly 4,536, which is 10,000 pounds, gets none. |
+| 49 CFR 561.3(b) | Small makers get an extra year for vehicles "under" 4,536 kilograms and "over" 4,536. A small maker of one rated at exactly 4,536 gets none. The vehicle can still comply; its maker just loses the extra year. |
 | 31 CFR 205.2 | A term is defined as a median and then calculated as a mean. It sets interest between the Treasury and the States. |
 | 25 CFR 115.605(a)(4) | A notice delivered by hand must say the account will be restricted 5 days after the notice was mailed. It was never mailed, and the restriction starts one day after delivery. |
 | 16 CFR 305.20(g)(11), (12) | One air conditioner can need a label saying it may be installed in every state and a label saying it may be installed only in some. |
