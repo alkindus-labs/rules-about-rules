@@ -13,6 +13,10 @@ This folder holds the published answers: all 24,471 citations, then all 1,516 lo
 | [wrong_proofs.csv](wrong_proofs.csv) | The 40 proofs that no value complies where one does |
 | [named_bugs.csv](named_bugs.csv) | Each provision named in `FINDINGS.md`, checked against the full current law |
 
+In `contradictions.csv` and `wrong_proofs.csv`, `citation` is where Lexifina filed the fault. The two rules can sit elsewhere
+in the section; `first_rule` and `second_rule` give their exact places. In `wrong_proofs.csv`, `meets_both` is a value that
+obeys every limit in both rules, and " … " marks words left out of a quote.
+
 | Both readers say | Count |
 |---|---:|
 | A real mistake | 1,136 |

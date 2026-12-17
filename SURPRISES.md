@@ -70,9 +70,9 @@ were left out:
 
     No rule orders them.
     *Checked:* text of 8 U.S.C. 1815(c)–(d).
-14. **A vehicle of exactly 10,000 pounds falls between two deadlines.** 49 CFR 561.3(b)(1) covers vehicles rated 4,536
+14. **A vehicle rated exactly 4,536 kilograms gets no extra year.** 49 CFR 561.3(b)(1) covers vehicles rated 4,536
     kg or less. The deferral in (b)(3) covers only those "under 4,536 kilograms", and (b)(4) covers those over. A
-    maker of a vehicle rated exactly 4,536 kg gets no deferral.
+    maker of a vehicle rated exactly 4,536 kg gets no deferral. It is a gap, not a conflict: the vehicle can still comply.
     *Checked:* text of 49 CFR 561.3(b).
 15. **One child in each large county is not weighted.** The Title I weighting tables in 20 U.S.C. 6335 and 6337 end
     one band at 93,810 children and start the next "above 93,811". The 93,811th child falls in neither band.
