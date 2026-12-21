@@ -1,6 +1,6 @@
 # The Rules About Rules: dataset
 
-This is the open dataset behind Alkindus Labs' essay "The Rules About Rules". It audits three projects that encode law
+This is the open dataset behind Alkindus Labs' report [The Rules About Rules](https://alkindus.co/research/the-rules-about-rules/). It audits three projects that encode law
 in the Lean proof language:
 - Lexifina's `lean-us-law` (United States federal law);
 - `lean-canadian-law` (Canada);
